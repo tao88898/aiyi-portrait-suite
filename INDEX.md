@@ -66,7 +66,7 @@ Total: 94 files (83 skill files + 7 AI-readability files added 2026-12-02 + READ
 | references/round5-calibration-extreme.md | Round 5 items 3-4: real-person calibration (Aiyi), extreme cases | 2026-12-02 |
 | references/round5-closing-check.md | Round 5 item 5: closing checklist | 2026-12-02 |
 | references/round5-failure-prompt.md | Round 5 items 1-2: failure library system, prompt-block final draft | 2026-12-02 |
-| references/shoe-detail-image-review.md | Shoe-detail review: 78 generated images vs 15 D'Orsay standard, 5 passed, 73 failed | 2026-12-02 |
+| references/shoe-detail-image-review.md | Shoe-detail review: 82 generated images vs 15 D'Orsay standard, 5 passed, 77 failed (incl. G group Round 4/5 verification batch, 0/4) | 2026-12-02 |
 | references/silent5-batch-01.md | Silent update round 1 | 2026-12-02 |
 | references/silent5-batch-02.md | Silent update round 2 | 2026-12-02 |
 | references/silent5-batch-03.md | Silent update round 3 | 2026-12-02 |
