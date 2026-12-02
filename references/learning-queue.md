@@ -33,7 +33,7 @@ Rule: a gap is hunted only when it has a queue entry. No entry, no hunt — this
 | Q8 | Kind templates 0/18 tested | BLOCKED — needs user authorisation | Test mule + ankle strap first (round-3 priority), then the rest. |
 | Q9 | Lady Z / Lidia composite generation test | BLOCKED — needs user authorisation | One generation, hero + detail split. |
 | Q10 | Three final-image failure fixes (face crop, back-foot peep, red heel back) | Theory only, untested in any new image | One authorised generation, hero + detail split, static + walking checklists. |
-| Q11 | Live-browser checks: Zhihu, Douyin, Weibo, full Instagram/X threads, JD full reviews, HHPlace threads | Needs live browser or in-app check — HHPlace threads now fetchable by text-fetch (silent-5 round 3); Reddit and X downgraded to needs live browser/app | Open Jenny's Forum, Zhihu, Douyin, Weibo directly; do not re-run general search. |
+| Q11 | Live-browser checks: Zhihu, Douyin, Weibo, full Instagram/X threads, JD full reviews, HHPlace threads | PARTIALLY SOLVED 2026-12-02 (worldwide-alt-sites-batch, 203 sites): open alternatives found in 29 countries for most login-walled sources; Zhihu, Douyin, Weibo, full Instagram/X threads, JD full reviews still need live browser/in-app check | Open Jenny's Forum, Zhihu, Douyin, Weibo directly; do not re-run general search. Many batch sites were search-snippet only (browser.open 429) and need live re-check for price/stock. |
 | Q12 | Round-47 combined framing setup | Untested | Test with Q10. |
 | Q13 | Root-cause taxonomy A-E | PROMOTED 2026-12-02 (silent-5 round 4): predicted the right fix 3/3 on logged failures; dual labels recorded as dual | Apply to the next logged failures; keep only if it keeps predicting. |
 | Q14 | "4-6 wears to learn" (walking in 120 mm) | PROMOTED 2026-12-02 (silent-5 round 4) as a range: 3-6 short wears, 4-6 at 120 mm | None. |
@@ -47,12 +47,34 @@ Rule: a gap is hunted only when it has a queue entry. No entry, no hunt — this
 | Q22 | One-variable-at-a-time face rule | Proposal (silent-5 round 5) | Test in an authorised generation with the original photo re-fed. |
 | Q23 | Kind-template inline guard notes | Merge task, no research needed (silent-5 round 5) | Coordinator adds one guard line per below-floor kind template. |
 | Q24 | learning-queue.md floor line | Merge task — DONE 2026-12-02 (silent-5 merge): floor line added to this file's header | None. |
-| Q25 | Worn-variant skin pressure marks | Single-source (silent-5 round 5) | Find a second source for red pressure marks/blisters as a visible detail, or move it to a skin-only note. |
+| Q25 | Worn-variant skin pressure marks | PROMOTED to two-source 2026-12-02 (worldwide batch V20): FashionForward — shallow red line where upper ends after ~30 min, 2nd toe farther through opening after walking — second source for red pressure marks as a visible detail | Keep as worn-variant detail; do not use as a fit measurement. |
 | Q26 | Full-body lens note: 2.5-3 m needs ~50 mm, 85 mm needs ~5 m | Two-source verified, merge task (silent-5 round 5) | Add the lens line to the hero-shot template. |
 | Q27 | Taste-tracking rule | Proposal (silent-5 round 5) | Merge the rule into the skill; first live test is the next user taste correction. |
 | Q28 | Appraisal-image failures retest | BLOCKED — needs user authorisation | One authorised generation, hero + detail split, full master prompt with numeric core, static + walking checklists. |
 | Q29 | Patent reflection conflict reconciliation | Proposal (silent-5 round 5): roughness as material property vs clean highlight as lighting outcome | Record the reconciliation at merge; revisit only with a PBR source that addresses lighting setup directly. |
 | Q30 | Walking shutter-speed floor for the video template (1/250 s walking, reciprocal rule) | Two-source verified, merge task (silent-5 round 5) | Add to the video template. |
+| Q31 | Worldwide alternative-sites batch (203 sites, 29 countries) | DONE 2026-12-02 — references/worldwide-alt-sites-batch.md, 17 researchers, site-by-site country-by-country, adult + non-adult | None. Do not re-hunt the same 203 sites without a new source type. |
+| Q32 | Very Privé platform 17mm vs ~20mm vs 0.5"=12.7mm | CONFLICT — ARHC 17mm single-source, Avantelle/Poshmark CA ~20mm, Poshmark US 0.5" | Keep range 15-20mm; do not collapse to one number. |
+| Q33 | Pleaser Sexy-42 platform 0.6cm vs 1.3cm | CONFLICT — Pleaser official 0.6cm (1/4"), French retailer 1.3cm | Keep both, flagged; do not cite one as settled. |
+| Q34 | EU37/38 foot-length charts conflict by model | CONFLICT — Anjaliesa 24/24.5/25cm, Charles & Keith 23.7/24.3cm, Naked Wolfe 23.5/24.16cm, Wiaps 23.5/24.2cm, Zaful 23.66/24.32cm, Simmi 23.8/24.5cm, sexyboty 24.4/25.3cm, Mi Piaci 23.5/24.2cm | Use chart belonging to specific model; never merge charts. |
+| Q35 | True pitch = nominal − platform | PROMOTED 2026-12-02 (worldwide batch V7): verified 3 sources — Avantelle, Anjaliesa, Le Bianco; Locondo 12.0−2.5=9.5cm and 12.0−2.0=10.0cm FAIL, hitomi-shock 12−2=10cm, sexyboty 12.1−2.5=9.6cm | Apply in every template/check: a platformed 120mm is not a true 120mm pitch. |
+| Q36 | Ball-forward gait at 120mm vs heel-to-toe general advice | CONFLICT — Avantelle 120mm-specific says heel-to-toe fails at 120mm, lead ball of foot; FeminizationSecrets general beginner advice says heel-to-toe | Keep Avantelle for 120mm poses; general advice only below 120mm. |
+| Q37 | Adult video sites as measurement sources | CLOSED 2026-12-02: FetLife login-walled, OnlyFans video/paid-only, PediStudio/Fantia/FANZA/DCInside/Instagram video/community-only — no mm, no fit text | Do not re-hunt adult video sites for measurements; only text-verified shoe/fit/wear counts. |
+| Q38 | No-result countries: Israel, Iran, Morocco (local), Qatar (black), Portugal, Norway, Finland, Sweden, Hungary, Thailand, Singapore, Greece (retail), Croatia, Russia | NO-RESULT 2026-12-02 — no local retailer with 120mm figure found, only mirrors/generic | Re-check only with a new source type (local language retail, live browser). |
+| Q39 | Face identity: ArcFace pass threshold for this woman/toolchain | UNRESOLVED 2026-12-02 (face-and-foot-realism.md §1.6) — sources conflict: 0.28 / 0.30 / 0.35–0.40 / 0.40 / 0.6 / 0.75–0.85 | Calibrate on A↔A (ceiling) and A↔other-women (floor) with one named embedder + alignment; only then set a B-pass line. Do not quote any threshold as settled. |
+| Q40 | Face identity: which adapter holds this face best (PuLID vs InstantID vs FaceID vs LoRA) | UNTESTED 2026-12-02 — literature only; distinctive faces sometimes only land on InstantID [SINGLE-SOURCE] | One authorised generation per adapter, same anchor A, same shot conditions, identity checklist + ArcFace; promote only after two passes. Also check whether the project's actual generator even exposes these controls — if prompt+reference-only, fallback is reference discipline + face-size + repair pass. |
+| Q41 | Face identity: ReActor 128×128 inswapper ceiling at portfolio display size; ADetailer remedy for small faces in full-body shots | UNTESTED 2026-12-02 — literature only | Test repair pass on a full-body shot, record pre/post ArcFace; check whether the 128×128 softness is visible at display size. |
+| Q42 | Foot realism: toes gripping / curling in a 120 mm pointed box at EU 37/38; EU 37/38 last specifics (toe-box width/depth, peep-opening size, which toe shows) | UNTESTED 2026-12-02 — no source quantified grip/curl; "big toe + possibly 2nd" is generic peep-toe guidance, not this last | Find a last-design / fitting source for this last, or a real-photo comparison; do not write a gripping claim or a peep mm into a prompt. |
+| Q43 | Foot realism: no 120 mm biomechanics; sweat sheen on dorsal foot; skin-tone/age variation range for vein/hair/crease visibility | UNMEASURED 2026-12-02 — all pressure % figures are 5 cm / 9 cm heels; sheen sources are general skin/face photography; no range to calibrate against | Find a 120 mm gait/pressure study; a dorsal-foot sweat/sebum source; a variation range by tone/age. Do not quote a 120 mm %. Pressure % conflict (Michigan 2-inch +75% vs flat vs 3-inch +75% vs barefoot) needs a primary source. |
+| Q45 | Face ≥95% core rule: no numeric harness yet (G4) — 95% judged by F1–F8 + F15, NOT by an ArcFace number | OPEN 2026-12-02 — §0 defines 95% by item check; ArcFace thresholds still conflict 0.28–0.85 (Q39) | Calibrate A↔A (ceiling) and A↔other-women (floor) with one named embedder + alignment; decide whether a numeric line can sit alongside the item check without replacing it. Do NOT invent a 0.95 cosine threshold. |
+| Q46 | Whole-body skin numbers uncalibrated (G1) — thickness/pore/hair/vein ranges by tone/age | OPEN 2026-12-02 — §5.2/§6 figures are orientation ranges from Korean-adult samples + review summary [SINGLE-SOURCE] | Find a variation range by tone/age, or mark each figure "orientation only, do not write into a prompt as a precise mm". |
+| Q47 | Hand checklist H1–H10 untested (G2) — reject line fail H1–H5 is a framework proposal | UNTESTED 2026-12-02 — §8 | One authorised generation with visible hands, scored against H1–H10; promote reject line only after two passes. |
+| Q48 | Leg/torso checklist L1–L8 untested (G3) | UNTESTED 2026-12-02 — §8 | Score one full-body image against L1–L8 in an authorised generation. |
+| Q49 | Video identity drift unmeasured (G5) — 95% rule applies to video, no frame data | OPEN 2026-12-02 — §0 | Define frame sampling (start/middle/end/angle change) and the fail rule for a single bad frame. |
+| Q50 | Skin-tone sun-exposure gradient unquantified (G6) | OPEN 2026-12-02 — §5.2 rule 8 | Find a measured gradient or mark "judge by eye against A, do not write a number". |
+| Q51 | FIXED SKIN block not yet written in full (G7) — fused prompt blocks still draft | DRAFT 2026-12-02 — §7 | Write the FIXED SKIN block in full (visible parts only), keep draft, promote only after two passes. Do NOT promote §3.2 blocks into prompt-templates.md yet. |
+| Q52 | 120 mm biomechanics still missing (G8) — leg/calf rows rely on lower-heel direction | UNMEASURED 2026-12-02 — §2.7, Q43 | Find a 120 mm gait/pressure study; do not quote a 120 mm %. |
+| Q44 | Fused face+foot: draft fused prompt blocks (§3.2) and merged checklist F1–F15 + T1–T15 + X1–X4 | UNTESTED 2026-12-02 — theory only, in references/face-and-foot-realism.md | One authorised generation, hero + detail split, full fused prompt; promote into prompt-templates.md only after two passes. Fail any FACE 1–8 or FOOT 1–5 = reject. |
 
 ## GitHub backup scope (user instruction, 2026-12-02)
 
@@ -79,3 +101,21 @@ Pack EVERYTHING, not only the final prompt. Include: all user instructions (verb
 - Lady Z red heel-back: PROMOTED with corrected wording — red SOLE wraps up the heel counter, heel stem stays black.
 - Dewu authentication process (~27 cameras / 30+ photos / two-blind-authenticator): two-source verified; certificates have no legal force.
 - HHPlace threads: fetchable by text-fetch without login; Reddit and X downgraded to needs live browser/app.
+
+## Round 2 follow-ups (2026-12-02)
+- Q53 — Approach ~1000 checkable details per feature: eyes (325 now), nose (401), mouth (420) need another pass each.
+- Q54 — Per-item mm drift thresholds: mostly UNMEASURED (192 in mouth alone); do not invent.
+- Q55 — Visual live-browser pass over the model-photo pool (300+ URLs): text fetch cannot see photographs; needs an image-viewing agent.
+- Q56 — 95% numeric harness (G4): calibrate A↔A ceiling / A↔other-women floor with one named embedder before quoting any threshold.
+- Q57 — Video drift: frame sampling / fail rule for face identity across frames (G5); dynamic mouth identity (smile stages, speech visemes) theory-only.
+- Q58 — FIXED SKIN block: write in full (G7).
+- Q59 — 120mm biomechanics still unmeasured (G8); do not extrapolate from 3-inch data.
+- Q60 Round 3 un-named face: fill 243 reserved slots against a real A (forehead UN-581-620, temple UN-661-700, Round 2 slots).
+- Q61 Visual live-browser pass over real-person photos (adult sites §1 + model-photo pool): one-by-one comparison, face A1-A10, hands, feet, legs, torso — needs live browser, subagents cannot do it.
+- Q62 F10 reject-status conflict: §0.1 vs §8 — resolve before use as pass/fail.
+- Q63 Brows as a separate 1000-detail split-out file (ears file is ears only).
+- Q64 Per-item mm drift thresholds: mostly UNMEASURED — calibrate on A↔A pairs, do not invent.
+- Q65 95% numeric harness: calibrate A↔A ceiling / A↔other-women floor with one named embedder+alignment.
+- Q66 Hand/leg UNTESTED items H7, H10, L2 + untested sub-clauses inside VERIFIED items.
+- Q67 Missing countries: no verified 120mm black patent peep retail in any of the 14 — keep open, do not count snippet-only.
+- Q68 FIXED SKIN block: write in full (G7). 120mm biomechanics: unmeasured (G8).

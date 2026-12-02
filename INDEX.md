@@ -1,6 +1,6 @@
 # INDEX.md — all files in this package, 2026-12-02
 
-Total: 52 files (41 original skill files + 7 AI-readability files added 2026-12-02 + README.md, LICENSE, CONTRIBUTING.md, .gitignore). No file was modified, split or rewritten to make this index.
+Total: 80 files (69 skill files + 7 AI-readability files added 2026-12-02 + README.md, LICENSE, CONTRIBUTING.md, .gitignore). No file was modified, split or rewritten to make this index.
 
 | File | Purpose | Last updated |
 |---|---|---|
@@ -52,3 +52,31 @@ Total: 52 files (41 original skill files + 7 AI-readability files added 2026-12-
 | references/sync-110-batch-09.md | Sync-110, batch 09: items 81-90 | 2026-12-02 |
 | references/sync-110-batch-10.md | Sync-110, batch 10: items 91-100 | 2026-12-02 |
 | references/sync-110-batch-11.md | Sync-110, batch 11: items 101-110 | 2026-12-02 |
+| references/face-and-foot-realism.md | Face unchanged + whole-body skin realism, dead rules, checklists, §0-§11 | 2026-12-02 |
+| references/worldwide-alt-sites-batch.md | Worldwide alt-sites sweep, 203 entries, 29 countries | 2026-12-02 |
+| references/round2-detail-eyes-exhaustive.md | Round 2 detail: eyes exhaustive, E001-E325 | 2026-12-02 |
+| references/round2-detail-eyes-nose.md | Round 2 detail: eyes + nose | 2026-12-02 |
+| references/round2-detail-nose-exhaustive.md | Round 2 detail: nose exhaustive, N-001-N-401 | 2026-12-02 |
+| references/round2-detail-mouth-exhaustive.md | Round 2 detail: mouth exhaustive, M001-M420 | 2026-12-02 |
+| references/round2-detail-mouth-brows-ears.md | Round 2 detail: mouth / brows / ears / chin / moles / hairline | 2026-12-02 |
+| references/round2-detail-brows-ears-exhaustive.md | Round 2 detail: brows + ears, 411 items | 2026-12-02 |
+| references/round2-detail-chin-face-exhaustive.md | Round 2 detail: chin / face shape, 338 items | 2026-12-02 |
+| references/round2-detail-moles-hairline-exhaustive.md | Round 2 detail: moles / freckles / scars + hairline, 439 items | 2026-12-02 |
+| references/round2-detail-unamed-face.md | Round 2 detail: un-named face, UN-001-UN-520 | 2026-12-02 |
+| references/round2-detail-unamed-skin.md | Round 2 detail: un-named whole-body skin | 2026-12-02 |
+| references/round2-detail-skin-body.md | Round 2 detail: whole-body skin by body part | 2026-12-02 |
+| references/round2-redo-eyes-image-support.md | Round 2 redo batch 1: folk eye-shape labels, 5 image candidates each | 2026-12-02 |
+| references/round3-detail-eyes.md | Round 3 detail: eyes E326-E1325, to 1000 per feature | 2026-12-02 |
+| references/round3-detail-nose.md | Round 3 detail: nose N-402-N-1000 | 2026-12-02 |
+| references/round3-detail-mouth.md | Round 3 detail: mouth M421-M1000 | 2026-12-02 |
+| references/round3-detail-brows-ears.md | Round 3 detail: brows + ears, to 1001 | 2026-12-02 |
+| references/round3-detail-ears.md | Round 3 detail: ears alone, E-000-E-999 | 2026-12-02 |
+| references/round3-detail-chin-face.md | Round 3 detail: chin / face shape, 1000 | 2026-12-02 |
+| references/round3-detail-moles-hairline.md | Round 3 detail: moles / hairline, R3-001-R3-1000 | 2026-12-02 |
+| references/round3-detail-unamed-face.md | Round 3 detail: un-named face, 400 new | 2026-12-02 |
+| references/round3-detail-skin-body.md | Round 3 detail: whole-body skin, 1000 new | 2026-12-02 |
+| references/round3-detail-measurement.md | Round 3 measurement methods M0-M7: 95% / angle / skin / video | 2026-12-02 |
+| references/round3-detail-adult-sites.md | Round 3 adult sites as MAIN source: 5 open, 13 login-walled, 40 AS items | 2026-12-02 |
+| references/round3-adult-sites-skin-audit.md | Round 3 adult-sites skin audit | 2026-12-02 |
+| references/round3-detail-missing-countries.md | Round 3 missing countries: 14, none closed | 2026-12-02 |
+| references/round3-detail-hand-leg-verification.md | Round 3 hand / leg verification: H1-H10, L1-L8 | 2026-12-02 |
