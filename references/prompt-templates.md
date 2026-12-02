@@ -263,3 +263,12 @@ Every below-floor kind template carries this guard inline: "Natural height is be
 
 ### Photo-ratio method (for unmeasured dimensions)
 Use a single-shoe product photo in true side profile (length/height ratios) or true front/top view (width ratios) — never mix views; a side profile CANNOT measure a width. Pick an in-photo reference of known size (120 mm heel at EU 37/38, or total shoe length). Report ratios/percentages only; never convert to mm without a calibrated reference. Two photos minimum before a ratio enters a prompt; one photo = single-source flagged estimate. Ratios so far: spool waist ~55-65% of top/base (working value 60%); red stripe ≈ full sole-edge thickness at the forefoot, ~10% of platform height; vamp ≈ 55-60% of shoe length, ~1.5× the toe-box length.
+
+## Worldwide alternative-sites batch — 2026-12-02 (verified only)
+
+- True pitch = nominal heel − platform. Write the platform and the pitch, not just the headline height: "120mm heel, 20mm concealed platform, effective pitch 100mm" for New Very Privé; "120mm heel, no platform, full 120mm pitch" for So Kate / Pigalle. A platformed 120mm is not the same wear as a single-sole 120mm.
+- Fit is model-specific, never universal: Very Prive / So Kate / Jenlove — size up half; Pigalle 120 — size DOWN half to full; Pleaser Sexy-42 — true to size, go up if between sizes. Open shoe between sizes — round DOWN; closed shoe — round UP (Kinky-Shoes).
+- EU37/38 foot lengths conflict by model — never merge charts; use the chart belonging to the specific model, or omit the foot-length number.
+- Ball-forward gait at 120mm: heel tip barely touches / hovering, ball lands first, short stride, slight forward lean, core engaged. Do NOT write heel-to-toe for a 120mm walk — that is low-heel advice.
+- Peep slide is dynamic: a shoe that shows 2 toe tips standing can show 1 toe tip walking, and the 2nd toe can slide farther through the opening after walking; a shallow red line can appear where the upper ends after ~30 min. Check walking poses from above, not only standing.
+- Heel tip ~5mm wide at its original point (Avantelle); worn tip narrower. Do not confuse tip width with spool/shaft width — spool width in mm is closed as unfindable.
