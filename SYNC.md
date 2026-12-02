@@ -17,6 +17,11 @@
 2. The daily run is supplementary learning only; it does not replace a round sync.
 3. Record the daily run's date and what it covered in references/learning-log.md, even if it found nothing new; "no new verified detail" is a valid log entry.
 
+## Re-count rule (user, 2026-12-03)
+
+- Total files in the local folder must equal total files visible in the GitHub repo — no loss, no change to the subdivision rules.
+- Re-count method: list local files by directory, list remote files via GitHub contents API at the head commit, compare git blob SHA + size per path. Last full re-count: 2026-12-03 00:07 CST — local 94 = remote 94, all 94 SHA identical, 0 diffs, 0 images/videos.
+
 ## Safety on every sync
 
 - No passwords, UUIDs, subscription links, emails, account names, tokens, or node deployment content. High heels only.
