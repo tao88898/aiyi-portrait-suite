@@ -575,8 +575,8 @@ Asymmetry (preserve, do not symmetrise): [e.g. left brow higher; left mouth corn
 - https://pmc.ncbi.nlm.nih.gov/articles/PMC5550315/
 - https://plasticsurgerykey.com/15-ear-reconstruction-and-otoplasty/
 - https://link.springer.com/article/10.1186/s41935-019-0111-0
-- https://www.nature.com/articles/s41598-026-58157-y?error=cookies_not_supported&code=[redacted-id]
-- https://www.nature.com/articles/ncomms8500?error=cookies_not_supported&code=[redacted-id]
+- https://www.nature.com/articles/s41598-026-58157-y?error=cookies_not_supported&code=e8a69391-1711-4c33-8ba3-55824e1043ed
+- https://www.nature.com/articles/ncomms8500?error=cookies_not_supported&code=291b34ae-340f-41f3-ad6b-36aa25deb591
 - https://www.health.com/earlobe-8424335
 - https://www.calendar-uk.co.uk/frequently-asked-questions/how-far-should-ears-protrude
 - https://en.ruli.com/article/7-celebrities-who-arent-afraid-to-share-their-ear-pinning

@@ -603,7 +603,7 @@ All URLs are copied verbatim from search results. Page content was not re-fetche
 - Entokey, Developmental anomalies of the lids — https://entokey.com/developmental-anomalies-of-the-lids/
 - StatPearls, Naso-Orbito-Ethmoid Fractures — https://www.statpearls.com/articlelibrary/viewarticle/25562/
 - Ophthalmopedia, Telecanthus — https://www.ophtalmopedia.eu/wiki/Telecanthus
-- Springer, Anthropometry of Eyelids (chapter preview) — https://link.springer.com/chapter/10.1007/978-1-4419-1788-1_35?error=cookies_not_supported&code=[redacted-id]
+- Springer, Anthropometry of Eyelids (chapter preview) — https://link.springer.com/chapter/10.1007/978-1-4419-1788-1_35?error=cookies_not_supported&code=21f020ba-3006-45f9-adf6-865ac4f324c1
 - PubMed, Anthropometry of Asian eyelids by age — https://pubmed.ncbi.nlm.nih.gov/18349663/
 - KoreaMed, J Korean Soc Plast Reconstr Surg 1999;26(6):1131-1137 — https://koreamed.org/SearchBasic.php?RID=2119636
 - SciELO, Morphometric Analysis of the Palpebral Fissure and Canthal Distance in Serbian Young Adults, Int. J. Morphol. 38(5):1381-1385, 2020 — https://www.scielo.cl/pdf/ijmorphol/v38n5/0717-9502-ijmorphol-38-05-1381.pdf

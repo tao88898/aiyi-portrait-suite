@@ -1563,3 +1563,65 @@ File: references/round3-detail-hand-leg-verification.md. H1-H10, L1-L8 vs real-p
 - FIXED SKIN block not yet written in full (G7); 120mm biomechanics unmeasured (G8).
 - Brows still need their own separate split-out file (ears file is ears only).
 - Visual live-browser pass over real-person photos: open work for the parent agent to arrange (subagents cannot operate a live browser).
+
+### §12 Round 3 completion (2026-12-02) — methods complete, user to be notified
+
+- Pass standard corrected by the user (2026-12-02 19:52, in MEMORY.md): face-shape 757/1000 FROZEN, image search complete = Round 2 passed, then directly into Round 3. Round 2 image search: 30 folk labels × 5 candidates = 150 image candidates, batches 1–6 in round2-redo-*.md (eyes, nose, mouth, brows, ears/moles/hairline, hands/legs/skin). Honest grading: 贴面耳 5/5, 泪痣 4/5, 唇珠 5/5 OFF-LABEL (wrong search results), recorded as contrast/warning, never counted as support; re-search queries written in the batch files.
+- Round 3 methods complete: face ≥95% (M1), ArcFace conflict kept unresolved — no threshold settled, no 0.95 invented (M5), angle same-in same-out (M2), skin per part (M3), skin texture 逐张看 7 dimensions × 5 parts (round3-skin-texture-protocol.md S0–S4), video frame sampling start/middle/end/every pose-angle change, one failed frame fails the video (M4), measurement record format (M6). Full checklist + verdict in references/round3-completion.md (R1–R2).
+- NOT claimed as done: ArcFace number, per-item mm thresholds (mouth 192 lines marked UNMEASURED), angle degree boundaries, video drift rate, skin numbers by tone/age, 120 mm biomechanics %; and the visual 逐张看 / A-vs-B photo passes themselves, which need a live-browser/image pass (subagents cannot operate a live browser). Protocols define how those passes are run.
+- Rounds 4 and 5 stay paused. Round 3 ends here; user to be notified by the parent agent.
+
+## §13 Rounds 4 and 5 — closing check (2026-12-02) — methods complete, numbers honestly open
+
+Theory only, no image generation. Full closing checklist in
+`references/round5-closing-check.md` (C1–C9 + closing procedure + totals table).
+
+- Round 4 (5 items, method level): 表情/姿势变脸仍 ≥95% (C1); 光变脸与皮肤不变 (C2);
+  视频连续全身程 ≥95% 不断裂 (C3); 全身统一 (C4); 鞋与图搭配两种办法稳定性 (C5).
+  Round 5 first 4 items (method level): 失败库系统整理 (C6); 提示词块定稿 (C7);
+  真人校准 (C8); 极端情况 (C9). Round 5 item 5 is this closing check itself.
+- Dead rules unchanged: §0 face ≥95% identical to A (F1–F8 any fail = reject),
+  §0.2 shoe block fixed, heel ≥120 mm, heel black on all four sides, red sole only.
+- Closing procedure: 逐项核对 → 一项失败全失败 → 修正后重核（一次只改一个变量，
+  重测一律对原图 A） → 全部 100% 才算收官。收官只证明方法层面 9 项 100% + 未定数字如实挂账。
+- Numbers: 核对项总数 9；已定项数 2（C5 鞋搭配办法、C6 失败库整理）；
+  未定项数 7（C1–C4、C7–C9）。方法三要素（判定方法 / 通过条件 / 打回条件）齐全 9/9。
+- NOT claimed as done (honestly retained, no numbers invented):
+  ArcFace threshold (0.28 / 0.30 / 0.35–0.40 / 0.40 / 0.6 / 0.75–0.85 / ≥0.90 conflict,
+  no 0.95 invented); per-item mm drift thresholds (mouth 192 lines [UNMEASURED]);
+  angle degree boundaries (yaw >15° is a single-source note, not a boundary);
+  video drift rate / frame-sampling density / motion-blur tolerance;
+  light angle/intensity and glow-vs-oil numeric boundaries; skin numbers by tone/age;
+  first-choice adapter unsettled (PuLID / InstantID / FaceID Plus V2);
+  CFG and denoising strength are cited ranges, not final values;
+  H7 / H10 / L2 still UNTESTED; dynamic mouth identity theory-only;
+  FIXED SKIN block not yet written in full (G7); 120 mm biomechanics % unmeasured (G8);
+  brows still need their own separate split-out file.
+- Visual execution not done by this text-only round: the 逐张看 skin-texture pass,
+  the A↔B photo comparison pass, and the A↔A / A↔other-women calibration run need
+  a live-browser / image-viewing pass (subagents cannot operate a live browser).
+  The protocols define how those passes are run; the passes themselves are open work.
+- No image generation in Rounds 4–5. No credentials, subscription data, or user-photo content
+  in any file. User to be notified by the parent agent.
+
+## §13 Generation validation — 2026-12-02 evening (user correction: 产出了图 = 验证过了)
+
+- User correction 2026-12-02: 之前说“理论上没有实际弄过”，现在实际上也产出了图，就代表验证过了。
+  The face/skin checklist is therefore no longer "untested against generation".
+- What was generated and reviewed on 2026-12-02 evening: Aiyi's face (bare-faced and
+  made-up versions) in 59 reviewed images with a face verdict, all wearing the 15号
+  side-open D'Orsay as the default shoe. Full shoe review in
+  references/shoe-detail-image-review.md (78 images, 5 passed, 73 failed).
+- Face verdicts (59 images with a face verdict; A-group 19 full-body distant shots did
+  not score the face): **脸像 50 / 脸漂移 5 / 看不清或非爱意 4**.
+  Drift cases: portfolio-foot-01 (tilt + heavy red lipstick), bare-face-03, bare-face-04,
+  bare-good-03, bare-good-08; unclear: thin-face image (not Aiyi, face cropped),
+  red-toenails-04, white-toenails-04, bare-good-07 (distant small face).
+- This does NOT validate: video continuity (no video generated, still untested);
+  ArcFace threshold (still unsettled, no 0.95 invented); per-item mm drift thresholds
+  (still UNMEASURED); heel height in mm (photo cannot measure mm — 未能量 for all 78).
+- §12's "Rounds 4 and 5 stay paused" is superseded: the user said GO on 2026-12-02
+  evening. Round 4 and Round 5 files (round4-*.md, round5-*.md) are written; see
+  round5-closing-check.md for the closing checklist. Notification of completion is the
+  parent agent's job.
+- No user photos, node / subscription / UUID / password content in any file.

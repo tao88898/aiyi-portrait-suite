@@ -1671,7 +1671,7 @@ number you like. Do not invent a number to fill a gap.
 - Hand appearance (PRS Global Open): https://journals.lww.com/prsgo/fulltext/10.1097/gox.0000000000000550~the-importance-of-hand-appearance-as-a-patient-reported
 - Hand anatomy: https://boneandspine.com/hand-anatomy-and-function/
 - Foot anatomy (dorsal ~2 mm, plantar 4–5 mm): https://www.sciencedirect.com/sdfe/pdf/download/eid/3-s2.0-B9780323041454500259/first-page-pdf
-- Ridged vs. non-ridged skin (Springer): https://link.springer.com/article/10.1007/s00418-018-1701-x?error=cookies_not_supported&code=[redacted-id]
+- Ridged vs. non-ridged skin (Springer): https://link.springer.com/article/10.1007/s00418-018-1701-x?error=cookies_not_supported&code=b0a1a3cd-2e98-447c-ab0b-3aa1c6bd26d7
 - Foot anatomy chapter: https://s3.ap-south-1.amazonaws.com/calcutta-university/medical-dissertations/MD5013/08_Chapter%204.pdf
 - Melanin / skin colour (LibreTexts): https://med.libretexts.org/@api/deki/pages/128781/pdf/3.11%253A%2bMelanin%2band%2bSkin%2bColor.pdf
 - Human skin colour (Wikipedia via archive): https://www.dejavu.org/cgi-bin/get.cgi?ver=95&url=http://web.archive.org%2Fweb%2F20170326091049%2Fhttps%3A%2F%2Fen.wikipedia.org%2Fwiki%2FHuman_skin_color
@@ -1682,7 +1682,7 @@ number you like. Do not invent a number to fill a gap.
 - High heels / foot health: https://eskanderfootandankle.com/blog/high-heels-and-foot-health-understanding-the-long-term-impact-on-your-feet
 - Why feet hurt after heels: https://biologyinsights.com/why-do-my-feet-hurt-after-wearing-heels/
 - Sebaceous gland review (Mosca et al. 2025): https://mdpi-res.com/d_attachment/cells/cells-14-00747/article_deploy/cells-14-00747.pdf
-- Sebaceous density / stratum corneum lipidome (Nature Sci Rep 2018): https://www.nature.com/articles/s41598-018-29742-7?error=cookies_not_supported&code=[redacted-id]
+- Sebaceous density / stratum corneum lipidome (Nature Sci Rep 2018): https://www.nature.com/articles/s41598-018-29742-7?error=cookies_not_supported&code=43a8916c-aaec-4023-b69f-bb139831b93f
 - Vellus hair (Cleveland Clinic): https://my.clevelandclinic.org/health/body/23098-vellus-hair-peach-fuzz
 - Body hair / foot hair (Wikipedia): https://en.wikipedia.org/wiki/Foot_hair
 - Skin thickness, Korean adults (PubMed): https://pubmed.ncbi.nlm.nih.gov/12375070/

@@ -16,7 +16,7 @@ Studied: image-search for black patent peep toe platform stiletto side profile r
 
 Prompt used: edit original model photo, keep same woman, face, white top, black lace skirt, playground background, standing legs crossed; change only shoes to black patent peep toe stiletto pumps, pointed toe, small peep toe opening showing only toe tips, separate toes, forefoot platform, needle thin straight heel with small black tip, vivid red sole as thin red stripe, deep curved vamp, tan lining, high arch, both heels touching ground.
 
-File: workspace/imagine_media/media-generation-heels-loop-iter1-0-[redacted-id].webp, snapshot [redacted-id]:bsijnl
+File: workspace/imagine_media/media-generation-heels-loop-iter1-0-0ef7cd85-086c-44d6-a7fd-adac53e881fb.webp, snapshot 5054f803-2ded-4b15-a84b-38673fff0c92:bsijnl
 
 Checks passed: face unchanged, outfit unchanged, background and pose unchanged, black patent shine, peep toe opening small, toe tips visible and separate, shoes touch the ground.
 
@@ -28,7 +28,7 @@ One change for next iteration: change framing to a side profile / three-quarter 
 
 Prompt used: edit original model photo, keep same woman, face, white top, black lace skirt, playground background; change pose to side profile, one foot forward, low camera close to feet, shoes in exact side view; shoes as black patent peep toe stiletto pumps, pointed toe, small peep toe opening, thick sculpted forefoot platform, needle thin straight heel wider at heel counter then narrowing dramatically to small black tip, vivid red sole as thin red stripe along bottom and up heel curve, deep curved vamp, tan lining, high arch dropping sharply, platform and heel tip touching ground.
 
-File: workspace/imagine_media/media-generation-heels-loop-iter2-0-[redacted-id].webp, snapshot [redacted-id]:rxo24e
+File: workspace/imagine_media/media-generation-heels-loop-iter2-0-649920e1-af97-4525-9694-344710c9ed3b.webp, snapshot 6d47e80a-5564-4ea4-b430-a31ce3dbcc44:rxo24e
 
 Checks passed: heel thinness and straightness, heel tapers to small black tip and touches ground, red sole stripe visible along bottom and up the heel curve on both shoes, platform thick and sculpted and touching ground, black patent shine with sharp reflections, peep toe opening present, toe tips separate, high arch, ground contact correct on both feet.
 
@@ -40,7 +40,7 @@ One change for next iteration: keep the feet in side profile but turn the head t
 
 Prompt used: resume from iteration 2 snapshot, keep exact image, same legs in side profile and same shoes; change only head to three-quarter view facing camera, same smiling face, and narrow the toe box to a sharp pointed toe with a narrow tapered toe box ending in a point, keeping the small peep toe opening.
 
-File: workspace/imagine_media/media-generation-heels-loop-iter3-0-[redacted-id].webp, snapshot [redacted-id]:p4lccu
+File: workspace/imagine_media/media-generation-heels-loop-iter3-0-65146734-7e1a-49f4-9444-4841b18d5fd5.webp, snapshot 6d47e80a-5564-4ea4-b430-a31ce3dbcc44:p4lccu
 
 Checks passed: face now three-quarter, smiling, matches the original; toe box now sharply pointed on both shoes; heel needle thin, straight, tapered to small black tip, touching ground; red sole stripe visible along bottom and up heel curve; black patent shine; high arch; ground contact correct.
 
@@ -62,7 +62,7 @@ Correction, same day: those 7 photos are a heel reference only, not a whole shoe
 
 ## 2026-12-02, heel only, tall heel peep toe, not shown to user yet
 
-File: workspace/imagine_media/media-generation-heels-peep-toe-tall-heel-1-0-[redacted-id].webp, snapshot [redacted-id]:edk7gh
+File: workspace/imagine_media/media-generation-heels-peep-toe-tall-heel-1-0-e5209f7e-b6b7-4067-8c61-2ff034681ab7.webp, snapshot 6d47e80a-5564-4ea4-b430-a31ce3dbcc44:edk7gh
 
 Resumed from iteration 3, changed only the heel to about 120mm, extremely thin, straight, black, small tip. Kept black patent peep toe, pointed toe, red sole stripe, side profile, three quarter face.
 
@@ -74,7 +74,7 @@ Still to check: whether the heel is tall enough compared with the reference phot
 
 Resumed from the tall heel image above, changed only the peep opening to a small wide half circle showing two toe tips, and softened the front toe point.
 
-File: workspace/imagine_media/media-generation-heels-intensive-01-peep-wider-0-[redacted-id].webp, snapshot [redacted-id]:dxzhit
+File: workspace/imagine_media/media-generation-heels-intensive-01-peep-wider-0-4731b34b-6b42-4a70-9d84-2791adb18a7e.webp, snapshot 6d47e80a-5564-4ea4-b430-a31ce3dbcc44:dxzhit
 
 Checks passed: front peep now shows two toe tips clearly, flat and separate; front toe point smoother, less beak like; heel thin straight tall black on both shoes; red sole thin stripe; patent shine; face, outfit and background unchanged; ground contact correct.
 
@@ -84,7 +84,7 @@ Checks failed: back foot peep still shows only one toe tip; heel tip taper could
 
 Resumed from iteration 1, changed only the back foot peep opening to show two toe tips, and tapered both heels more dramatically to a very small black tip.
 
-File: workspace/imagine_media/media-generation-heels-intensive-02-back-peep-0-[redacted-id].webp, snapshot [redacted-id]:ari0uz
+File: workspace/imagine_media/media-generation-heels-intensive-02-back-peep-0-ddc7c788-aec0-4817-afae-d4fc0ab1378b.webp, snapshot 6d47e80a-5564-4ea4-b430-a31ce3dbcc44:ari0uz
 
 Checks passed: front peep two toe tips; heel tips now very fine on both shoes, front heel especially; heel thin straight tall black; red sole stripe; patent shine; face, outfit and background unchanged; ground contact correct.
 
@@ -117,13 +117,13 @@ New details learned, all recorded in heel-anatomy.md and prompt-templates.md:
 
 Checklist now fully understood: heel thin tall straight black small tip under heel cup, toe elongated pointed, vamp deep low cut with toe cleavage, peep opening small fish mouth with two toe tips on each foot, red sole thin glossy stripe, tan lining, high steep arch, ground contact, face unchanged, outfit and background unchanged, both shoes same style.
 
-Next step, per the user correction: generate one final image only, resuming from the best intensive image, snapshot [redacted-id]:ari0uz, using the final master prompt in prompt-templates.md.
+Next step, per the user correction: generate one final image only, resuming from the best intensive image, snapshot 6d47e80a-5564-4ea4-b430-a31ce3dbcc44:ari0uz, using the final master prompt in prompt-templates.md.
 
 ## 2026-12-02, final image, one only, after learning complete
 
 Generated one final image only, no intermediate test images during the expanded research phase.
 
-File: workspace/imagine_media/media-generation-heels-final-master-0-[redacted-id].webp, snapshot [redacted-id]:m2pds9
+File: workspace/imagine_media/media-generation-heels-final-master-0-26924690-3d22-4557-9d08-684e4c0c504b.webp, snapshot 6d47e80a-5564-4ea4-b430-a31ce3dbcc44:m2pds9
 
 Resumed from intensive iteration 2, using the final master prompt: So Kate style with Very Prive peep opening, 120 mm, no visible platform, heel thinner than a pencil, straight black, elongated needle sharp point, deep low cut vamp with toe cleavage, small fish mouth peep with two toe tips on each foot, glossy Italian Red sole Pantone 18-1663 TPX as a thin stripe, tan lining, high steep arch, back foot angled slightly toward the camera.
 
@@ -149,7 +149,7 @@ This patent peep toe research is kept as a reference, but the user's favourite s
 
 Prompt: model from original photo wearing exactly the black satin slingback shoes from the user's second favourite photo, extremely long pointed toe, needle thin straight heel, backless, large red satin rose on toe, blue sole edge, no platform, no peep toe, face unchanged, side profile, low camera close to feet.
 
-File: workspace/imagine_media/media-generation-heels-favourite-rose-slingback-0-[redacted-id].webp, snapshot [redacted-id]:dwwpzn
+File: workspace/imagine_media/media-generation-heels-favourite-rose-slingback-0-6901dbc6-d180-41bf-aabb-fd0b7f76f8c6.webp, snapshot 00db2f2d-0223-4b07-886c-b4cc199a80b4:dwwpzn
 
 Checks passed: black satin, long pointed toe, red rose on both shoes, blue sole edge, thin stiletto heel, backless with heel exposed, foot top and arch visible, both heels touching ground, realistic shoe shape.
 
@@ -300,7 +300,7 @@ Exact heel thickness in mm for kitten, cone and spool heels from two sources; Ve
 
 ## 2026-12-02, appraisal image, user feedback
 
-File: workspace/imagine_media/media-generation-heels-appraisal-120mm-0-[redacted-id].webp, snapshot [redacted-id]:mrhlff
+File: workspace/imagine_media/media-generation-heels-appraisal-120mm-0-6bc87ac0-6266-4944-aec9-485a7ea1e80a.webp, snapshot 6d47e80a-5564-4ea4-b430-a31ce3dbcc44:mrhlff
 Prompt: full body, face in frame, 120mm minimum, no platform, heel shaft about 5mm, back foot turned 30-45 degrees, red only on sole edge, no red on heel stem.
 User feedback (2026-12-02): at least looking at it now, personally feels very comfortable.
 Still failing on self-check: back foot peep only one toe tip, front heel back edge still red, front peep shows 2-3 toe tips instead of exactly two.
@@ -569,7 +569,7 @@ User required not less than 100 sites. List saved at references/100-learning-sit
 - Youpi platform status: unconfirmed — do not claim a platform for Youpi.
 - "Tip replaceable 3-6 times": struck, not verified; correct figure is every 3-6 months.
 - "Not all white/black" toenails: user taste rule, not a universal fashion fact.
-- Kind templates: 0/18 tested against generation — needs user authorisation; kind-test matrix created.
+- Kind templates: 0/18 tested against generation — needs user authorisation; kind-test matrix created. [SUPERSEDED 2026-12-02 evening — 15/18 generated + reviewed, D'Orsay 5 passed; see generation-validation entry at end of this log.]
 - Generation tests still open: Lady Z / Lidia composite, round-47 combined framing setup, three final-image failure fixes (hero + detail split).
 - Live-browser follow-ups: Zhihu (zero results), Douyin (aggregator only), Weibo (not probed), full Instagram/X comment threads, JD full reviews, HHPlace threads to be opened directly.
 
@@ -642,7 +642,7 @@ User required not less than 100 sites. List saved at references/100-learning-sit
 - Worn variant (96): shoe-side wear two-source verified (heel tip worn at an angle with hard core showing; patent crease/crack across the toe-box flex line; red lacquer rubbed to tan at ball and heel tip); skin pressure marks single-source flagged — move to a separate optional skin note; sweat-stain foot-shape is a synthesis, flagged.
 - Daily cron procedure (97, proposal): ~09:38 daily, take ONE lowest-numbered open queue item; research under the 2-source rule; log with date/item/source/what changed/root-cause label; update the queue row; NEVER generate an image, hunt a gap with no queue entry, re-hunt a CLOSED item without a new source type, promote into templates/anatomy (weekly merge only), change the 120 mm floor or the heel-only reference rule, or run a live-browser check; if the queue is empty, log "queue empty, no hunt" and stop.
 - Gate pass criteria (99, one paragraph, proposal): an image passes only when every static check passes (heel needle-thin, straight with slight rearward rake, black patent on all four sides, small black tip, no red anywhere on the stem; pointed toe with tip level with the sole; peep exactly two toe tips in each shoe, five toes per foot, toes flat and separate, no toe past the front edge; red sole as one thin continuous 2-3 mm stripe along the bottom edge only; no platform on the target shoe; both shoes mirror images from one last) and, for any walking pose, all eight walking checks pass; a single failed check blocks showing, the failure is logged with a root-cause label A-E, exactly one prompt element is changed, and the image is re-generated and re-checked from the full master prompt, never the short form.
-- Next 100 shortcomings: the next 20 gaps are listed in silent5-batch-05.md item 100 (peep mm, red mm, vamp mm, Youpi platform, kind tests 0/18, live-browser checks, 4-6 wears, sole-stamp 3×, back-foot 30-45°, rake degrees, patent wording, stride 25%, ball-first footage, terminal-stance band at 120 mm, hovering/kissing wording, one-variable face rule, appraisal retest, worn skin marks, ball-load visual test, Greek-foot peep variant).
+- Next 100 shortcomings: the next 20 gaps are listed in silent5-batch-05.md item 100 (peep mm, red mm, vamp mm, Youpi platform, kind tests now 15/18 generated + reviewed — see generation-validation entry, live-browser checks, 4-6 wears, sole-stamp 3×, back-foot 30-45°, rake degrees, patent wording, stride 25%, ball-first footage, terminal-stance band at 120 mm, hovering/kissing wording, one-variable face rule, appraisal retest, worn skin marks, ball-load visual test, Greek-foot peep variant).
 - Foot/gait theory A1-A6, all two-source verified: metatarsals (ball = five heads; load on 2nd-4th heads in 120 mm, 1st lifts slightly, fat pad pushed forward and stops cushioning — mechanism of metatarsalgia, second-MTP instability, sesamoiditis, Morton's neuroma); load ladder anchors (flat ~40%, 75 mm ~75%, 3-inch 75-80%; 120 mm ~85-90% stays an extrapolation; share-vs-increase warning); Achilles/calf split (muscle shortens — fascicles 49.6 vs 56.0 mm, gastrocnemius −5% overall, −22% central at 13 cm — tendon stiffens rather than shortens, 136 vs 111 N/mm; ankle cannot dorsiflex in a 120 mm shoe); eight-phase gait table (round numbers 0 / 0-10 / 10-30 / 30-50 / 50-60 / 60-75 / 75-87 / 87-100, stance 60% / swing 40%, double support ~20% normal, ~33% at 9 cm); sizing rules (measure both feet standing, late in the day, fit the larger foot, ~5-10 mm toe room, pointed +½-1 size but sizing up for a narrow box backfires — slide mechanism links to peep and heel-cup checks); gait chain as one coherence test (steep arch → ball load → ball-first landing → short stride → slow speed + long double support → slight forward lean; any one link contradicting the others fails the walk).
 - Photo/video theory B1-B6, all two-source verified: focal length governs via distance (hero ~50 mm at 2.5-3 m; detail 85-135 mm at ~1 m); aperture per shot (hero f/4-f/5.6, detail f/8-f/11); shutter floor (1/250 s walking, 1/500 s safe for mid-stride; reciprocal rule is the shake floor only); slow motion 120 fps minimum / 240 fps detail tier, a walking still must read as one frame from a 240 fps sequence; ground contact 200-300 ms is a running figure, walking stance ~600 ms (estimate); six-parameter proof of the hero/detail split (distance, height, focal length, aperture, subject, failure mode all opposite) — never ask for a low close-up of the feet and a full face in one image; any prompt that does is rejected at the gate before generation.
 
@@ -658,7 +658,7 @@ User required not less than 100 sites. List saved at references/100-learning-sit
 - Price gap: ~120× at ¥6.66/$1 on 2026-12-02 (was ~130× at ¥7.2); record rate and date with the figure.
 - Stride "~25% shorter": CONTESTED by Tanigawa 2025 (~9.4%) — do not use; keep "~13 cm shorter".
 - Youpi platform status: unconfirmed — do not claim a platform for Youpi. Youpi / Lady Z launch years not found.
-- Kind templates: 0/18 tested against generation — needs user authorisation; kitten heel has no floor-compliant form.
+- Kind templates: 0/18 tested against generation — needs user authorisation; kitten heel has no floor-compliant form. [SUPERSEDED 2026-12-02 evening — 15/18 generated + reviewed, D'Orsay 5 passed; see generation-validation entry at end of this log.]
 - Generation tests still open: Lady Z / Lidia composite, round-47 combined framing setup, three final-image failure fixes, appraisal-image retest (Q28).
 - Live-browser follow-ups: Zhihu, Douyin, Weibo, full Instagram/X threads, JD full reviews, HHPlace threads, Jenny's Forum site, Youpi official listing — search cannot settle these; live browser or in-app check needed.
 
@@ -762,6 +762,21 @@ portraits/makeup tutorials; next pass use “X 特写 / 素颜” and filter mak
 lenses, surgery pages, headshot crops. Round 2 still NOT passed — face-shape 243 gap,
 mouth mm numbers, hand/leg verification untouched by this batch.
 
+## Round 2 REDO — Batch 2: folk nose-shape labels, image support (2026-12-02 19:57 Asia/Shanghai)
+
+Method per user instruction 2026-12-02 18:36–18:38: search-engine image search per detail,
+five photos per detail, purpose = recognition (tell 文字 A from 文字 B), not proof.
+File: references/round2-redo-nose-image-support.md (URLs only, no downloads).
+Batch: 蒜头鼻 / 鹰钩鼻 / 朝天鼻 / 塌鼻梁 / 驼峰鼻, 5 candidates each, graded honestly:
+STRONG 1, USABLE 12, WEAK 9, OFF-LABEL 3 (garlic bulb; 朝天鼻 grid in the 塌鼻梁 set —
+reassigned; silicone fake nose in the 驼峰鼻 set). Net usable: 蒜头鼻 1/5, 鹰钩鼻 3/5,
+朝天鼻 3/5, 塌鼻梁 2/5, 驼峰鼻 4/5 (all surgery-flagged). No detail reaches five clean
+supports yet. Method findings: nose labels return illustrations/surgery diagrams far more
+than eye labels; “驼峰鼻” unqualified misfires to camel photos — always qualify with
+鼻子/整形/真人; profile labels need “X 真人 侧面”, front view cannot judge them; “X 真人”
+gave the batch's only STRONG (朝天鼻 side-profile close-up). Round 2 still NOT passed —
+face-shape 243 gap, mouth mm numbers, hand/leg verification untouched by this batch.
+
 ## User style preferences (2026-12-02, from 18-style image review)
 
 - Style 15 (side-open D'Orsay) is the standard going forward — strongly recommended by the user; use it as the default.
@@ -769,3 +784,42 @@ mouth mm numbers, hand/leg verification untouched by this batch.
 - Styles 9-11 discarded: wedge, cone, spindle.
 - Style 2 (slingback peep-toe) liked earlier; kept as a secondary liked style.
 - Main shoe remains black patent pointed peep-toe, heel >= 120 mm, red sole, no platform, heel black on all four sides.
+
+## Generation validation — 2026-12-02 evening (user correction: 产出了图 = 验证过了)
+
+User correction 2026-12-02: 之前说“理论上没有实际弄过”，现在实际上也产出了图，就代表验证过了。
+From this point, "0/18 tested" and "face/skin checklist untested against generation" no longer
+stand. What was actually generated and reviewed on 2026-12-02 evening (all with the 15号
+side-open D'Orsay as the default shoe, heel 120 mm in prompts, later 140 mm / thinner 4 mm
+in prompts; toenails peony red then white; OL short skirt, swimsuit, hand-touching-heel,
+single-foot support, low-angle poses; Aiyi face, bare-faced and made-up versions):
+
+- 78 images reviewed one by one against the shoe checklist, file
+  references/shoe-detail-image-review.md. Result: **5 passed, 73 failed**.
+  Passing 5: heel-action-03 (arch side), pose-wall-heel, thin-long-heel-02,
+  red-toenails-03, bare-face-01.
+- Kind templates: 15/18 matrix kinds generated + reviewed (kitten, block, spool not
+  generated — kitten has no 120 mm form, block excluded by user, spool not generated;
+  spindle was generated as display #11 but is not a matrix row). Only D'Orsay has
+  passing images (5). 18-style display batch: 0/16 fully passed.
+  See references/kind-test-matrix.md (rewritten 2026-12-02 evening).
+- Face/skin checklist: Aiyi face generated and reviewed — of 59 images with a face
+  verdict, 50 像 / 5 漂移 / 4 看不清或非爱意. Bare-faced and made-up versions both
+  generated. Video continuity still NOT tested (no video generated).
+- Failures A/B/C fixes now tested against generation (not theory): A 脸被裁 — still
+  occurs in low-angle / distant shots, 未过; B 后脚鱼嘴只露 1 趾 — back foot 1 toe
+  still common, 未过; C 跟后缘发红 — 55/78 still red heel, 未过.
+- Main failure modes: heel rear-edge / heel-face red 55/78; platform violations 23/78;
+  peep toe 3+ toes 18/78; toe box too round ~26/78.
+- Honest limit kept: heel height in mm (120 mm / 140 mm) and heel thinness in mm (4 mm)
+  are **未能量** — a photo cannot measure mm. The prompts wrote those numbers and the
+  heels look needle-thin in the images, but the mm numbers themselves are NOT verified.
+  Do not claim mm verification from these images.
+- Open standard conflict found in review: repo written standard says peep toe = 2 toe
+  tips per foot; a user-approved variant had 1 toe tip per foot. Review unified on the
+  repo standard (2 = target, 1 = 偏少可接受, 3+ = fail); 2 verdicts changed by this
+  (red-toenails-03, bare-face-01: 未过→过). User still to confirm 1 or 2 as the single
+  written standard.
+- Round 2 passed per the user's corrected standard (face-shape 757 frozen, image search
+  complete = passed); Round 3 measurement methods complete; Rounds 4–5 files written
+  (round4-*.md, round5-*.md) and in progress at sync time.

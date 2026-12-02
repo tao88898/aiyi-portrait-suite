@@ -142,7 +142,7 @@ always the big toe) decides what the opening reveals.
 - https://theluxurycloset.com/us-en/women/christian-louboutin-nude-patent-very-prive-120mm-peep-toe-pumps-size-355-p22043 — Very Prive: rounded peep toes, 12 cm heels.
 - http://anjaliesa.com/blog/louboutin-very-prive-size-guide/ — Very Prive 120 with platform, "makes 120 mm feel like 90 mm"; opening decides the size; toes touching the opening = go half a size up.
 - https://poshmark.com/listing/Christian-Louboutin-Very-Priv-120-PeepToe-Patent-Leather-Pumps-Size-37-664ebe62b9db3a380fd067df — platform height 0.5 in; shorter toe box.
-- https://offerup.com/item/detail/[redacted-id] — hidden platform 25 mm / 1 in (conflicts with the 0.5 in above — flagged, not resolved).
+- https://offerup.com/item/detail/f67a6a27-e866-341f-985e-4ea9c836e4d9 — hidden platform 25 mm / 1 in (conflicts with the 0.5 in above — flagged, not resolved).
 - https://www.grailed.com/listings/109492345-christian-louboutin-christian-louboutin-very-prive-120-peep-toe — peep toe with low-dipped vamp; 3/4 in red platform (third, different figure).
 - Image-search: "Christian Louboutin Very Prive 120 black patent peep toe" — three-quarter view, open toe box revealing insole, thick platform, red sole; "peep toe pump oval opening toes" — small oval cutout exposing toe tips, rounded toe box.
 

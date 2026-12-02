@@ -22,7 +22,7 @@ in the prompt/anatomy, verification status. This file proposes changes only; the
   https://hhplace.org/topic/2914-lies-about-heel-height/ ,
   https://hhplace.org/topic/5700-jennys-high-heel-chat-room/
 - Jenny's High Heel Forum / chat — the original board HHPlace spun off from,
-  members3.boardhost.com/jennyheels ; SPiNChat room "[redacted]/high-heels", active ~10 years
+  members3.boardhost.com/jennyheels ; SPiNChat room "Jenny@come.to/high-heels", active ~10 years
   (named inside the hhplace.org threads above).
 - nsfwdog.com — "Highheels GW" subreddit description (heels must be ≥ 4 inches / 10 cm,
   heels must be the focus of the photo/video). https://nsfwdog.com/feature/styling/highheels-gw
