@@ -1,0 +1,81 @@
+# NUMBERS.md — structured numbers and rules, 2026-12-02
+
+Do not invent a number that is listed here as unmeasured. Single-source items are flagged [single-source]; do not promote them as settled.
+
+## Hard rules
+
+| Rule | Value | Source / status |
+|---|---|---|
+| Heel height, target shoe | >= 120 mm, never below 12 cm | User hard rule, 2026-12-02 |
+| Heel height, measurement size | EU 37/38 | Manolo Archives + Mytheresa EU 38 + Neiman, 2026-12-02 |
+| So Kate heel by size | 115 mm at EU 35-37, 120 mm at EU 38+ | Avantelle, 2026-12-02 [single-source] |
+| Platform, target shoe | 0 mm | Master prompt, 2026-12-02 |
+| Platform, Very Prive 120 | 15-20 mm by version: original 15-17 mm, New 19-20 mm | Multiple listings, 2026-12-02; no single exact figure |
+| Effective pitch | Heel height minus platform height | Two-source verified, 2026-12-02 |
+| Heel shaft diameter | About 5 mm | Wikipedia / SATRA lineage, 2026-12-02 [single-source lineage] |
+| Heel tip | Separate small black rubber cap, about 5 mm wide, on a metal dowel | Miu Miu official 5I794E + master prompt, 2026-12-02 |
+| Heel tip width at ground | Under 1 cm | Ground diameter under 1 cm, Wikipedia stiletto heel, 2026-12-02 |
+| Pointed toe extension | 15-20 mm beyond the toes | Master prompt, 2026-12-02 |
+| Last width, So Kate | About 78 mm | Master prompt, 2026-12-02 |
+| Toe clearance past longest toe | About 1 cm | Master prompt, 2026-12-02 |
+| Red sole | Pantone 18-1663 TPX, glossy Italian Red lacquer, 3 layers, thin stripe about 2-3 mm in side view, bottom edge only | Coveti + buying guide + Dewu, 2026-12-02; stripe mm is an estimate, do not state as measured |
+| Sole thickness | 1.8-2.5 mm leather | Master prompt, 2026-12-02 |
+| Heel lift, maximum | At most a quarter inch | Master prompt, 2026-12-02 |
+
+## Peep toe and toes
+
+| Item | Value | Source / status |
+|---|---|---|
+| Peep opening, toes shown | Tips of 2 toes on each foot, 5 toes per foot | Master prompt, 2026-12-02 |
+| Peep opening, shape | Small oval / half-circle / teardrop; rear edge ahead of nail beds, upper edge above toenails | Master prompt + round 2, 2026-12-02 |
+| Peep opening width in mm | Unmeasured, do not invent | Learning queue Q2, 2026-12-02 |
+| Peep failure, dynamic | Foot slides forward after about 10 minutes of walking; 2-tip peep becomes 1-tip peep; sizing up worsens slide | Fashionforward + Macy's reviews + PurseForum, 2026-12-02 |
+| Back-foot turn | 30-45 degrees toward camera; below ~30 degrees peep stays hidden, above ~45 degrees foot foreshortens | Project test value, bounds two-source verified, 2026-12-02 [single-source figure] |
+| Vamp depth in mm | Unmeasured, do not invent | Learning queue Q4, 2026-12-02 |
+| Vamp, ratio | About 55-60% of shoe length, about 1.5x toe-box length | Photo-ratio method, 2026-12-02 [single-source / ratio only] |
+| Mule vamp coverage | 60-65% of foot length | Solefina + mychonly + shoesneed, 2026-12-02 |
+| Ankle strap position | About 1.5 cm above the malleolus; one finger of space | Shoesneed + Diffsense + Gridgrab, 2026-12-02 |
+
+## Other heel kinds (natural heights; guard notes apply — below-floor kinds are never the main model)
+
+| Kind | Height | Tip / base |
+|---|---|---|
+| Kitten heel | 38-50 mm | Tip 8-12 mm, base 10-15 mm |
+| Block heel | 25-100 mm, sweet spot 60-75 mm | Base diameter 25-40 mm |
+| Cone heel | 50-90 mm | Tip 12-18 mm, top 22-30 mm |
+| Spool heel | 57-110 mm | Width in mm unfindable; waist about 60% of top/base width |
+| Mary Jane block | 40-65 mm; platform version 8-13 cm heel | — |
+| Square toe | 90 mm (Bottega) | — |
+| D'Orsay, Khaite Jett | 45 mm and 85 mm | — |
+| T-strap | 8 cm / 80 mm | — |
+| Stiletto boot | 85-120 mm | Shaft example 330 mm |
+| Platform pump, Lady Peep 150 | 150 mm heel, 30-50 mm platform, feels like 100-110 mm | — |
+| Very Prive 120 | 120 mm heel, 15-20 mm platform, feels like 90-100 mm | — |
+
+## Gait and framing
+
+| Item | Value | Source / status |
+|---|---|---|
+| Forefoot load at 120 mm | About 90% ball / 10% heel | Master prompt, 2026-12-02; labelled extrapolation, not directly measured |
+| Forefoot load at 75 mm | Up to 75% of body weight | Foot/arch anatomy, 2026-12-02 |
+| Stride, 120 mm vs low heel | About 13 cm shorter (13.46 cm) | Tanigawa 2025, 2026-12-02; "~25% shorter" is CONTESTED, do not use |
+| Ground contact, walking | 200-300 ms (running figure); walking stance about 600 ms, estimate | Foot-strike video method, 2026-12-02 |
+| Video frame rate | 120-240 fps; 30 fps gives only 6-9 frames per ground contact | Round 2 video framing, 2026-12-02 |
+| Hero shot | 2.5-3 m away, waist height about 100 cm, about 50 mm lens, f/4-f/5.6 | Silent 5 rounds, 2026-12-02 |
+| Shoe detail shot | About 1 m away, ankle height, 85-135 mm lens, f/8-f/11 | Silent 5 rounds, 2026-12-02 |
+| Walking still shutter | 1/250 s minimum, 1/500 s safe for mid-stride | Silent 5 rounds, 2026-12-02 |
+| Patent roughness | 0.05-0.15 | Silent 5 rounds, 2026-12-02 |
+| Patent highlight | One large diffused source at about 45 degrees, single clean highlight band | Silent 5 rounds, 2026-12-02 |
+
+## Prices (source and date recorded; conflicts kept, not hidden)
+
+| Model | Price | Source / date |
+|---|---|---|
+| So Kate 120, US | $945 | Christian Louboutin official, 2026-12-02 |
+| So Kate 120, EU patent | EUR 745 | Net-a-Porter, 2026-12-02 |
+| So Kate 120, EU leather | EUR 695 | Net-a-Porter, 2026-12-02 |
+| La Pigalle 120 | $1,095 | Christian Louboutin official, 2026-12-02 |
+| La Pigapeep 100 | $1,195 | Christian Louboutin official, 2026-12-02 |
+| Lady Z 120 | $1,345 | Neiman Marcus / Bergdorf, 2026-12-02; $1,295 in another crawl, unresolved |
+| Opyum 110 | $1,050 current sale (was $1,500), $1,450 earlier full retail | Neiman / Saks, 2026-12-02, resolved |
+| Chinese mass baseline, printed red sole 12 cm pump | CNY 52.5 | 2026-12-02; gap to So Kate about 120x at CNY 6.66/$1 on 2026-12-02, record rate and date with the figure |

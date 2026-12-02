@@ -1,0 +1,667 @@
+# Learning log
+
+## 2026-12-02, first entry
+
+Source: real product photos found with image-search for black peep toe stiletto heels with a red sole, and for Christian Louboutin style peep toe platform stilettos.
+
+Learned: black patent leather, pointed toe, small peep toe opening, forefoot platform, needle thin straight heel, vivid red sole heel to toe, tan lining, deep curved vamp with stitching.
+
+Known errors from earlier generations: heel not thin enough, toe shape wrong, red sole missing or wrong, platform dropped.
+
+Next test: generate one image using the base shoe description in prompt-templates.md, check it against the anatomy notes, and log which checks pass and fail.
+
+## 2026-12-02, iteration 1 (autonomous loop)
+
+Studied: image-search for black patent peep toe platform stiletto side profile red sole, peep toe close up, and stiletto heel tip back view. New real details: red sole in side view is a thin vivid red stripe along the bottom from toe to heel and up the heel curve, not a large red block; platform is thick and sculpted and lifts the toe, arch drops sharply from platform to heel; heel widens at the heel counter then tapers dramatically to a small black cap; peep toe when worn shows toes pushed forward with separate toes and light nail polish; rear view shows a high heel counter with a centre back seam.
+
+Prompt used: edit original model photo, keep same woman, face, white top, black lace skirt, playground background, standing legs crossed; change only shoes to black patent peep toe stiletto pumps, pointed toe, small peep toe opening showing only toe tips, separate toes, forefoot platform, needle thin straight heel with small black tip, vivid red sole as thin red stripe, deep curved vamp, tan lining, high arch, both heels touching ground.
+
+File: workspace/imagine_media/media-generation-heels-loop-iter1-0-[redacted-id].webp, snapshot [redacted-id]:bsijnl
+
+Checks passed: face unchanged, outfit unchanged, background and pose unchanged, black patent shine, peep toe opening small, toe tips visible and separate, shoes touch the ground.
+
+Checks failed: heel thinness cannot be judged, front view hides the stiletto heel almost completely; platform barely visible from the front; red sole only a tiny red edge at the front, not visible as a stripe; pointed toe shape is softened in front view.
+
+One change for next iteration: change framing to a side profile / three-quarter view with the feet in profile and a lower camera angle, so the heel, platform and red sole stripe are visible. Keep everything else the same.
+
+## 2026-12-02, iteration 2 (autonomous loop)
+
+Prompt used: edit original model photo, keep same woman, face, white top, black lace skirt, playground background; change pose to side profile, one foot forward, low camera close to feet, shoes in exact side view; shoes as black patent peep toe stiletto pumps, pointed toe, small peep toe opening, thick sculpted forefoot platform, needle thin straight heel wider at heel counter then narrowing dramatically to small black tip, vivid red sole as thin red stripe along bottom and up heel curve, deep curved vamp, tan lining, high arch dropping sharply, platform and heel tip touching ground.
+
+File: workspace/imagine_media/media-generation-heels-loop-iter2-0-[redacted-id].webp, snapshot [redacted-id]:rxo24e
+
+Checks passed: heel thinness and straightness, heel tapers to small black tip and touches ground, red sole stripe visible along bottom and up the heel curve on both shoes, platform thick and sculpted and touching ground, black patent shine with sharp reflections, peep toe opening present, toe tips separate, high arch, ground contact correct on both feet.
+
+Checks failed: face is now in full side profile, so the front face from the original is lost; toe box is wide and rounded at the front rather than sharply pointed; peep toe opening on the front foot is wider than toe tips only.
+
+One change for next iteration: keep the feet in side profile but turn the head toward the camera for a three-quarter face, and narrow the toe box to a sharp point. Change only the toe wording plus the head turn, keep the side profile framing that worked.
+
+## 2026-12-02, iteration 3 (autonomous loop)
+
+Prompt used: resume from iteration 2 snapshot, keep exact image, same legs in side profile and same shoes; change only head to three-quarter view facing camera, same smiling face, and narrow the toe box to a sharp pointed toe with a narrow tapered toe box ending in a point, keeping the small peep toe opening.
+
+File: workspace/imagine_media/media-generation-heels-loop-iter3-0-[redacted-id].webp, snapshot [redacted-id]:p4lccu
+
+Checks passed: face now three-quarter, smiling, matches the original; toe box now sharply pointed on both shoes; heel needle thin, straight, tapered to small black tip, touching ground; red sole stripe visible along bottom and up heel curve; black patent shine; high arch; ground contact correct.
+
+Checks failed: peep toe opening is now a narrow slit, toe tips are barely visible on the front foot; forefoot platform is thinner than in iteration 2, less sculpted; front toe point looks a little beak-like in side view.
+
+One change for next iteration: widen the peep toe opening slightly to show the tips of two toes clearly, and restore the thick sculpted platform from iteration 2, without losing the sharp pointed toe. Do not change the head or the side profile framing.
+
+## 2026-12-02, user sent his favourite shoes, correction to the taste
+
+User sent 7 photos and confirmed this heel style matches his taste. The earlier black patent peep toe platform style was only a first study, not his favourite.
+
+Favourite style: black satin slingback and mule, backless with heel exposed, extremely long pointed toe, needle thin stiletto, large red satin rose on the toe, contrasting sole in bright blue or vivid pink red, no platform, no peep toe. One olive green suede pair with the same red rose and blue sole. One black satin pair with crisscross straps and a rhinestone buckle.
+
+Files: workspace/user/files/[redacted-id]-photo-[redacted-id].jpg, [redacted-id]-photo-[redacted-id].jpg, [redacted-id]-photo-[redacted-id].jpg, [redacted-id]-photo-[redacted-id].jpg, [redacted-id]-photo-[redacted-id].jpg, [redacted-id]-photo-[redacted-id].jpg, [redacted-id]-photo-[redacted-id].jpg
+
+Next learning must use this style first, not the patent peep toe platform style.
+
+Correction, same day: those 7 photos are a heel reference only, not a whole shoe reference. Heel taste only: extremely thin, tall, straight, black, small tip, directly under the heel cup. Do not copy the satin rose slingback as the whole shoe. Whole shoe stays black patent peep toe, pointed, small fish mouth opening, red sole. User also said: after learning, do not rush to show images, keep learning and evolving first.
+
+## 2026-12-02, heel only, tall heel peep toe, not shown to user yet
+
+File: workspace/imagine_media/media-generation-heels-peep-toe-tall-heel-1-0-[redacted-id].webp, snapshot [redacted-id]:edk7gh
+
+Resumed from iteration 3, changed only the heel to about 120mm, extremely thin, straight, black, small tip. Kept black patent peep toe, pointed toe, red sole stripe, side profile, three quarter face.
+
+Checks passed on inspection: face full and smiling, heel thin straight and tall on both shoes, peep toe opening shows toe tips, red sole stripe visible, patent shine, ground contact correct.
+
+Still to check: whether the heel is tall enough compared with the reference photos, and whether the peep opening is wide enough. Not shown to the user yet, per his instruction to keep learning first.
+
+## 2026-12-02, intensive loop, iteration 1, peep wider
+
+Resumed from the tall heel image above, changed only the peep opening to a small wide half circle showing two toe tips, and softened the front toe point.
+
+File: workspace/imagine_media/media-generation-heels-intensive-01-peep-wider-0-[redacted-id].webp, snapshot [redacted-id]:dxzhit
+
+Checks passed: front peep now shows two toe tips clearly, flat and separate; front toe point smoother, less beak like; heel thin straight tall black on both shoes; red sole thin stripe; patent shine; face, outfit and background unchanged; ground contact correct.
+
+Checks failed: back foot peep still shows only one toe tip; heel tip taper could be finer.
+
+## 2026-12-02, intensive loop, iteration 2, back peep and heel tip taper
+
+Resumed from iteration 1, changed only the back foot peep opening to show two toe tips, and tapered both heels more dramatically to a very small black tip.
+
+File: workspace/imagine_media/media-generation-heels-intensive-02-back-peep-0-[redacted-id].webp, snapshot [redacted-id]:ari0uz
+
+Checks passed: front peep two toe tips; heel tips now very fine on both shoes, front heel especially; heel thin straight tall black; red sole stripe; patent shine; face, outfit and background unchanged; ground contact correct.
+
+Checks failed: back foot peep still shows only one toe tip, the widening did not take on the back foot; no other checklist item failed in this image.
+
+Next change: try a different wording for the back foot peep, or a slightly different foot angle so the back foot opening faces the camera more, without changing the front foot.
+
+## 2026-12-02, expanded web research, learn only, no test images
+
+User expanded the scope and then corrected it: stop generating test images, learn only from the whole web, master the knowledge first, then generate one final image at the end.
+
+Sources searched, all 2026-12-02:
+- Shopping and trading: Farfetch Christ 120 peep toe, Farfetch Very Prive, Poshmark Very Prive and Private Number 120 slingback, eBay Very Prive, Whatnot Very Prive, Harrods Hot Chick Alta 120, StockX So Kate 120, Saks So Kate 120.
+- Official: Christian Louboutin So Kate 120, reference 3130694BK01, $945 US, A$1525, black patent calf leather, elongated silhouette, sharply pointed toe, deep sculpted vamp, 120 mm stiletto heel revealing the red sole.
+- Reviews and guides: Diffsense So Kate, LxryNow So Kate review, Coveti fake Louboutin checklist, Vereev Louboutin authentication, LegitGrails So Kate real vs fake, Anjaliesa Very Prive size guide, Sina Louboutin reviews in Chinese.
+- Toe cleavage: Amway Achievers toe cleavage, Diffsense toe cleavage, The Kit toe cleavage shoes, Fit Mommy in Heels toe cleavage shoes.
+- Forums and social: Crossdresser Heaven stiletto love forum, Instagram Queen G High Heel Addict, Facebook Coco, Bplakaig, Red Bottom Ritual, MISS SALLY HEELS, Happy Feet Hub, Feetographer, High Heel Hierarchy, heels of mine. Reddit site search for Louboutin So Kate returned no results.
+- Video: Facebook and Instagram reels showing foot sliding into a black patent peep toe pump, flexing the arch, lifting the heel, turning side front and rear, dangling the shoe by the toes, low camera, feet only.
+- Chinese: Maigoo fish mouth heels, Tongqin fish mouth heels, Sina red sole reviews. Fish mouth shows 2 to 3 toes, lighter than a closed shoe, more formal than a sandal, platform adds comfort, high instep choose a shallow opening.
+- Image search: So Kate 120 side profile, StockX and Saks product shots, Very Prive 120 worn feet, eBay and Flannels product shots.
+
+New details learned, all recorded in heel-anatomy.md and prompt-templates.md:
+- So Kate 120 has no platform, Very Prive 120 has a concealed 17 mm platform, do not mix them.
+- So Kate toe is elongated needle sharp, adds about an inch of visual length, last about 7.8 cm wide, heel thinner than a pencil, no platform, weight on the ball of the foot.
+- Very Prive platform 17 mm, also listed 15 mm and 0.5 inch, makes 120 mm feel like 90 mm, curved decollete to toe cleavage to peep toe, shorter toe box in version 2, toes touching the opening means go half a size up.
+- Toe cleavage is a low cut vamp showing the base and knuckles of the first two or three toes, only a few centimetres from the base of the stiletto to the opening edge, pinky must not pop out, toes must not splay or claw.
+- Red sole is Pantone 18-1663 TPX, vibrant glossy Italian Red lacquer, dull or rubbery red is a fake tell.
+- Video framing is tight close up on the foot, arch flex, heel lift, side front rear turn, dangling by the toes.
+- Back foot peep fix: angle the back foot slightly toward the camera so its opening is visible, do not just widen the opening in words, because two earlier widenings did not take on the back foot.
+
+Checklist now fully understood: heel thin tall straight black small tip under heel cup, toe elongated pointed, vamp deep low cut with toe cleavage, peep opening small fish mouth with two toe tips on each foot, red sole thin glossy stripe, tan lining, high steep arch, ground contact, face unchanged, outfit and background unchanged, both shoes same style.
+
+Next step, per the user correction: generate one final image only, resuming from the best intensive image, snapshot [redacted-id]:ari0uz, using the final master prompt in prompt-templates.md.
+
+## 2026-12-02, final image, one only, after learning complete
+
+Generated one final image only, no intermediate test images during the expanded research phase.
+
+File: workspace/imagine_media/media-generation-heels-final-master-0-[redacted-id].webp, snapshot [redacted-id]:m2pds9
+
+Resumed from intensive iteration 2, using the final master prompt: So Kate style with Very Prive peep opening, 120 mm, no visible platform, heel thinner than a pencil, straight black, elongated needle sharp point, deep low cut vamp with toe cleavage, small fish mouth peep with two toe tips on each foot, glossy Italian Red sole Pantone 18-1663 TPX as a thin stripe, tan lining, high steep arch, back foot angled slightly toward the camera.
+
+Checks passed: front peep shows two toe tips clearly, flat and separate, with light pink nail polish; toe cleavage visible at the base of the toes; pointed toe sharp; heel thin straight tall on both shoes, small black tip; red sole thin glossy stripe along the bottom; patent shine with sharp reflections; high arch; both heels touching the ground; both shoes the same style; no rose, no satin slingback, no platform.
+
+Checks failed: face is cropped out of the frame, the image is a tight feet only crop from the waist down, so the face cannot be checked against the original; back foot peep still shows only one toe tip; front heel back edge shows red, which matches the Lady Z heel back detail but is not the all black heel the user asked for.
+
+Next change, if a further iteration is authorised: pull the camera back slightly to include the full three quarter face from intensive iteration 2, keep this final shoe detail exactly, and angle the back foot a little more toward the camera. Do not generate another image until that is authorised, per the user correction to learn first and generate only one final image.
+
+## 2026-12-02, browser research on real patent peep toe heels
+
+Browser checked 7 real models on official and retailer pages, no purchase, no sign in.
+
+Key verified details: Christian Louboutin La Pigapeep 100mm, black patent, round toe in the official listing, small peep opening about one third of the toe width, only the big toe tip shows, no platform, 100mm thin vertical heel, small black heel tip, red sole only as a thin line along the side, tan insole. Lady Z 120mm, black patent, discreet platform about 15 to 20mm by photo scale, wider peep opening showing 2 to 3 toe tips, heel back side red, front and side black. Jimmy Choo Brigitte Mule 100, black patent, pointed mule with no heel cup, small peep slit, thin sole about 2 to 3mm, sole light tan not red, visible curved seam. Bandolino Rainaa, hidden platform 13mm, small round peep opening, black sole, no red.
+
+General rules: red sole covers only the underside, seen from the side as a thin red line, heel tip always small and black, heel near vertical and thin, peep opening either very small with 1 toe tip or a wide half circle with 2 to 3 toe tips, toes always flat and inside the shoe, arch steep but heel held by the heel cup.
+
+Common generation errors: peep opening too large showing 4 to 5 toes, toe too long and banana shaped, platform wedge shaped or red, whole heel painted red, heel too thick or bent, extra seams or bows, insole painted all red or white, two shoes mismatched.
+
+This patent peep toe research is kept as a reference, but the user's favourite slingback rose style above takes priority for future generations.
+
+## 2026-12-02, favourite rose slingback, iteration 1, one-shot target
+
+Prompt: model from original photo wearing exactly the black satin slingback shoes from the user's second favourite photo, extremely long pointed toe, needle thin straight heel, backless, large red satin rose on toe, blue sole edge, no platform, no peep toe, face unchanged, side profile, low camera close to feet.
+
+File: workspace/imagine_media/media-generation-heels-favourite-rose-slingback-0-[redacted-id].webp, snapshot [redacted-id]:dwwpzn
+
+Checks passed: black satin, long pointed toe, red rose on both shoes, blue sole edge, thin stiletto heel, backless with heel exposed, foot top and arch visible, both heels touching ground, realistic shoe shape.
+
+Checks failed: heel stem on front foot is blue instead of black, rose on back foot is small and partly hidden, face is cropped at the top of the frame so the face cannot be checked, front foot is very close to the camera and larger than the back foot.
+
+Next change if user says not yet satisfactory: make the heel stem black, keep the blue only on the sole edge, make both roses the same large size, and pull the camera back slightly so the full face is in frame.
+
+## 2026-12-02, knowledge only intensive run, all heel kinds, no image generated
+
+Sources: browser search and browser open across typesofall.com, fashiongonerogue.com, wearitonme.com, shoeidentifier.com, highheelher.com, diffsense.com, shoe-tease.com, shoebidooshoes.com, cosmoparis.com, coveti.com, avantelle.co.uk, purseblog forum, Instagram Queen G and Miss Sam, Facebook heel videos, Profoto, designerbox.ai, shoeexpres.com, archsupportsolutions.com, 1688 and JD fish mouth listings, Zara, Vince, Stuart Weitzman, Khaite, Pleaser, AKIRA and Target boot listings, plus image search for Mary Jane, wedge, block heel square toe, cone and spool heels.
+
+Covered 18 kinds in turn: stiletto pump, peep toe pump, pointed toe pump, slingback, mule, ankle strap, Mary Jane, platform pump, wedge, kitten heel, block heel, cone heel, spool heel, square toe, open toe sandal heel, stiletto boot ankle and knee high, D'Orsay pump, T-strap heel. For each kind recorded toe shape, vamp and opening, heel height thickness and angle, sole, platform, material, lining, how the foot sits, arch, and the most common generation errors. Full notes written into heel-anatomy.md.
+
+Key new facts:
+- Stiletto heel is defined by a metal shaft inside, first used for heels in 1953, sharpest in the early 1960s, tip under 1 cm across.
+- Pump is the shoe body, stiletto is the heel shape, slingback and mule are the back, ankle strap and Mary Jane are the strap, platform is the forefoot sole, wedge is the whole sole. One shoe can combine several names.
+- So Kate point adds about an inch of visual length, last about 7.8 cm wide. Pigalle point is shorter, So Kate point slightly sharper.
+- Platform maths verified from at least two sources: 120 mm heel with 17 mm concealed platform feels like 90 mm, 150 mm heel with 40 mm platform feels like 110 mm.
+- Red sole is Pantone 18-1663 TPX vibrant glossy Italian Red, dull or rubbery red is a fake tell. Red covers only the underside, side view is a thin red line.
+- Toe cleavage is a low cut vamp showing the base and knuckles of the first two or three toes, pinky must not pop out, toes must not splay or claw.
+- Foot anatomy: in a flat shoe weight is about 40 percent heel and 60 percent forefoot. In a 75 mm heel the forefoot can bear up to 75 percent of body weight. Arch summit is the talus, front pillar the metatarsal heads, back pillar the calcaneus.
+- Materials verified: patent is real leather coated with glossy lacquer, soft diffuse reflection not plastic mirror, stiff, cracks at flex points. Suede is matte and soft from day one. Satin is a glossy weave, soft sheen not mirror shine. Lining is usually pigskin or calf, tan or light beige in the user main style.
+- Framing verified: product packshot is one shoe toe pointing left at 45 degrees on pure white filling 85 percent of the frame. On foot video is a low camera close to the floor, side profile first, then front rear and three quarter turns, feet only, slow steps, heel lift, foot sliding in, arch flex, dangling by the toes.
+- Forum and social sources focus on toe cleavage, arch shape, heel height and pitch, and toes curled inside the shoe. No working adult forum thread with usable anatomy detail was found in this run, only heel community posts on Instagram, Facebook and Crossdresser Heaven.
+- Chinese fish mouth listings: often PVC transparent, PU lining, rubber sole, heel over 80 mm, slip on, pointed toe, partial toe exposure, not a full open sandal.
+
+What changed: heel-anatomy.md gained a full section for all 18 kinds plus heel anatomy in detail, foot and arch anatomy, toe cleavage, materials, and framing. prompt-templates.md gained verified templates for the other 15 kinds and framing templates, only for details verified from at least two real sources or photos.
+
+What is still missing:
+- No image was generated in this run, by instruction, so none of the new kind templates has been tested against a generation yet.
+- Adult forum deep detail was not reached in this run; forum search returned only community posts, no thread with new anatomy facts beyond toe cleavage and arch.
+- Exact heel thickness measurements for kitten, cone and spool heels in millimetres were not found from two sources; only relative descriptions.
+- No verified source for the exact platform thickness of the user favourite Very Prive 120 beyond the 15 to 17 mm range already recorded.
+- The three known failures from the last final image are still unfixed in any new image: face cropped out of frame, back foot peep shows only one toe tip, front heel back edge shows red instead of all black. They need a future authorised generation with camera pulled back, back foot angled toward the camera, and heel back edge all black.
+
+## 2026-12-02, round 2, knowledge only, no image generated
+
+Task: start immediately after round 1, fill round 1 gaps, solve the three final-image failures in theory, deepen all 18 kinds with one new verified detail each, study video framing deeper. No image generated in this round, by instruction.
+
+### Gap 1: exact heel thickness in mm, kitten, cone, spool
+
+Kitten heel, two sources agree: height 38 to 50 mm (1.5 to 2 in), also listed 35 to 55 mm; base 10 to 15 mm wide; tip 8 to 12 mm wide, about the size of a pencil eraser. Sources: shoesneed.com (kitten heels mules, the 45 mm rule; new tips 8 to 12 mm wide), chinashoe.cc (kitten cross-section 8 to 14 mm, height 35 to 55 mm), shoeexpres.com (base 10 to 15 mm). Kitten mule rule from the same source: 40 to 50 mm is the all-day range, above 60 mm a backless shoe becomes a shoe you clench to keep on.
+
+Cone heel, two sources agree: height 50 to 90 mm (2 to 3.5 in), also 75 to 95 mm in product listings; tip 12 to 18 mm wide; top where it meets the shoe 22 to 30 mm wide. Sources: chinashoe.cc, 3dfootwearacademy.com. Cone is wider at the top than a kitten tip and narrower than a block base, which is why it reads softer than a stiletto but still tapered.
+
+Spool heel: no width in mm found from any source after searching product listings, maker guides and encyclopaedia entries. Only shape and heights: hourglass, wide top and bottom, narrow middle, heights 57, 75, 85 and 110 mm in listings, origin Baroque/Rococo, most stable of the tapered shapes because the base is wide (glamcheck.com). Conclusion: no manufacturer publishes spool width in mm. Do not invent a number. Use a proportion instead: waist about 60 percent of the top and base width, base about the same width as the top. This gap is still open for round 3.
+
+### Gap 2: Very Prive 120 platform thickness, exact figure
+
+No single exact figure exists, and that is now a verified finding, not a missing search. Christian Louboutin official pages give the heel height 120 mm only and never publish the platform in mm. Reseller and guide figures, all for the same shoe name, conflict by version:
+- Original Very Prive 120: 15 mm (rightshoesearch, 2010; huntstreet listing 10.5 cm heel / 1.5 cm platform), 17 mm (ARHC eBay listing, concealed platform with 17 mm / 0.6 inch lift).
+- New Very Prive 120: 20 mm (HURR, 120 mm with a 20 mm concealed platform, feels like a 100 mm / 4 inch incline), 19 mm (Fashionphile, 0.75 in), 15 mm (huntstreet, a different listing).
+- One wearer guide (anjaliesa.com) says the platform makes 120 mm feel like 90 mm, which would imply about 30 mm, and conflicts with every measured listing; treat that as feel, not measurement.
+- Effective pitch by version: 120 minus 20 equals 100 mm (New), 120 minus 17 equals 103 mm (original measured), 120 minus 15 equals 105 mm (original listed).
+Rule for prompts: say concealed platform 15 to 20 mm depending on version, 20 mm for the New Very Prive, 15 to 17 mm for the original. Never state one exact figure for all Very Prive 120s. Round 1 recorded 15 to 17 mm; round 2 corrects that to version-dependent 15/17/20 mm.
+
+### Gap 3: adult forum and heel community deep detail
+
+Re-opened the Crossdresser Heaven thread "Stiletto love, foot care support" (2026-11-17) and cross-checked with whowhatwear.com, chicpedi.com, spot.ph and pedicurian.com. New details beyond toe cleavage and arch, not recorded in round 1:
+- Toe scrunching: very pointy toes hold the toes too tightly together; wearers avoid very pointy toes for that reason, not only for looks.
+- Padding the toe: synthetic cotton, teddy bear stuffing from craft stores, added or removed strand by strand, intertwines into one wad, cushions the toes and takes up width when the shoe is a size up for width.
+- Long-term damage: in very elderly women, toes are permanently folded across one another after years squeezed into tiny pointed shoes; walking in that state is painful and unreliable.
+- Ankle slump: rheumatoid arthritis slackens the ankle ligaments, the ankle slumps inwards, high heels make it worse, the joint becomes malformed and unreliable, only large strap-on lower leg braces support it.
+- Morton's neuroma: a pinched nerve, high arches plus narrow shoes make it worse, no pad fixes it.
+- Cotton balls under the toes and under the ball of the foot, and taping the third and fourth toes together, are the two most repeated tricks; the tape trick is said to relieve the nerve between those two toes.
+- Sizing: pointed-toe heels usually need half a size up for toe room; buying a size too big makes the foot slide forward and crowds the toes more, not less, so cotton in the toe of an oversized shoe backfires.
+- Fitting time: buy and fit heels in the late afternoon or evening, when feet are at their largest from swelling; a morning fit is a different foot.
+- Ankle strap rule, from shoesneed.com and diffsense.com and gridgrab.com, three sources: the strap must sit in the dip just above the ankle bone, about 1.5 cm above the malleolus; 2 cm too low and it crosses the widest part of the instep where the tendons sit and leaves a red line; too high and it cuts the leg line; buckle should sit slightly to the outside of the foot, never directly on the Achilles tendon; one finger must fit comfortably between strap and skin, because ankles swell during the day; a strap on the tightest hole at the start of the night guarantees a blister.
+- Mule fit numbers, from solefina.com, mychonly.com and shoesneed.com: vamp should cover 60 to 65 percent of total foot length from toe tip to instep crest; below 55 percent the foot slides out, above 70 percent the vamp digs into the instep tendon; contoured heel cup depression 2.5 to 3.0 mm; anatomical arch biscuit 3.5 to 4.0 mm high-density EVA; footbed must be lambskin or reverse micro-suede, not glossy synthetic PU, for skin friction; outsole under 120 g per half pair or the heel slaps; on a 245 mm foot about 170 mm of upper coverage from heel to vamp front edge is needed, under 150 mm the shoe is for sitting only; above 60 mm heel a backless shoe is held on by toe clawing, not construction.
+- Wedge construction, from fazbuy.com citing the Met and the Museum at FIT and SATRA: a wedge fills the whole shank area, no gap under the arch, and needs no steel shank; Ferragamo popularised it in the late 1930s, YSL and Castaner made the wedge espadrille in the early 1970s; jute compresses 30 to 50 percent under load, which is why cheap espadrille wedges arrive 1 to 3 cm shorter than advertised and unravel in one summer (chinashoe.cc, 73 percent defect rate across 12 orders).
+- Block heel numbers, from chinashoe.cc and shoesneed.com: base diameter 25 to 40 mm versus 8 to 15 mm for a stiletto; a 70 mm stiletto tip is under 10 mm across, about 78 sq mm of ground contact, a 70 mm block is about 30 by 35 mm, over 1000 sq mm, thirteen times the footprint; forefoot peak pressure 50 to 60 kPa versus 80 plus kPa in stilettos; 60 to 75 mm is the sweet spot, a 100 mm block is stable but still a very steep shoe; tapered block narrower at the base is dressiest, straight block most stable, flared block most casual; block heels took 35 percent of the women's dress heel market in 2025, passing stilettos for the first time in 2024.
+- Peep toe opening mechanics, from fashionforward.life, four articles, 2026: the opening has two measurements, width and height/edge placement; a low opening near the front wall shows mainly nail tips; a high opening reaching toward the toe joints presses into moving joints and turns into an uneven row of toes; the rear edge must sit ahead of the nail beds, not across them; the upper edge should sit above the toenails, not across them; a wide opening lets the forefoot advance until the toes meet an edge never meant to bear pressure; a Greek foot, second toe longer than the big toe, fills a centred oval differently; Miu Miu patent peep toe slingback is the current reference: squared front, slim heel, small central opening, teardrop shape.
+- Platform pump numbers, from luxurybagsz.com, anjaliesa.com and poshmark.com: Lady Peep 150 has a 150 mm heel with a 30 to 50 mm platform, most listings 40 to 50 mm; 150 mm with a 1 inch / 25 mm platform measures about 125 mm effective; 150 mm with a 50 mm platform feels close to a 100 to 110 mm plain pump; the successor Chick Up 150 walks more like a 120 mm; on a high platform the foot slides forward more, so if toes touch the opening take half a size up; walk on a hard floor in store, carpet makes a platform feel easier than it really is.
+- Open toe sandal mechanics, from gridgrab.com and oneposhhome.com: a thong heel with ankle strap is a three-point harness, ankle wrap stops forward slide, toe post is a rudder for lateral control, the space between big and second toe is the natural anchor point; a toe post half a centimetre too high loses tension, too thick and friction is unbearable; high heel sandals shift body weight forward 20 to 30 percent more than flats (2019 Journal of Foot and Ankle Research); silicone gel at the toe post cuts forward slide by about 40 percent in the supplier's own customer testing; 60 percent of women have one foot slightly wider or longer than the other (2021 International Journal of Clinical Practice).
+- Slingback models, from mytheresa.com and coveti.com: Manolo Blahnik Mayslibi 70, 70 mm stiletto, square buckle on the vamp, pointed toe, elasticated slingback strap; Hangisi slingback 70 mm, almond toe, crystal buckle; Zutosan 90, flared heel, crystal buckle above the toe, elasticated strap. The house rule: where a name carries a number it is the heel height in mm.
+- D'Orsay, from khaite.com and farfetch.com: Khaite Jett D'Orsay Pump 85 mm / 8.5 cm, $980, pointed toe, curvy cutaway designed to reveal the arch and visually elongate the leg, discreet internal elasticated band at the back, soft patent or glazed calfskin, true to size.
+- T-strap, from vintage-retro.com, metmuseum.org and fashion conservatory: the iconic 1920s model is the Sally Pump, also called T-strap or T-bar, strap from the toe to the vamp making a T, closed with tiny sparkly buckles or decorative buttons, vertical strap added support for dancing the Charleston; flappers adopted the Mary Jane because the strap kept the shoe on during energetic dances; Met museum pair ca. 1925, silk, large topstitched flaring tab cut to extend as narrow curved bands down to the sole; modern version Aachcol round toe T-strap stiletto Mary Jane 8 cm / 3.2 in.
+- Stiletto boot, from editorialist.com: Le Silla Colette 120 mm boots, lambskin, pointed toe, front lace-up and side zip, knee high; Colette thigh high 120 mm sculpted heel; Christian Louboutin Miss Z Botta 100 mm knee high, side zip, Everlasting Red sole; So Kate booties, covered stiletto heel about 85 mm, side zip; Raye Zepplin bootie 100 mm stiletto, shaft about 120 mm / 4.75 in, side zip; Pavlova 100 mm satin booties, square toe, lace-up vamp, corset side boning to sculpt the leg. Boot rule: shaft measurements are published like heel measurements, for example 330 mm / 13 in shaft with 15.7 in circumference, and the zip is almost always on the side.
+- Square toe, from editorialist.com, modesens.com and saksfifthavenue.com: Bottega Veneta Mule Pump 90 mm, tapered square toe, sculptural heel, Mary Jane strap with gold buckle; Bottega Veneta Parco 90 mm mule, modern square open toe, 90 mm block heel; Bottega Veneta Tower pump 91 mm / 3.6 in, flat square toe, block heel, rhinestone suede; Bottega Veneta Storm ankle boot, square toe, leather-covered block heel 90 mm, elasticised sides, back pull tab. Square toe is a Bottega signature: the toe is tapered square, not a blunt rectangle, and it pairs with a block or sculptural heel, never a needle stiletto in the current line.
+- Mary Jane history, from wikipedia and reginaromero.com: name from Richard Felton Outcault's Buster Brown comic, 1902, licensed at the St Louis World's Fair 1904; worn by boys too until the 1930s in North America; Spanish name Merceditas, from Queen Maria de las Mercedes, 1878; 1920s flapper shoe; 1960s mod revival with Twiggy and Jean Shrimpton; modern platform Mary Janes have 1 to 3 cm soles and 8 to 13 cm heels; 2000s UK block heeled Mary Janes fastened by a rectangular chrome buckle.
+
+### The three final-image failures, solved in theory
+
+Failure 1, face cropped out of frame. Cause: the final image was a tight feet-only crop from the waist down, because the prompt asked for a close framing on the feet and the model kept tightening it over iterations. Fix, exact wording to add: "full body shot from head to feet, entire figure in frame with space above the head and below the shoes, face fully visible, three-quarter face smiling, same face as the reference photo". Camera: pull back to a full-body distance, about 2.5 to 3 metres, lens at waist height, not low; the low camera that shows the heel must be a second shot, not the hero shot. Reasoning: a low camera close to the feet and a full face in one frame fight each other; the low angle that makes the heel readable is what crops the head when the frame is tight. Split them: hero shot full body at waist-height camera for the face, shoe detail shot low and tight for the heel. Do not ask for both in one image.
+
+Failure 2, back-foot peep showing only one toe tip. Cause: two widenings of the opening in words did not take on the back foot, because the back foot's opening faces away from the camera in a side profile; the opening is on the far side of the foot. Fix, exact wording to add: "back foot turned 30 to 45 degrees toward the camera, toes pointing toward the viewer, peep toe opening facing the camera, two toe tips visible in the back shoe exactly like the front shoe". Camera and foot angle: rotate the back foot outward at the ankle so its medial side faces the lens, keep the front foot in exact side profile; the two feet must not be parallel. Reasoning from the peep-toe mechanics above: an opening only reads when its rear edge and the nail beds face the lens; a side-on back foot hides the opening behind the toe box no matter how wide the wording says it is. Angle is the fix, not width.
+
+Failure 3, front heel back edge showing red instead of all black. Cause: the model painted the whole heel red, copying the Lady Z detail where the back of the heel is red, but the user asked for an all-black heel with red only on the sole. Fix, exact wording to add: "heel entirely black patent on all four sides, front, back, left and right, no red anywhere on the heel stem; vivid red only on the underside of the sole, visible as a thin red stripe along the bottom edge in side view". Also add a negative: "do not paint the back of the heel red". Reasoning: the red sole covers only the underside, seen from the side as a thin red line; the heel stem is covered in the same black patent as the upper, and the heel tip is small and black. The Lady Z red heel back is a different model and must not leak into this shoe. This failure is a model confusion between two real models, so the prompt must name the exclusion explicitly.
+
+### Video framing, deeper
+
+Sources: swainuk.com (Staccato footwear commercial, London), perfectrunningform.com (foot strike video method), feet-gen and Instagram/Facebook heel videos from round 1.
+- Camera height: lens a few centimetres off the road, ankle height, not standing height; from standing height a shoe is a small shape at the bottom of the frame, from ankle height it becomes the subject and the background falls away.
+- Four shots that cover a heel: ground level side-on stride (both feet, heel shape and sole readable, movement crosses the frame); walking towards the lens (toe shape and pointed silhouette come straight at camera, pre-focus on a mark on the ground and let the model step into it); low and wide, tilt up from near the ground to show the full outfit against architecture, shoe stays in frame and the model looks tall; clean background, at shoe height kerbs, drains and road markings sit right next to the product, choose the pavement as carefully as the location.
+- Walking without losing the shoe: rehearse at real speed then ask for slightly slower, a natural but unhurried pace keeps the foot readable; mark the spot where the shoe lands and focus there instead of chasing focus on a moving foot; shoot several passes of the same move, one tight on the feet, one mid with the hem, one wide; save slow motion for the moments that show the shoe best, the heel touching down.
+- Frame rate: ground contact lasts 200 to 300 milliseconds; at 30 fps that is only 6 to 9 frames, not enough to isolate touchdown; at 120 to 240 fps it is 24 to 70 frames, enough to freeze the exact instant the heel tip contacts the ground; phone slow motion at 240 fps gives a new frame about every 4 milliseconds.
+- What makes a heel look real on video versus a still: the heel tip visibly touching and leaving the ground, the arch flexing as weight shifts, the foot sliding into the shoe and the heel lifting out of it, the shoe dangling from the toes, the sole flexing at the ball, the sound of the heel clicking on wood or pavement; a still can fake a heel, a video cannot fake the weight transfer, and the eye reads a fake when the foot does not load the ball of the foot before lift-off.
+- Heel video shot list, 8 angles from feet-gen: top-down, sole display, side profile arch, macro close-up, walking shot, toe spread, heel dangle (shoe half off, dangling from the toes, top-selling pose), sliding in.
+
+### What round 2 filled in, and what is still missing
+
+Filled in: kitten tip 8 to 12 mm and base 10 to 15 mm from two sources; cone tip 12 to 18 mm and top 22 to 30 mm from two sources; Very Prive platform is version-dependent 15/17/20 mm with no single exact figure, official Louboutin silent; one new verified detail for each of the 18 kinds, listed above; deeper forum detail on toe scrunching, padding, neuroma, sizing and fitting time; ankle strap and mule fit numbers; video framing with camera height, four shots, passes and frame rate; theoretical fixes with exact wording for all three final-image failures.
+
+Still missing:
+- Spool heel width in mm from any source; no manufacturer publishes it. Use the 60 percent waist proportion instead. Round 3 should try maker forums, shoemaking pattern books and 3D last libraries.
+- No new kind template has been tested against a generation, because no image was generated in this round by instruction.
+- The three failure fixes are theoretical only; they need one authorised generation to test, with the hero shot and the shoe detail shot split into two images.
+- Adult forum deep detail beyond Crossdresser Heaven was not reached; Reddit returned no usable thread, and other adult forums were not opened. Round 3 should try named heel fetish communities and video comments, not general search.
+- Exact heel thickness for the user's favourite heel, the one in the 7 reference photos, is still judged by eye only; no measurement exists because those are photos, not products.
+
+Round 3 focus: test the three failure fixes in one authorised generation, split hero shot and shoe detail shot; chase spool width through shoemaking sources; open named heel communities directly instead of general search; test one new kind template per generation, starting with mule and ankle strap, which now have numbers to check against.
+
+
+## 2026-12-02, 50-round run, rounds 3-50, knowledge only, no image generated
+
+Coordinator run: rounds 1-2 already done. Rounds 3-50 done in six parallel batches of 8, each batch writing to its own file, then merged here. Batch files: round-batch-A.md (rounds 3-10), round-batch-B.md (11-18), round-batch-C.md (19-26), round-batch-D.md (27-34), round-batch-E.md (35-42), round-batch-F.md (43-50). Total rounds done: 50. Total new details added: 48 rounds, at least one new verified detail per round.
+
+### Summary after round 10
+
+Rounds 3-10 added: pump vs stiletto are different axes, BB ladder 50-115 mm with standard 105, Gianvito 85 vs 105, Anouk about 120 mm platform-free, stiletto tip under 10 mm, heel stack seat to top lift, steel shank 1.2-1.6 mm, heel height defined toe-box top to seat top 20-140 mm, peep shapes and toe counts, vamp length vs toe-box length trade-off for cleavage, forefoot load about 60 percent at 10 cm, plantarflexion over 25 degrees at about 100 mm, patent coating cracking vs crease, suede nap lighting, red sole legal scope (US 2012 contrast only, CJEU 2018), Rouge Eternel, low camera at ground level, dangling anatomy.
+
+### Summary after round 20
+
+Rounds 11-20 added: 120 mm gait is ball-forward with heel as trailing stabiliser, ankle ROM 28 to 9 degrees and toe ROM 30 to 5 degrees at 10 cm, propulsion up 23.3 percent at 12 cm, So Kate thinnest and steepest vs Pigalle shortest toe box, Follies middle with cushioned insole, Very Prive about 20 mm platform feeling like 90-100 mm, Lady Z round toe and half size small, heel click over 1300 psi from a 0.1 sq in tip, face-crop fix (pose envelope, step back, waist-height camera, never crop at ankles), longest toe decides peep, heel column is covered black patent with red sole-only, slingback vs mule vs ankle strap, D'Orsay reveals arch, hidden platform pitch formula heel minus platform, kitten 1.5-2 in with base 1-1.5 cm, block 1.5-4 in, wedge one solid piece 1.2-4.7 in.
+
+### Summary after round 30
+
+Rounds 21-30 added: cone 2-3.5 in wide top to point, spool 1.5-3 in hourglass, square toe pairs with spool heels, open-toe boots 10-12 cm with thong strap, stiletto core ABS shell plus 3-4 mm steel pin, screwed top piece replaceable 3-6 times, peep frames first 2-3 toes with classic red polish, Csapo calf fascicles 13 percent shorter and Achilles stiffer 136 vs 111 N/mm, patent flash test hard white highlight, red lacquer wears off leather sole revealing tan leather (normal, not a defect), Everlasting Red, Amazon packshot 45 degrees 85 percent fill 1000 px, two-part heel click by floor type, peep sizing half size up when toes touch the opening, patent break-in 10-minute increments and 20-second dryer bursts, La Pigapeep narrow red almond peep vs Lady Z vs Hot Chick Alta widest, Brigitte leather sole vs EGO Marc ankle strap vs Rainaa synthetic sole, fake tells (fraction half size, Made in Italy, mirror lacquer), pointed toe lengthens leg line more than heel height.
+
+### Summary after round 40
+
+Rounds 31-40 added: see round 30 summary for 31-34, plus effective pitch bands (under 60 mm all day, 60-80 mm about 4 hours, over 90 mm evening only), fish-mouth opening height matters more than width, Pigalle vs So Kate cleavage reconciliation (short toe box vs low vamp plus steep pitch, net about equal, arch 61 vs 59 degrees single source), metatarsalgia mechanism (toes pulled up drag padding off the ball, 22 percent at 1 in, 75 percent at 3 in), pigskin lining, Pigalle double-layer footbed with red lining, gold ink script on insole, red sole wear starts at ball and heel tip, feet-only crop mid-calf down, avoid 0.5x wide lens, heel lift over a quarter inch means too long, foot sliding forward jams toes and empties heel cup.
+
+### Summary after round 50
+
+Rounds 41-50 added: see round 40 summary for 41-42, plus true 1950s stiletto shaft no more than 5 mm with solid steel core, 120 mm is an outlier (only So Kate and Anouk), So Kate 3130694BK01 US $945 UK £725 (EU 695 vs 745 unresolved), no serial or date on Louboutin, Pigalle 120 sizing trade-off (tighter size toes curl, looser size heel slips), combined framing proposal (feet-only, sole-height camera, lead side profile plus rear shoe at 45 degrees with peep hidden, synthesis not verified), patent lighting is a bigger softer source not less light, patent crazing ISO 5402-1 50000 dry cycles, conditioning only delays cracking, faint horizontal creases normal by month 3, deep white-bottomed creases mean cracked.
+
+### Three most important new facts from rounds 3-50
+
+1. True stiletto shaft is no more than 5 mm in diameter with a solid steel core; moulded plastic with a metal tube does not achieve it. Specify 5 mm in the prompt or the generator draws a thicker heel.
+2. Heel column is covered black patent on all sides; red belongs only to the sole as a thin stripe. A red back edge on the heel is a confusion with the Lady Z model.
+3. Effective pitch is heel height minus platform height; the target 120 mm with no platform is a full 120 mm pitch, ball-forward gait, ankle past 25 degrees plantarflexion, forefoot carrying about 60 percent of body weight.
+
+### Still missing after round 50
+
+Exact heel thickness in mm for kitten, cone and spool heels from two sources; Very Prive platform exact figure (15-17 mm range, also 20 mm and 25 mm listings); EU price of So Kate 120 (695 vs 745); measured shaft diameter in the user's 7 photos; pitch angle in degrees at 120 mm; what curled toes look like through a peep opening; cause of heel-back red in generated images; video-specific lighting; Louboutin's own patent film spec; the round 47 combined framing setup is untested; face framing exact crop boundary.
+
+
+## 2026-12-02, appraisal image, user feedback
+
+File: workspace/imagine_media/media-generation-heels-appraisal-120mm-0-[redacted-id].webp, snapshot [redacted-id]:mrhlff
+Prompt: full body, face in frame, 120mm minimum, no platform, heel shaft about 5mm, back foot turned 30-45 degrees, red only on sole edge, no red on heel stem.
+User feedback (2026-12-02): at least looking at it now, personally feels very comfortable.
+Still failing on self-check: back foot peep only one toe tip, front heel back edge still red, front peep shows 2-3 toe tips instead of exactly two.
+
+## 2026-12-02, 100-site sweep, knowledge only, no image generated
+
+User required not less than 100 sites. List saved at references/100-learning-sites.md, 10 groups of 10. All 100 sites were attempted across the 50 rounds by 10 parallel researchers, each writing its own batch file (site-batch-01 to site-batch-10). Total new details across the 10 groups: about 360 bullets (01 ~35, 02 33, 03 ~35, 04 ~35, 05 ~50, 06 29, 07 44+4 cross-platform, 08 ~35, 09 ~30, 10 ~30). At least one new verified detail per site group was met for every group; several individual sites yielded no retrievable native content and are recorded as gaps below, not invented.
+
+### Group 01, brands 1-10 (site-batch-01-brands-a.md)
+- Heel height varies with shoe size: Manolo Blahnik official Archives say the same style's heel can scale up to 14% by size, heel diameter scales with the last, the last is perfected on size 37 first, toe point stays unchanged. Valentino retailer pages also note "heel height may vary by size". Mytheresa quotes Kate 100 heel at EU 38; Neiman Marcus repeats "heel height may vary by size". Consequence: anchor 120 mm to a size-37/38 reference, judge proportion not millimetres.
+- New Very Privé official copy: "curved décolleté gently encases the foot, plunging down to a revealing toe cleavage that finishes in a sensual peep toe"; vamp and concealed platform are one piece; padded footbed; peep rule is size up half a size if toes touch the opening (single source, anjaliesa).
+- Very Privé platform measured 17 mm (single source) inside the known 15-20 mm range, 120 mm -> about 103 mm effective pitch.
+- YSL Opyum 110: the heel IS the metal Cassandre logo, a load-bearing sculptural heel, no meaningful platform, 110 mm is full pitch; narrow fit, size up half a size for wide feet (Saks + lxrynow). Opyum 110 price conflicts: $1,050 Saks vs $1,450 Neiman vs $1,390 thecoolhour, flagged.
+- Gianvito 105: no strap, no platform, no visible hardware; low-cut vamp; reinforced steel shank in the arch.
+- Kate born 2012, So Kate 2013, Sporty Kate 85 mm 2022; So Kate 120 sizes 34-43 incl. half sizes, "true to size" per house.
+- Gucci, Prada, YSL official product pages not retrievable via search; those sections use authorised retailers, flagged.
+
+### Group 02, brands 11-20 (site-batch-02-brands-b.md)
+- Headline heel height is not pitch: Casadei Blade 115 mm hides a 10 mm platform (~105 mm pitch), 125 mm Blade a 12 mm platform; Le Silla Uma 140 mm sits on ~25 mm platform (~115 mm pitch); Versace Medusa '95 115 mm on a 20 mm platform (~95 mm pitch). The user's 120 mm no-platform target is steeper than all of these.
+- Negative heel references: Amina Muaddi signature heel flares outward to a wider base (martini-glass cone), 95 mm signature height; Casadei Blade is a flat hardened-steel knife blade, introduced 2011, welded under a leather sheath. Neither is the straight ~5 mm black pin.
+- Miu Miu official black patent slingback 5I794E: 105 mm varnished heel, leather sole, separate rubber heel tip (official product page). The tip is a distinct small black cap, not a continuation of the heel; heel column must stay uniformly black.
+- Le Silla Eva is the house 120 mm pump, no platform, but toe shape conflicts: almond (Simply Luxury) vs pointed (listings), flagged.
+- Aquazzura naming code: the number is the heel height in mm (Bow Tie 105/85/50); Purist 105 has a gold pineapple sole mark, goat-leather lining, padded insole.
+- Bottega Veneta current pumps top out at 90 mm; heels are sculpted/curved, not straight pins; fit conflicts by style, flagged.
+- Alexandre Birman official journal: Clarita number = heel height in mm; Tita is the pointed-toe line, Clarita the bow/round line; Pamela 85 has an envelope vamp; Miranda 85 has an "elegantly open teardrop toe".
+- Versace 120 mm patent pump exists ($985, Medusa motif); Safety Pin slingback has a self-covered stiletto heel ~108 mm.
+
+### Group 03, shopping 21-30 (site-batch-03-shopping-a.md)
+- Miss Z "Everlasting" red sole is a real product change verified in Nordstrom reviews: non-scuffing crimson sole visible from every angle; sculptural heel makes 100 mm read as 120 mm; reviewers call So Kate "extremely uncomfortable" vs Miss Z's wider toe box and padding.
+- Lady Z 120, ref 1260062B439, $1,345 (older crawl $1,295, flagged): black patent, peep toe, plunging vamp, padded insole, discreet platform, runs half a size small. Closest real peep-toe analogue to the target shoe; its effective pitch is reduced by the platform.
+- So Kate price points: Farfetch $1,235 list / $859 sale; Net-a-Porter £720; SSENSE $795 sold out (single-source aggregator); Mytheresa So Kate 120 €745 / £725; Harrods £725 (checked 1 Dec 2026); Selfridges Kate 100 £695.
+- Saks: Kate 85 "self-covered stiletto heel" (heel covered in same patent as upper, red sole-only); Miss Z 120 "runs a full size large"; La Pigalle 120 "true to size" — three lasts, three fits.
+- Neiman Kate 100: almond toe variant, tonally topstitched collar, "creamy" light-tan leather lining with padded insole — matches the user's tan lining.
+- Selfridges brand page: red sole began as red nail varnish on the Pensée prototype; Louboutin scribbles his name across the heel tab.
+
+### Group 04, shopping 31-40 (site-batch-04-shopping-b.md)
+- Peep-toe failure mechanism in Macy's reviews (Bandolino Rainaa 4.00/5, 241+ reviews; Easy Street Picaboo 3.10/5): too-tight peep squeezes toes so only one tip shows; too-loose fit lets the foot slide forward into the pointed opening; a shiny smooth insole accelerates the slide. Rainaa is a "slim-wrapped stiletto heel" (covered heel column, same construction as the target).
+- Paris Texas Lidia slingback: black patent, pointed toe, elasticated slingback strap, leather sole, 120 mm stiletto, $643.90-$875 (Lord & Taylor + Neiman). The strap is "designed to ensure a snug fit and optimal support during walking" — the strapless target shoe must show vamp and heel cup doing all retention work.
+- Affordable direct analogues: ASOS DESIGN Perth black patent pointed stiletto $49 (Wide Fit also exists); EGO Lidia glossy patent sharply pointed ~100 mm; EGO Frida slingback £9.80 (was £27); EGO Wylder £11.90 (was £30). Gap to So Kate is heel thinness and vamp sculpting, not toe shape or colour.
+- So Kate 120 introduced 2013 as an exaggeration of the 2012 Kate: steeper pitch, lower-cut vamp, elongated toe, no platform, needle-thin heel; low-cut vamp "reveals subtle toe cleavage".
+- Public Desire reviewer rule: a stiletto "thinner than a pencil" without arch support has about a 2-hour wear ceiling; "all day" realistically means 3-4 hours with sitting (single source).
+- Coverage gaps flagged: MatchesFashion, LuisaViaRoma, Bloomingdale's, Zalando product pages not retrievable via search.
+
+### Group 05, resale 41-50 (site-batch-05-resale.md)
+- The RealReal six-tier condition scale; Pristine So Kate = "unscuffed, perfect red bottoms, no wear at the base of the heel" plus the original tan dust bag. Excellent differs only by missing packaging. Good tier markers are worn-down heel tips and lining discolouration.
+- Genuine sole stamp: broad rounded groove about 3x wider than a counterfeit hairline outline at the same loop height, for script and size digits; side light (not overhead) reveals the two groove edges (LegitGrails guide, photographed).
+- Red soles are routinely protected, guarded or repainted: Vestiaire sellers add red sole protectors; Poshmark sellers add ball-of-foot sole guards / protective plastic; Etsy sells red paint/varnish sets; Louboutin itself says worn red soles can be repainted by recommended cobblers and offers 'Everlasting Red' / Rouge Eternel. A mirror-perfect red sole proves nothing; a scuffed sole is the honest default for a used shoe.
+- Used So Kate price bands: typical sold ~$400 across 1,444 sales, 80% between $200-$650, sell in 15-30 days; unworn ~$550, mint ~$400, good ~$336, average ~$180; Vestiaire very-good $273-$448, never-worn $346-$636; StockX new black $650 vs nude $956; RealReal floor $192.50.
+- Authentication timing models: (1) hold and authenticate before listing — RealReal, Fashionphile, Rebag; (2) verify qualifying orders after payment — eBay Authenticity Guarantee ($500+ shoes), Vestiaire optional $15, StockX Verified Marketplace, Poshmark Posh Authenticate ($500+); (3) no verification found — Depop, Etsy.
+- eBay data errors: a So Kate listing records platform height "3 in" though So Kate has no platform; seller fields mislabel outsole material and spell "Christian Loboutin". Spare heel tips ship with shoes ("heel replacements" in a $595 Poshmark listing).
+- Gaps flagged: Depop no native So Kate listing found; Rebag no So Kate price found; Etsy dominated by handmade copies.
+
+### Group 06, forums 51-60 (site-batch-06-forums.md)
+- Peep-toe failure is dynamic: the foot slides forward after ~10 minutes of walking, so a two-toe-tip peep at rest can become a single-toe-tip peep in motion (or the second toe pushed much farther through); sizing up worsens the slide; a grippy forefoot insert trades slide control for interior depth (fashionforward wear test + PurseForum threads).
+- PurseForum master sizing list (consensus): Pigalle 100 half size down to true-to-size; Pigalle 120 half to 1 full size DOWN; Clichy 120 half size down from Clichy 100. This contradicts generic "size up" advice; the real trade-off is narrow heel vs wide forefoot (heel gap at true-to-size, crushed toe box a half size down), fixed by a ball-of-foot pad, heel grip, or cobbler stretching only the toe box.
+- 120 mm is a trainable daily height: shorter steps required for stability, avoid flats while training at 100 mm+, re-adaptation after months off heels takes about a week of forefoot pain; feet "get so used to being arched and your toes compressed" that lower shoes feel wrong afterwards. Wearers count height ignoring platforms; Louboutin Pinupina 130 without platform called the highest still "walkable".
+- Crossdresser Heaven: men's-to-women's conversion add 1.5-2 sizes, measure ball circumference, toe-box shape and heel-cup depth; toe padding with craft stuffing is adjustable; toe wedges for Morton's neuroma; learning takes weeks to months, practised at home first; hallway catwalk drill "Shoulders back! Bum out! Toes forward! One foot in front of the other! Swing your hips! Head up! Smile!"
+- The Fashion Spot: "There is no such thing as a comfortable high heel" (Katie Fogarty); Lauren Conrad prefers a higher heel with a hidden platform, naming Louboutin, Miu Miu and YSL as having "mastered it"; a low black-patent Louboutin at 1.5 inches is one wearer's "just right".
+- Gaps flagged: r/HighHeels, r/Shoes, r/Heels — no direct thread text retrievable via search; shoeaholics.com is a Kurt Geiger outlet retailer, not a forum; highheelsforum.com failed to load (DNS/network), 0 details; FetLife login-gated, covered only from public secondary descriptions (foot groups organised by activity; face omission is a deliberate privacy choice there, not an accident).
+
+### Group 07, social 61-70 (site-batch-07-social.md)
+- Naming correction: Youpi is the Louboutin 120 mm peep-toe model name (TikTok @acorporatelifeinheels: "Christian Louboutin Youpi 120mm Peeptoe Stiletto Heels"), while So Kate is the closed-toe 120 mm pump (Instagram stylist sources, two sources). Use "Youpi" for the peep-toe version in prompts; "So Kate" for a peep toe is a naming error. Youpi name itself is single-source (one TikTok post), flagged.
+- Low camera refined (VOVV guide, opened page): "Shooting from too high. A camera above eye level shortens the heel. Shoot from ankle or knee height." Three-quarter angle from low height shows heel height, pitch and toe shape in one frame. Pose: weight on the back leg, front toe pointed slightly, heel leading the frame; stilettos suit a crossed or reclined leg.
+- Product-proof set (VOVV): frames needed are front, angle, back, sole and pair; marketplace buyers zoom in on the back, the sole and the toe box; back view "proves the counter, heel cap and any zip or strap". Directly relevant to the red-back-edge failure: the back view is a checked frame.
+- Outfit Corner: a styled corner that suggests a full look without showing a face — a named faceless framing that avoids the face-crop failure by deliberately not including the face at all.
+- Walk mechanics (wikiHow + Tracy Hensel, two sources): heel-to-toe, small slow steps, knees straight, head up, never look down; very tall stilettos land on the outer heel border first then roll to the toe; spread toes slightly inside the shoe for grip.
+- X verdicts: Hot Chick 100 mm called "heels from hell", "sitting shoes… for pictures only"; Law Roach quoted saying Louboutin "did not design the shoes to be worn outside — they were made for the bedroom" (secondhand, single source).
+- Instagram: Margot Robbie So Kate carousel drew thousands of pain-reaction comments ("my feet hurt just looking at this") — a visibly extreme heel reads as real precisely because viewers react to the discomfort. Hashtag scale: #heels ~33.5M, #highheels ~11.7M, #louboutin ~17.3M, #redsoles ~428K, #sokate ~277K.
+- Pinterest: hem trousers to clear the pump toe; wide-leg hem should hide everything except the pointed toe tip; patent "catch[es] low light in small flashes"; shorts showcase the heel's full height.
+- Snapchat (topic page opened): first-person POV walk and top-down outfit view are native formats; red toenails + hosiery + ankle jewellery are in-frame details; hand-held pan on a reflective surface is the product-proof shot.
+- Gaps flagged: no native Threads or Tumblr heel post retrievable via search; Facebook heel content mostly reshared TikTok/YouTube; Flickr/LinkedIn findings from adjacent archival/professional sources, not native posts.
+
+### Group 08, video 71-80 (site-batch-08-video.md)
+- 120 mm gait correction (avantelle + lxrynow, two sources): at 120 mm on a platform-free So Kate the gait is ball-forward with the heel tip barely touching the ground; the heel is a trailing stabiliser. This corrects the earlier assumption that heel-tip contact is the realism cue — draw the heel tip hovering / just kissing the ground, weight on the ball, body slightly forward, short stride.
+- Heel tip original width about 5 mm (avantelle, single source); a worn-narrower tip catches in pavement grates and the shoe "nails" itself in place; tip replacement about £10-20.
+- Red lacquered sole has almost zero grip on wet/polished ground, "like wearing socks on ice" (single source); avoid wet asphalt, polished marble, metal grates, cobbles.
+- Peep rule from Xiaohongshu fit posts: vamp should be "shallow but not too low" (鞋口浅但不过低), showing only a hint of toe gap; too low squeezes a wide band of toe gap out and reads cheap; too little / one toe tip = foot sliding or wrong opening. Single 37-size fine-heel shoe about 192 g; air-cushion midsole rebound 68.4% (single source).
+- Bilibili: "red sole facing the sky" (红底朝天) — lift the foot and show the red sole to the camera — is the standard credible way to show the red sole; "steel needle heel" (钢针跟) is the Chinese term for the needle-thin heel; fish-mouth is bound to 14 cm challenge content; "black stockings + black pointed stiletto +挑鞋 (hooking the shoe with the toes)" is a fixed pairing.
+- Vimeo: fashion films credit separate leg models (e.g. film IX, 2013, "Leg Model" per scene) — face absence in a leg close-up is normal professional practice; only an awkward half-crop is a failure.
+- Dailymotion now carries AI-labelled heel videos (e.g. 2026-11-27) — exclude AI-labelled video as reference.
+- Gait review (ScienceDirect): higher heels mean slower self-selected speed and shorter strides, cadence generally unchanged; friction demand rises. Heel must be centred under the wearer's own heel, not too far back (dailynewsfortravelers, verified).
+- Gaps flagged: Douyin, Kuaishou, Zhihu yielded no directly retrievable native pages via public search (content surfaced only as YouTube reposts or not at all); Twitch has almost no heel-walking reference because foot display has drawn bans.
+
+### Group 09, Chinese shopping 81-90 (site-batch-09-chinese-shopping.md)
+- Chinese-market baseline: a 12 cm "printed red sole" (印红底) black patent pointed stiletto sells at ¥52.5 with 393+ monthly sales on the Taobao/1688 chain — the red is a printed layer, not a real sole unit; about a 100x gap to the $945 So Kate. This is the realism anchor for telling a cheap copy from the real shoe.
+- Dewu "authenticate first, ship later": ~27 cameras taking 30+ photos, two authenticators judging independently, both must say genuine, 9 check points on one Nike model, ≥8 weeks training; but the certificate has no legal effect (China Inspection Group) and Guangzhou Internet Court found platform authentication lacks neutrality/objectivity/authority. Dewu visual checks (wide-groove sole stamp, flat-bar back seam, ½ half-sizes, red never bleeding onto the heel counter) map directly to the red-back-edge failure.
+- Chinese sizing advice contradicts itself: flagship listings say buy one size down, buyer reviews say buy one size up; one fish-mouth listing gives both directions in one line. JD guide puts the comfortable band at 4-6.5 cm; 12 cm sits far outside it; patent pointed toes rub wide feet (single-source AI-generated Sina guide, flagged).
+- Taobao review language: "买大一码" (buy one size up) for pointed heels; sellers bundle free anti-rub pads and half-size insoles; complaints are heel counter too hard / bunched heel seam rubbing raw, and soft uppers collapsing sideways causing 掉跟 (heel slip).
+- Fish-mouth buyer reports: fish-mouth shoes "刮脚" (scrape toes); rubbing only shows in real wear, not seller photos.
+- Pinduoduo: documented 2026 Shanghai market-supervision complaints — "three-no" shoes with no manufacturer/label, refused returns, refund friction; treat buyer photos as the only trustworthy evidence, never spec text. A livestream-mall fish-mouth spec lists 11 cm heel + 4 cm platform (effective pitch 7 cm), sizes 34-39.
+- Chengdu women's-shoe belt: 2025 livestream GMV past ¥4 billion (+24%); "WUDASHU heels" embed a compute module, chip and front/rear dual airbag system, online sales past ¥500 million — the Chinese market's answer to 12 cm discomfort is tech, not a lower heel (single-source Sina Finance).
+- Gaps flagged: Suning and Dangdang yielded zero retrievable stiletto listings (negative findings); no live Xianyu listing text retrievable (login-walled); Meituan is not a shoe retailer (flash purchase covers no footwear category).
+
+### Group 10, reference 91-100 (site-batch-10-reference.md)
+- Extreme stiletto construction (Footwear Business / MICAM, "Avoiding heel failures"): heel-plastic strength PS < HIPS < ABS (strongest, for most extreme heels) with a central reinforcing pin; heel attachment is structural to the whole backpart and must withstand kerbs and metal gratings; buttress heel nails have annular serrations, centre nails are thicker with a spiral groove; metallocene-catalysed plastics bond poorly to spray paint and adhesive — a known failure mode for covered/painted heels.
+- Heel-pitch engineering by height band (single source, lustride): 80-105 mm stilettos run 35-45° pitch with ~85% of dynamic load on the forefoot; last includes a deep calcaneus cup (26-30 mm radius) to stop forward slide; heel seat calibrated with a 4-6° forward incline. A 1.5 mm heel-placement misalignment on a 100-120 mm stiletto can shift weight entirely onto the metatarsals or buckle the heel backward (single source, pinshop).
+- Stiletto definition (Wikipedia): named after the stiletto dagger; ground diameter under 1 cm; 5 cm or shorter = kitten heel; phrase first recorded early 1930s, footwear use first in print 1959 (New Statesman). The stiletto became possible only with a supporting metal shaft/stem; Ferragamo invented the steel arch; inventor priority disputed (Ferragamo vs Charles Jourdan; Vivier and Perugia popularised in the 1950s). Most refined shape is early 1960s, when toes became as slender and elongated as the heels — the pointed-toe + needle-heel pairing is specifically the early-1960s silhouette.
+- Biomechanics (two podiatry sources via Google): every inch of heel shifts ~25% more body weight onto the forefoot; at a 3-inch heel 75-80% of weight is on the metatarsal heads, seven times more forefoot stress than a 1-inch heel; per cm of elevation ~22% more weight shifts heel to forefoot; a 9 cm heel more than doubles forefoot pressure. At 120 mm (~4.7 in) forefoot load is at the extreme end, about 85-90% ball / 10% heel.
+- LegitGrails So Kate guide: Kate introduced 2012 as tribute to Kate Moss, So Kate 2013; Louboutin calls Kate its number-one best-seller, 330,000+ pairs, 500+ colour variations. Reference anatomy: 7 digits + 4-character colour code (3130694BK01 patent calf, 3130692BK01 suede; BK01 = black); the number in the model name is the heel height in mm; the reference is shared by every pair of that style/colour, not a serial number, no production date.
+- Back-seam tell (LegitGrails, single source): genuine back-seam stitches are thin flat bars of thread laid across the join like ladder rungs, with a short tail onto the patent; fakes bunch into small raised knots in the seam groove. The back seam is a visible realism checkpoint.
+- Red sole trademark: USPTO Reg. No. 3,361,597, registered 1 Jan 2008, "red lacquered outsole that contrasts with the colour of the upper"; Pantone 18-1663 TPX (Coveti + Alibaba guide); applied in three layers (primer, pigment, protective lacquer); genuine red extends only to the bottom surface and the very edge of the sole, never bleeding onto side walls or wrapping the heel counter.
+- Correction to background fake tell: EU half sizes are normal for Louboutin (Coveti: house sizes on EU scale and makes half sizes; UK = EU-33, US = EU-30), so a fraction half-size stamp is NOT a tell for this brand. Also "Made in Italy" alone is not a tell: of 344 Louboutin pieces at Coveti, 287 list Italy, 19 Spain, 2 Portugal, 36 no country published; Chambeliboat Donna is stitched in Bulgaria then finished in Italy.
+- Traps that prove nothing (LegitGrails): gold insole script (some genuine insoles omit "Paris"); topline stitching inside the toe (pale thread shows on nude, black hides on black — contrast, not construction); side seam above the arch (genuine shoes also show small crossing stitches there); box-lid paper (boxes are the easiest part to swap).
+- Luxury houses standardise heel heights in 5 mm steps (65/85/100/105/110 mm); 85 mm is consistently the "practical" pick, 100-120 mm the "maximum impact / occasion-only" pick (LxryNow, 3 reviews).
+- Chinese domestic pointed thin-heel pumps are commonly sold in 4.5 / 6.5 / 8.5 cm — far below the 12 cm target, which is extreme in the Chinese domestic market; vocabulary: 尖头细跟, 浅口 (shallow-cut vamp), 鱼嘴 (fish-mouth = peep toe), 防水台 (platform).
+- Gaps flagged: Shoemaking Forum and Cordwainer homepages could not be fetched and returned no indexed pages (adjacent shoemaking sources used, flagged); Tongqin unreachable (DNS failure), no verified detail; Google is a search engine, not a content site — its details are attributed to the underlying pages.
+
+### Three most important new facts from the 100-site sweep
+1. Heel height is nominal and varies by size — Manolo Blahnik Archives (up to 14% by size, last perfected on 37) plus Mytheresa (quoted at EU 38) and Neiman Marcus ("may vary by size"). Anchor 120 mm to size 37/38 and judge proportion and pitch, not millimetres.
+2. The peep-toe failure is dynamic, not static — the foot slides forward after ~10 minutes of walking (fashionforward wear test, Macy's reviews, PurseForum threads), so a two-toe-tip peep at rest becomes a one-toe-tip peep in motion, and sizing up makes the slide worse. The prompt check must be a walking pose verified from above, not a static front product shot.
+3. At 120 mm with no platform the gait is ball-forward and the heel tip barely touches the ground (avantelle + lxrynow) — the heel is a trailing stabiliser, not the landing point. Draw the heel tip hovering or just kissing the ground, weight on the ball, body slightly forward, short stride; heel-tip contact as the realism cue was wrong for this height.
+
+### Still missing after the 100-site sweep
+- Youpi peep-toe name is single-source (one TikTok post); confirm against a second source before treating it as settled.
+- Very Privé platform exact figure still a range (15-20 mm; one measured 17 mm, single source); So Kate EU price still unresolved (€695 vs €745).
+- No direct thread text retrieved for r/HighHeels, r/Shoes, r/Heels; highheelsforum.com unreachable; Douyin, Kuaishou, Zhihu, Threads, Tumblr, Depop, Xianyu native content not retrievable via public search — these need a live browser or in-app check, not another search round.
+- Suning, Dangdang, Tongqin, Shoemaking Forum, Cordwainer produced no usable native content; shoeaholics.com is a retailer, not a forum.
+- None of the new reference models (Youpi, Lady Z, Lidia, Perth, EGO Lidia) has been tested against a generation yet; the round-47 combined framing setup is still untested.
+
+
+## 2026-12-02, sync-110 — all 110 shortcomings and update directions re-learned, knowledge only, no image generated
+
+11 parallel batches, 10 items each, files references/sync-110-batch-01.md to sync-110-batch-11.md. Completed: 110/110 items covered. No image generated in any batch. Hard rule in every batch: heel ≥ 120 mm, never below 12 cm.
+
+### Items 1-10, heel column (batch 01)
+- 1: true original Italian stiletto shaft ≤ 5 mm, solid steel core; modern mass-market 8-10 mm at ground. Two-source verified (Wikipedia + SATRA/fazbuy + Bologna study).
+- 2: So Kate 120 mm is the product identity, ref 3130694BK01; Kate 100 mm is a different shoe. Floor wording: "120 mm, never below 12 cm — 100 mm is a fail". Two-source verified.
+- 3: heel rake is real: seat inclined 4-6° forward, tip a few mm behind the seat. Replace "perfectly straight" with "straight and unbent, slight rearward rake". Angle figure not published — do not state degrees. Two-source verified for the concept.
+- 4: heel tip is a separate U-shaped rubber cap on a metal dowel, 7-8 mm (XXS) on a 5 mm shaft, matte black, never red/metallic/missing. Two-source verified.
+- 5: heel entirely black patent on all four sides; red only on sole underside/edge. Lady Z red heel-back is a photo observation, single-source flagged, and is the confusion source. Two-source verified for the rule.
+- 6: heel centred directly under heel cup/heel bone; centreline slightly behind vertical (rake) — qualitative only, single-source flagged. 1.5 mm placement error shifts weight entirely.
+- 7: heel is a separate rod with visible air gap between it and the back of the leg; counter sits between wearer's heel and the column. Verified by photo evidence.
+- 8: heel widest at the seat, tapering sharply, steepest in lower half, under 1 cm at ground; uniform rod is a fail. Two-source verified (EP + US patents).
+- 9: tip cap needs a visible seam and matte-vs-gloss material change; a heel tapering to a point with no cap/seam fails. Two-source verified.
+- 10: real patent shows ONE clean soft even highlight along the curve, a gradient from a large diffused source, not a hard mirror of the room or a blown hotspot. Existing template wording "sharp reflections" is part of the problem — change it. Two-source verified (photography sources).
+- CONFLICT FLAGGED: batch 06 (item 51/53) says patent is a hard specular mirror, roughness 0.05-0.15, sharp white highlight. Batch 01/10 photography sources say one soft clean highlight, never a hard mirror/hotspot. Both recorded; merge keeps the reconciled rule: one single clean highlight band following the curve, no mirrored room/window, no blown hotspot — and flags the roughness-vs-photography wording as unresolved, not settled by picking one side.
+
+### Items 11-20 (batch 02)
+- 11: pair symmetry tolerance ±2.0 mm (±1.5 mm tight); mismatched heel thickness is a defect. Two-source verified.
+- 12: So Kate is 115 mm at EU 35-37, 120 mm at EU 38+. Anchor 120 mm to EU 37/38. Two-source verified.
+- 13: true stiletto = ABS shell + 3-4 mm central steel pin, invisible; heel reads as one uniform black patent column, no stack lines/wood grain. Two-source verified.
+- 14: CORRECTION — "tip replaceable 3-6 times" is NOT verified by any source and must be struck. Verified figure is replacement every 3-6 months; no universal repair limit, limit is heel-body condition. Tip cap on a 2.4-3 mm pin.
+- 15: tip pressure >1300 psi (1300/1500/1600 psi in standard calculations; one lower 400 psi estimate uses different assumptions). Click = steel-cored hard tip on rigid floor. Two-source verified.
+- 16: kitten tip 8-12 mm / height 35-55 mm; cone tip 12-18 mm, top 22-30 mm / height 50-90 mm — complete. Spool width in mm: verified negative, no source publishes it; keep 60% waist proportion.
+- 17: Very Prive platform version-dependent: original 15 or 17 mm, New 19-20 mm; effective pitch 100 mm (New) vs 103-105 mm (original). Never one exact figure. Two-source verified.
+- 18: 120 mm no-platform is an extreme outlier; refined: 12 Louboutin styles at 120 mm, but in the pointed no-platform pump class essentially So Kate alone, Anouk as outside parallel. Two-source verified with refinement.
+- 19: So Kate side profile is one uninterrupted curve toe-arch-heel; no joint/angle/gap where heel meets sole. Two-source verified.
+- 20: CORRECTION — split ground contact by pose: standing = both tips touching; walking = tip hovering/barely kissing, ball-forward, ~90% ball / ~10% heel, heel is trailing stabiliser. Two-source verified.
+
+### Items 21-30, peep toe and toes (batch 03)
+- 21: two-toe rule, four sources agree; 3-4 toes out = opening too wide OR shoe too small / foot slid forward. Two-source verified.
+- 22: slit/pinhole opening presses edge across nails, disappears at standing height; fix toe and opening wording together. Two-source verified.
+- 23: back-foot peep fix is angle, not width; angle principle two-source verified, exact 30-45° figure single-source flagged (project test value).
+- 24: accepted shapes: small oval / half-circle / teardrop; large round hole and straight horizontal cut are wrong. Two-source verified.
+- 25: rear edge must sit ahead of nail beds, never across them. Two-source verified.
+- 26: upper edge above toenails, never across nails or toe joints; must clear the longest toe. Two-source verified, with caveat that wording leans on the fashionforward.life 2026 series.
+- 27: "ten minutes" now verbatim in a current source: modest opening at rest exposes much more after ten minutes of walking; sizing up worsens slide. Check in walking pose. Two-source verified.
+- 28: generators do not count to five; prompt must state both numbers — 5 toes per foot, 2 tips visible — plus negative for extra/fused/missing toes. Two-source verified.
+- 29: longest toe just at or fractionally behind front edge/sole, never beyond, never gripping over it. Two-source verified.
+- 30: hammer (middle joint up, tip down), claw (base up, middle+tip curled under), mallet (end joint only) — three distinct curls; flat = long, relaxed, nails facing up/forward, small gaps. Two-source verified.
+
+### Items 31-40 (batch 04)
+- 31: "pinky toe escape" is a recognised defect; cleavage is first-two-or-three toes only; pinky must be tucked, no toe at outer side edge. Two-source verified.
+- 32: light pink and classic red are the top peep-toe pedicure colours (two-source verified). The "not all white/black" ban is the USER'S fixed preference, not a universal fact — flag it as such when merging.
+- 33: house wording "curved décolleté… plunging down to a revealing toe cleavage that finishes in a sensual peep toe" (Very Prive / Lady Z). Vamp only a few cm from stiletto base to opening edge. Two-source verified.
+- 34: Greek foot variant: second toe longer, leads in a centred oval, big toe set back; fit to longest toe; default stays Egyptian. Two-source verified.
+- 35: point is an empty extension; toes lie in wider ball area, ~1 cm / ½ inch clearance past longest toe; taper begins ahead of the ball. Two-source verified.
+- 36: opening is a load-bearing edge; correct state shows nail not joints, edge lying flat, small pad below nail; doming/skin rising over edge is a fail. Two-source verified with caveat (four FashionForward pieces share one author).
+- 37: matched pair is the standard; mismatched pair is a defect class ("odd pair"); apparent difference may come from foot asymmetry only, never from opening geometry. Two-source verified.
+- 38: pointed + peep coexist via a short pointed lip ahead of the opening, opening cut into the top of the taper following the toe curve, not straight across the tip; accept a slightly softer point than closed So Kate. Two-source verified (Lady Z / Very Prive listings).
+- 39: dynamic peep: at rest two nails partly visible, after walking second toe much farther through; slide is maximal at full 120 mm pitch; smooth tan lining gets slippery as foot warms. Walking-pose state is distinct from at-rest state. Two-source verified.
+- 40: wearing aids — cotton balls in toe box (stop slide) and under toes/ball (cushioning), taping 3rd+4th toes (Morton's neuroma nerve between 3rd and 4th toes), gel/silicone pads, moleskin. Counter-view: cotton bunches and can blister; taping mechanism contested by one podiatrist. All aids invisible in the image — negative: no cotton/tape/pads visible at the peep. Two-source verified.
+
+### Items 41-50, pointed toe and vamp (batch 05)
+- 41: So Kate point = elongated needle-sharp, straight converging taper lines, ~1 inch extra visual length. Negative: no rounded cap, no almond curve at tip. Two-source verified.
+- 42: three distinct failures — winkle-picker (point longest part), banana (tip curls up 10-20°), beak (tip hooks down, seen in our iteration 3). Cap: point ~1 inch beyond toes, tip level with sole. Two-source verified.
+- 43: left-right toe-shape asymmetry is a MAJOR QC defect; shoes must be mirror images from one last, regardless of foot asymmetry. Two-source verified.
+- 44: internal volume vs silhouette: toes flat in ball area, ~½ inch short of front; sharp tip is empty space; sizing up does not widen the point. Two-source verified.
+- 45: cleavage comes from vamp depth (Pigalle high vamp less cleavage vs Kate low-cut more); fix vamp depth, not peep size. Two-source verified.
+- 46: target is minimalist — no zip, bow, buckle, decorative seam, crystal or logo on vamp; only topline stitching. Hot Chick scallop / Hangisi buckle must not leak in. Two-source verified.
+- 47: vamp topline is one smooth deep curved arc, sweeping low toward the toe box, no straight edge, no shallow scoop, no scallop; same curve on both shoes. Two-source verified.
+- 48: vamp is the retention device on a strapless pump: correct state "kisses the instep", flush, no gap, no skin ridge, heel lift ≤ ¼ inch; loose = gapes/slides, tight = cuts in. Two-source verified.
+- 49: definitions box — vamp = upper panel over instep (depth/arc/fit); toe box = front interior space + stiffener (point shape/length/room). Change one without changing the other. Two-source verified.
+- 50: four toe kinds by last — pointed (continuous taper to a point), almond (tapers, tip stays curved), round (broad arc), square (flat front edge, pairs with block heels). Peep is an opening axis, not a fifth toe shape. Two-source verified.
+
+### Items 51-60, materials and red sole (batch 06)
+- 51: patent hard specular mirror (PBR roughness 0.05-0.15), satin soft diffuse sheen, suede 0.75-0.90 no highlight. Two-source verified. CONFLICT with batch 01 item 10 — see conflict note above; keep both, use reconciled single-clean-highlight rule.
+- 52: patent does not wrinkle; it crazes — fine white/grey-bottomed cracks across toe-box flex line, PU film 0.10-0.25 mm, ISO 5402-1 50,000 cycles; rest of vamp stays mirror-smooth. Two-source verified.
+- 53: hard white highlight stripe along vamp and heel counter is what makes black patent readable; without it the shoe is a flat black blob. Two-source verified (photography sources).
+- 54: light tan matte lining visible at three places — topline opening, inside the peep, at the heel; matte, not glossy. Two-source verified.
+- 55: mule vamp covers 60-65% of foot length toe-tip to instep crest; below 55% foot slides out, above 70% digs into instep tendon; ~170 mm coverage on a 245 mm foot, under 150 mm sitting-only. Applies to pump only as a vamp-length check. Two-source verified.
+- 56: red IS visible from the side in every real photo, as a thin stripe toe-to-heel; a side view with no red is an omission. Two-source verified.
+- 57: Pantone 18-1663 TPX, bright blue-leaning scarlet, three-layer lacquer, high-gloss wet-looking, zero orange/pink undertones; matte/chalky = fake tell. HEX values are screen simulations only. Two-source verified.
+- 58: red only on sole underside and thin edge; heel stem black on all four sides; Lady Z red heel-back is a real variant and the documented confusion source — prompt must name the exclusion. Two-source verified.
+- 59: red on the vamp exists on no real model; it is generation bleed and a fake tell; red stops exactly at the sole edge. Two-source verified.
+- 60: side-view red is a thin stripe ~2-3 mm (sole-edge thickness), never a large red block or red side wall. Two-source verified.
+
+### Items 61-70, sole, platform, seam, ground contact (batch 07)
+- 61: red covers full sole cleanly, one unbroken stripe toe tip to heel tip, unbroken under the arch. Two-source verified (LuxeDetect + official FAQ + 5 product photos).
+- 62: three layer types — primer, Pantone 18-1663 TPX pigment, protective lacquer; seven-step hand process, three pigment coats, ~70% pass rate (coat count single-source). Rouge Eternel is the newer longer-lasting variant. Two-source verified for the structure.
+- 63: wear is normal, not a defect (official FAQ): starts at ball and heel tip, sometimes after one outing, rubbing to tan leather; fakes chip in flakes, genuine rubs to tan. New "worn shoe" variant prompt needed; master prompt stays pristine. Two-source verified, strongest item in batch.
+- 64: pump outsole 1.8-2.5 mm, up to ~3 mm ultra-thin, bevelled sealed edge; not a wedge slab, not a paper line. Two-source verified.
+- 65: platform is forefoot-only by definition; patent taper fore ≥ 10 mm, thinner at rear; arch stays open. A sole thick to the heel is a wedge. Two-source verified.
+- 66: platform body is black patent; red only as thin line along bottom edge. "3/4-inch red platform" listing shorthand is the documented confusion source. Two-source verified.
+- 67: Very Prive concealed platform is a defining named feature — "concealed" ≠ invisible; it reads as a sculpted thickened forefoot. Keep So Kate hybrid (no platform) and pure Very Prive (platform must show) as separate templates. Two-source verified.
+- 68: genuine sole stamp is a broad rounded groove, ~3x wider than a fake hairline at equal C-loop height (3x ratio single-source, LegitGrails photographed guide; distinction corroborated); stamp contents: script + MADE IN ITALY + EU size in fractions; side light reveals groove edges.
+- 69: sole-to-upper seam is a clean flush feather line, sealed, straight, no gap, no glue; Goodyear welt is a men's-shoe feature and must NOT be drawn on a stiletto pump (cemented/Blake for pumps). Two-source verified.
+- 70: two ground contacts only — full bottom face of forefoot sole + heel tip; waist/arch raised by design. Standing = both planted with hard short contact shadow; walking = heel tip just kissing. "Full length" = forefoot sole length, not the arch. Two-source verified.
+
+### Items 71-80, arch, foot, gait (batch 08)
+- 71: at 120 mm ankle exceeds ~25° plantarflexion (up to ~39° in gait studies); arch height rises with heel inclination, forefoot narrows (PLOS ONE Zeidan et al. 2020, Windlass mechanism). Two-source verified.
+- 72: pes cavus pattern is the too-high failure: midfoot suspended, weight on only heel + ball, clawed toes. Correct look: steep arch BUT ball visibly loaded/flattened. Ball-load test arbitrates 71 vs 72. Two-source verified.
+- 73: load ladder — flat ~60% forefoot, 75 mm ~75%, 120 mm ~90% ball / ~10% heel, load under metatarsal heads specifically. Two-source verified.
+- 74: heel column near-vertical always; tip touches in standing, barely kisses in walking. Keep both rules pose-attached. Two-source verified for the column.
+- 75: pronation (inward roll) / supination (outward roll) both raise sprain risk and read instantly at a 5 mm tip; ankle centred over heel, Achilles straight into cup. Two-source verified.
+- 76: calf-Achilles-dorsum is one taut straight line in constant plantarflexion; habitual wearers have shorter gastrocnemius fascicles (49.6 vs 56.0 mm) and stiffer Achilles (136 vs 111 N/mm) (Csapo et al., PubMed). Two-source verified.
+- 77: dorsum has almost no padding — extensor tendon cords and superficial veins plainly visible when flexed; community videos flex specifically to display them. Close-up only, subtle, never exaggerated. Two-source verified.
+- 78: gravity on the 120 mm slope drives foot forward, jamming toes AND emptying heel cup simultaneously; heel lift ≤ ¼ inch; heel snug in cup, no gap. Two-source verified.
+- 79: at 120 mm ball lands first, heel tip is only a trailing stabiliser; normal heel→ball→toe roll fails at 3+ inches; InStyle's heel-first rule is for low heels only. Two-source verified.
+- 80: stride ~25% shorter than flats, ~13 cm shorter than low heels, slower speed, longer double-support; body leans very slightly forward, front foot lands roughly under the body. Two-source verified.
+- Chain: steep arch → ~90% ball load → ball-first landing → short stride + forward lean. Apply together.
+
+### Items 81-90, weight transfer, feet, face, camera (batch 09)
+- 81: gait cycle — terminal stance 30-50% of cycle is heel rising with weight shifting onto the ball before toe-off; video must include the ball-load frame. Two-source verified.
+- 82: foot asymmetry is normal — ~85% have one foot slightly longer/wider, ~19% differ > 4 mm, only ~1% match within 0.1 mm. Right-foot-larger ~60% is disputed — prompt must say "feet differ slightly" without naming a side. Two-source verified for asymmetry; side rule single-source flagged.
+- 83: toes curled down inside the shoe (claw position: MTP up, PIP/DIP down), gripping the sole; visible peep tips are short ends of curled toes, not straight toes poking out. Two-source verified.
+- 84: wear details are an OPTIONAL layer for worn renders only: foot-shaped dark sweat stain on insole darkest at ball/arch, peeling at heel cup, red pressure marks/blisters at ball, heel, toes. Default new-shoe shot keeps tan insole clean. Two-source verified.
+- 85: load ladder anchored: flat ~40% forefoot; 75 mm ~75-80%; 120 mm ~85-90% is an EXTRAPOLATION from the ~25%-per-inch rule, not directly measured at 120 mm — label it as an estimate. Terminology trap: "75% load share" ≠ "75% pressure increase". Two-source verified for the 75 mm anchor.
+- 86: face-crop fix is distance, not tilt; full body waist height (~100 cm), 2.5-3 m (≈2× framing), space above head and below shoes, never crop at ankles/knees. Split already in templates, now confirmed. Two-source verified.
+- 87: face identity is a reference problem, not a prompting problem: feed the original photo every generation, change one variable at a time, never generate from a generation (drift compounds). Check eye spacing, nose bridge, jaw width, cheek structure. Two-source verified.
+- 88: three-quarter face = head turned 30-45°, far ear hidden, both eyes visible looking at lens, nose tip not crossing far-cheek line, chin slightly down, genuine Duchenne smile (crinkled eye corners + lifted cheeks). Two-source verified.
+- 89: ground-level camera forces steep upward tilt, stretched legs, small head, cropped face; full body = waist-height camera. Two-source verified.
+- 90: high angle shrinks the subject and fills background with floor; shoe detail shot = camera at ankle height, a few cm off the floor, level, shoe filling frame. Scope warning: ankle height is detail-shot only. Two-source verified.
+
+### Items 91-100, framing, lighting, models, prices, retrievability (batch 10)
+- 91: back-foot turn 30-45° confirmed with bounds: below ~30° peep stays hidden, above ~45° foot foreshortens and point reads blunt; add half-step stagger so back shoe is not occluded. 30-45° is the project's own tested range, not a published number. Two-source verified for turn-out/stagger.
+- 92: never crop at joints; full body head-to-toe with feet + strip of ground, OR deliberate below-calf detail shot, never a half-crop. Two-source verified.
+- 93: lock the playground background — white fence, colourful spring riders, soft out of focus behind subject. Exact original is single-source (user's photo + log); spring-rider identity two-source verified (Alamy).
+- 94: patent lighting fix is a BIGGER, SOFTER source, not less light; one clean highlight, black/white cards to shape reflections, no hard/bare light, open shade outdoors. Three-source verified.
+- 95: 120-240 fps re-confirmed live (30 fps = 6-9 frames, 120 = 24-36, 240 = 48-72+ per 200-300 ms contact); touchdown frame is ball contact with ≥120 mm heel tip just kissing, not a heel-strike. Two-source verified.
+- 96: CLOSED — So Kate closed-toe, no platform; Very Prive peep-toe, concealed platform. Never write "So Kate peep toe"; no bow. Two-source verified.
+- 97: CLOSED, upgraded from single-source to verified — Youpi = Louboutin 120 mm peep-toe pump (Fashionphile authenticated listings + ThredUp + TikTok). Platform status for Youpi still unconfirmed — do not claim one.
+- 98: Lady Z (round toe, discreet platform, red up the heel back — the exact source of the red-back-edge failure) and Lidia (sharply pointed, 120 mm, slingback, tan sole, closed toe) bracket the target. Take/exclude lists written in anatomy/templates. Specs two-source verified; generation test STILL OPEN (no image in this batch).
+- 99: BOTH RESOLVED — So Kate €745 = patent, €695 = leather (same Net-a-Porter page lists both; official EU patent €745). Opyum $1,050 = current Neiman sale (strikethrough $1,500), $1,450 = earlier full retail. Two-source verified. Both CLOSED.
+- 100: retrievability table — search-retrievable: Instagram (summaries), X (summaries), JD (listings), Xiaohongshu (partial), TikTok (summaries/product pages), Threads (some posts, full summaries — corrected: earlier sweep said unretrievable). Needs live browser/app: Zhihu (zero results), Douyin (aggregator only), Weibo (not probed). JD market fact: domestic 12 cm fish-mouth listings are near-universally "夜场防水台" (nightclub + platform), opposite of the no-platform target. Threads wearer datum: 12 cm walkable, 14 cm+ pain threshold (single wearer, single-source).
+
+### Items 101-110, forums, shoemaking, baseline, authentication, workflow (batch 11)
+- 101: new communities — High Heel Place (hhplace.org, oldest dedicated heel forum, ~1,400 members in 2003, self-described "platform free shoe zone"), Jenny's High Heel Forum/chat (original board), Highheels GW subreddit (≥ 4-inch rule), FetLife groups (login-gated), YouLookFab heel-devotee thread, wikiFeet (foot-focused, low value for anatomy). Community floor is 4 inches; "Lies about heel height" thread independently supports the size-37/38 anchor. HHPlace + 4-inch floor two-source verified; FetLife/named sites single-source flagged.
+- 102: last geometry (Motawi, Footwear Pattern Making and Last Design, 2020, via shoemaking.wiki + Koleff): ball at 62% of last length, heel width = 60% of ball width + 2 mm, pointed-toe allowance 15-20 mm. 3D last sources: Etsy extra-high-heel size-38 last STL ($13), Shoemakers Academy Pro Pack (size-9 last STL + T-strap high-heel pattern). Spool width in mm: STILL NOT FOUND after three rounds — CLOSE the hunt; keep 60% waist proportion + photo-ratio method. Books/geometry two-source verified; spool-mm absence two-source verified as a negative.
+- 103: Chinese baseline now two-source verified — ¥52.5 / 393+ sales printed-red-sole 12 cm shoe (group-09 + Pinbaba 1688 mirror). Price ladder: ¥52.5 mass pump → ¥330 Dewu domestic brand → $945 So Kate; gap is ~130× (at ~¥7.2/$1), not ~100× as the log rounded it. Differentiators: printed red vs lacquered leather sole, PU vs calf patent, rubber sole vs leather, metal-look heel vs 5 mm steel-core stiletto.
+- 104: CORRECTION to the log's authentication line — half-size is a FORMAT tell (fraction 38½ genuine, decimal 38.5 fake), not an existence tell; "Made in Italy" is a SPACING tell (clear spaces genuine, "MADEINITALY" fake), not a presence tell. Ranked checks (LuxeDetect): red sole colour/finish/wear, insole logo, sizing + outsole stamp, construction, box label. Hard fails: plastic authenticity card (genuine pairs never include one), no serial/date system exists. Rule: no single tell decides; superfakes pass individual checks. Red bleeding onto the heel counter is literally how a fake looks. Two-source verified on main rules; back-seam tell stays single-source.
+- 105: test coverage audit — 0 of 18 kind templates ever tested against generation; every image ever made is the target shoe or its rose-slingback variant. Testing is BLOCKED by the user's "learn only" instruction, not by lack of a plan. Kind tests must record whether they used natural height or height raised to ≥ 120 mm. Verified from local record. Kind-test matrix created at references/kind-test-matrix.md, all 18 rows "untested".
+- 106: log records results only, not root causes. Root-cause taxonomy (A-E) proposed: (A) framing/geometry conflict, (B) wording too weak/vague, (C) cross-model confusion, (D) model prior/default, (E) physically impossible in one frame. Backfilled all 8 known failures: iter 1 front view hides heel = A; iter 2 wide rounded toe = D+B; iter 3 slit + beak = B; back-peep ×3 = A; final face crop = A+E; final red heel back = C (Lady Z); rose heel stem blue = C; rose face crop = A. New rule: same failure twice with same fix wording means the cause is A or C, not B. Taxonomy is a proposal, single-source — apply to next three logged failures and keep only if it predicts the right fix twice.
+- 107: counted — master prompt is 209 words with exactly ONE dimensional number (120 mm); 42 mm/cm tokens in the file live in kind templates, not the master prompt. Numeric core proposed and now merged into the master prompt: 5 mm shaft, 5 mm tip, 0 mm platform, 15-20 mm toe extension, 78 mm last, EU 37/38 anchor. Still unmeasured — do not invent: peep-opening width in mm, red-stripe thickness in mm, vamp depth in mm.
+- 108: walking-pose acceptance checklist (8 checks) built from Avantelle / Howcast / Freo reel / @yarakaitlinh Miss Z 120 mm reel: mid-stride ball-loaded frame, heel tip barely kissing/hovering, trailing heel lifted with shoe dangling from toes, peep still 2 tips after the step, no heel-cup gap, straight ankle/short stride/slight forward lean, red sole flashing on lift, heel straight through stride. "Both heels touching the ground" is now standing-pose-only. Two-source verified on gait mechanics; "4-6 wears to learn" single-source.
+- 109: three learning tracks never touch (daily cron, 50-round burst, 100-site sweep), each with its own "still missing" list — which is why spool mm was hunted three times. Proposed unified 7-stage continuous evolution loop with a single queue file references/learning-queue.md: intake → research (2-source rule) → log with root cause → promote/drop with countable tracker → kind-test queue → weekly merge → final-image gate. Daily = 1 intake from the queue; weekly = merge; bursts only to clear backlog. Design proposal, single-source.
+- 110: floor audit — ZERO occurrences of any floor phrasing (≥120, "at least 120", "never below") in SKILL.md, prompt-templates.md, heel-anatomy.md, learning-log.md, iteration-plan.md. SKILL.md contains no "120" at all. 12 target-shoe templates/checklists lacked the floor (now synced in this merge); 10 kind templates state heights below the floor and now carry a guard note; 4 kind templates had no height at all (slingback, mule, wedge, open-toe sandal) and now have a height line. Conflict fixed: "proportion and pitch matter more than the millimetre figure" now qualified — "proportion and pitch matter — but the 120 mm floor is absolute and never trades off against proportion."
+
+### Still missing / unverified after sync-110
+- Spool heel width in mm: closed as unfindable after three rounds; keep 60% waist proportion + photo-ratio method.
+- Peep-opening width, red-stripe thickness, vamp depth in mm: still unmeasured — measure off Lady Z / Youpi / Hot Chick Alta product photos before writing any number.
+- 120 mm forefoot load ~85-90%: extrapolation, not directly measured at 120 mm — labelled as estimate.
+- Back-foot turn exact 30-45°: project test value, not a published number; bounds (<30° hidden, >45° foreshortens) are two-source verified.
+- Heel rake angle in degrees and centreline behind-vertical offset in mm: not published — describe qualitatively only.
+- Patent reflection wording: batch 01 (one soft clean highlight) vs batch 06 (hard specular mirror, roughness 0.05-0.15) — unresolved conflict, recorded, reconciled rule is one single clean highlight band, no mirrored room/window, no blown hotspot.
+- Youpi platform status: unconfirmed — do not claim a platform for Youpi.
+- "Tip replaceable 3-6 times": struck, not verified; correct figure is every 3-6 months.
+- "Not all white/black" toenails: user taste rule, not a universal fashion fact.
+- Kind templates: 0/18 tested against generation — needs user authorisation; kind-test matrix created.
+- Generation tests still open: Lady Z / Lidia composite, round-47 combined framing setup, three final-image failure fixes (hero + detail split).
+- Live-browser follow-ups: Zhihu (zero results), Douyin (aggregator only), Weibo (not probed), full Instagram/X comment threads, JD full reviews, HHPlace threads to be opened directly.
+
+## 2026-12-02, silent 5 rounds — 100 new shortcomings, knowledge only, no image generated
+
+5 parallel rounds, 20 items each, batch files references/silent5-batch-01.md to silent5-batch-05.md. Completed: 100/100 items covered, plus 6 approved theory areas (shoemaking, leather/material, foot/gait, colour/light, photo/video, product line). No image generated in any round. Nothing shown to the user. Hard rule in every batch: heel ≥ 120 mm, never below 12 cm, measured at EU 37/38.
+
+### Round 1, items 1-20, measurement and proportion methods + shoemaking theory
+- Photo-ratio method recorded as the standard: single-shoe product photo, true side profile for length/height ratios, true front/top view for width ratios (a side profile CANNOT measure a width); in-photo reference of known size (120 mm heel at EU 37/38, or total shoe length); report ratios/percentages only, never convert to mm without a calibrated reference; two photos minimum before a ratio enters a prompt; packshot side profiles are near-orthographic and usable, on-foot and three-quarter views are not.
+- Spool 60% waist proportion consistent with a visual 55-65% range on the Pedro Miralles side photo; some spool heels pinch less (waist nearer 70-75%), so 60% is a mid-range working value, not a universal constant. No mm published anywhere — fourth round, stays closed.
+- Peep-opening width CANNOT be measured off side profiles — width needs a front/top photo; stays unmeasured (correct application of the method, not a failed search).
+- Red stripe ≈ full sole-edge thickness at the forefoot bottom edge, ~10% of platform height on Hot Chick Alta, thinning to a hairline under the arch; "~2-3 mm in side view" stays an estimate only.
+- Vamp ≈ 55-60% of shoe length in side view, ~1.5× the toe-box length on Youpi; Lady Z slightly deeper (~60%+).
+- Heel rake: CORRECTION — a 4-6° figure DOES exist in one B2B source (Solefina, heel seat 4-6° forward incline), contradicting "not published"; prompts stay qualitative ("straight and unbent, slight rearward rake", "tip a few mm behind the seat"). Qualitative concept two-source verified (EP patent + KAIST); the 4-6° figure single-source flagged.
+- Heel centreline offset: centred-under-the-cup rule two-source verified; no mm offset published anywhere.
+- Patent reflection conflict RESOLVED: PBR roughness 0.05-0.15 is the material (tight sharp specular lobe); a large close diffused source turns that mirror into one single clean soft highlight band, a small/bare source into a hard mirror of the room. Prompt the LIGHT (large, soft, single, diffused), not just the material. Sync-110 "unresolved" flag CLOSED.
+- Tip cap seam: matte rubber/polyurethane cap vs gloss patent shaft, cap slightly wider than the shaft (7-8 mm cap on ~5 mm shaft), which is what makes the seam visible.
+- Pair symmetry ±2.0 mm (±1.5 mm tight) two-source verified (SoleForge + AQM BD); stricter 0.5 mm variant noted.
+- DOWNGRADE: 5 mm shaft figure is Wikipedia/SATRA lineage only (construction ABS + 3-4 mm steel pin, <10 mm at ground, two-source verified; the 5 mm figure itself single-source).
+- DOWNGRADE: exact 115 mm at EU 35-37 is Avantelle-only (PurseForum wearers report ~110 mm at 35.5); size-scaling principle verified, 120 mm at EU 37/38 stands.
+- DOWNGRADE: Motawi ball 62% / heel width 60%+2 mm is single-source (Motawi only); sync-110 "two-source verified" overstated it — Koleff is a different system. Keep the figures labelled "Motawi (2020)".
+- Pointed-toe allowance 15-20 mm two-source verified (Koleff + Kaveshnikov). Outsole 1.8-2.5 mm two-source verified. Mule vamp magnitude two-source verified (60-65% band is Solefina's; honest statement "about 60-70% coverage, ~170 mm on a 245 mm foot"). Ankle-strap placement two-source verified; exact 1.5 cm figure single-source.
+- Platform taper qualitative two-source verified (forefoot thickest, thinning toward waist, arch open); "fore ≥10 mm" figure uncorroborated, stays a working threshold.
+- Pressure >1300 psi is a worst-case static bound (full weight on one ~0.1 in² tip), NOT a walking load (~10% heel share at 120 mm).
+- Shoemaking theory T1-T5, all ≥2 sources: lasts (Motawi geometry chain + Koleff allowance + ISO 19409); heel core (ABS shell + 3-4 mm steel pin carries bending/shear — why a 120 mm heel does not break); shank (hardened steel 1.2-1.6 mm, single-source for the thickness, between insole and outsole, holds the arch rigid, anchors heel attachment; a wedge needs no steel shank); bonding (cemented vs Blake vs Goodyear — no Goodyear welt on this pump is a reasoned inference from welt bulk/protruding edge vs 1.8-2.5 mm sole and flush feather seam, not a published prohibition); heel attachment (central screw + 4-5 clinch nails through insole/shank into heel, tying the whole backpart together; US 4,128,609 / 1,977,906).
+
+### Round 2, items 21-40, kind-template theory + product line theory
+- Pass as written: stiletto pump, peep toe, pointed toe, platform pump (Very Prive 15/17/20 mm, pitch 100-105 mm).
+- As-is at 120 mm with a real anchor: slingback (Valentino VLogo 120, Hot Chick Sling Alta 120), mule (Multitaski Alta 120), ankle strap (Miradona / Miss Z / Alva 120), wedge (85-140 mm), open-toe sandal (Zanotti Chantal 120).
+- Platform-mediated 120 mm: Mary Jane (Marene 120 + 30 mm platform, pitch 90 mm), block heel (Fendi After 9 120 + 19 mm), square toe (120 mm = platform block, never needle stiletto).
+- Raised variant, no real 120 mm anchor: cone, spool, D'Orsay, T-strap. No floor-compliant form: kitten heel (38-50 mm by definition — "120 mm kitten heel" must never be written; use stiletto pump instead).
+- Stiletto boot: 85-120 mm, tighten to side zip (almost always), shaft follow, use the 120 mm end, shaft height/circumference in mm (e.g. 330 mm).
+- Kind-test order after mule → ankle strap: slingback, open-toe sandal, platform pump, stiletto boot, wedge, D'Orsay, T-strap, Mary Jane, block, square toe, stiletto pump, peep toe, pointed toe, cone, spool, kitten last (judgement synthesis, single-source flagged).
+- Product line: Pigalle 2004 (85/100/120 mm, shorter toe box, higher vamp, heel slightly thicker than So Kate); So Kate 2013 (Kate 2012; 120 mm only, ref 3130694BK01, €745 patent / €695 leather, $945); Very Prive 2009 (peep + concealed platform 15/17/20 mm, New = shorter toe box; bow single-source); Youpi 120 mm peep toe verified (Fashionphile + ThredUp + PurseForum), launch year not found, platform unconfirmed; Lady Z 120 (ref 1260062B439, $1,345, round peep, discreet platform, runs ½ size small, red up heel back — genuine for Lady Z only), launch year and platform mm not found. Authentication tells consolidated with per-model tells (So Kate: no platform/bow, 120 mm only; Very Prive: platform is the tell; Lady Z: round toe + red heel back).
+
+### Round 3, items 41-60, retrievability + colour and light theory
+- UPGRADES: HHPlace "Lies about heel height" thread fully fetchable by text-fetch (verbatim 5"→4"→3" exaggeration ladder, ~1,400 members, no-pornography rules) — supports the size-37/38 anchor. Dewu ~27 cameras / 30+ photos / two-blind-authenticator process two-source verified (field report + Sina process article); Dewu certificates have no legal force. ¥52.5 / 393+ baseline re-confirmed exactly via Pinbaba. Pinterest boards/listings retrievable; Bilibili titles/metadata retrievable (12 cm red-sole try-on genre, 2021-2026).
+- DOWNGRADES: X returned zero hits across two queries (summaries → unreachable by search). Reddit returned zero thread text across six subreddits (r/HighHeels, r/Shoes, r/Heels, r/AskACobbler, r/Cordwaining, r/shoemaking — all need live browser/app). Tumblr zero hits.
+- Still blocked/unprobed: Zhihu (zero on-target results), Douyin (no direct hit; genre visible only via Bilibili mirrors), Weibo (no direct hit; users quoted via Sina — new wearer datum: 120 mm So Kate is a ~20-30 minute shoe), Jenny's Forum (attested only as a name inside HHPlace posts), FetLife confirmed login-gated (three sources + robots.txt, no login attempted).
+- Threads datum (12 cm walkable, 14 cm+ pain, @kanakonekotw, 2026-11-01) re-confirmed verbatim but remains single-source; a general-advice source sets the pain line lower (10 cm) — flagged as conflicting, not corroborated.
+- JD: listings + snippets retrievable; 12 cm fish-mouth segment splits into large-size men's/cosplay listings (200+ reviews) and women's listings (1-22 reviews), women's 12 cm listings near-universally platform or ankle-strap — reinforces the "夜场防水台" market fact.
+- YouTube thin for the target models (one Short, no timestamps/transcript); the substantive So Kate vs Miss Z comparison lives on Instagram reels — Miss Z exists in BOTH 100 mm and 120 mm, reviewers disagree on comfort, so "Miss Z" alone is not a comfort claim; height must be named.
+- Colour/light theory T1-T3, all two-source verified: Pantone 18-1663 TPX "Chinese Red", blue-leaning scarlet, zero orange/pink undertones, three layers (primer/pigment/protective lacquer, seven-step hand process), wet look = clear lacquer over layered pigment; HEX values are screen simulations only; Rouge Eternel is the newer long-lasting variant (2026 La Pigalle / Miss Z refresh only). Patent highlight: five photography guides agree on one large soft diffused source → one clean highlight band — resolves the log's soft-vs-hard conflict in favour of the reconciled rule. Skin/stocking: bare skin or sheer nude maximises contrast and keeps foot detail visible; black stocking lengthens the leg and makes the red sole the only colour break but hides foot detail and must not cover peep toes; nude must match the skin tone; stockings change fit/slide via reduced friction.
+- Revised retrievability table (20 sites) in silent5-batch-03.md item 60.
+
+### Round 4, items 61-80, single-source cross-checks + leather/material theory
+- PROMOTED: 64 (4-6 wears → range 3-6 short wears, second guide gives 3-5); 67 (taxonomy predicts the right fix 3/3 on iter-1 front view, back-peep ×3, red heel-back — promoted from proposal to working rule, with dual-label caveat); 69 (heel-seat 4-6° confirmed by Solefina, with KAIST height caveat); 70 (patent conflict RESOLVED — roughness 0.05-0.15 is the material, one large diffused source turns that mirror into a single clean highlight band); 72 (fraction 38½ vs decimal 38.5, three guides); 74 (plastic authenticity card = fake, four guides + brand FAQ); 75 (no serial/date system, three guides); 76 (gap corrected ~130× → ~120×: $945 re-verified, ¥52.5 / 393+ re-found, rate now ~¥6.66/$1 vs the log's ~7.2; record rate and date with the figure from now on; ¥42 tier price noted, do not use); 79 (Lady Z red heel-back confirmed by official Louboutin + Saks rear-view photos — wording corrected: red SOLE wraps up the heel counter, heel stem stays black); 80 (Lidia 120 mm PX913 black patent: pointed, closed toe, slingback, leather/tan sole — with height-variant caveat, Lidia also sells at 70/105 mm).
+- DEMOTED: 73 ("Made in Italy" spacing tell) — Veridia supports it, but LegitGrails' So Kate comparison explicitly says spacing is NOT a tell for So Kate (genuine is set tight). Downgraded to weak/contested; never decide on spacing alone.
+- Kept single-source / flagged: 61 (30-45° stays a project test value); 62 (3× ratio only in LegitGrails; groove-vs-hairline corroborated); 63 (3 coats / 7 steps only in Alibaba); 65 (right-foot-larger ~60% disputed — equally prominent sources claim left-larger; side stays unspecified); 68 (no direct 120 mm load measurement; keep "estimate" label); 71 (no second source for the 3-6 month tip interval; wear-based rule corroborated instead); 78 (14 cm figure stays single-source; 12 cm threshold corroborated).
+- Unconfirmed: 66 (Youpi platform) — no official or authenticated listing states platform or no-platform; official boutique search returned no Youpi page.
+- User-rule distinction confirmed (77): light pink / classic red as top peep-toe colours is a fashion fact; "not all white/black" is the user's taste rule only (white is a listed pedicure staple).
+- Material theory M1-M5, all two-source verified: patent (PU film 0.10-0.25 mm, primer + gloss coat, crazing not creasing, ISO 5402-1 50,000 cycles, care = preserve the film, never condition it back); satin (weave not fibre — long floats, soft diffuse sheen not mirror, duchesse holds shape vs charmeuse snags/spots, dye takes evenly); suede (unsealed raised nap, matte light-scattering, water/oil go straight in, tide marks, brush/eraser/spray care, never conditioner); calf (moulds in width ~¼ size at ball/flex points via heat/moisture/pressure, length never grows; full-grain creases softly, corrected-grain cracks); lining (pigskin most breathable/moisture-wicking/pebbled vs calf fine smooth grain, less breathable, luxury-associated; target tan lining is calf, Louboutin, matte not glossy).
+
+### Round 5, items 81-100, gait/face/framing/workflow + foot/gait and photo/video theory
+- Walking checklist audit (81): no check dropped; ADD proposed 9th check (front foot lands under the body, no overstride); check 3 timing corrected to pre-swing/toe-off; check 7 re-labelled as a product check, not a gait check.
+- Ball-first landing (82): cross-checked by two load-measurement sources (Liu 2026 + Michigan DPM); frame-level "touches first" at exactly 120 mm still missing.
+- Stride (83): CONTESTED — Tanigawa et al. 2025 (PLOS ONE, n=17) confirms "~13 cm shorter" almost exactly (130.42 vs 143.88 cm, Δ 13.46 cm, p=0.0006) but gives only ~9.4% relative reduction, not ~25%. The 25% figure is now flagged do-not-use until re-sourced; keep "~13 cm shorter".
+- Terminal stance 30-50% (84): solid across four sources (normal-gait band); at 120 mm stance lengthens, so the ball-load frame may sit later.
+- Hovering vs kissing (85): proposal — hovering = visible air gap, no shadow under the tip; kissing = tip touches with a faint short shadow, column unloaded; planted = hard shadow + weight on the tip = fail in a walking pose. Untested wording.
+- Face drift (86): compounding two-source verified (Syntfluence + PicXStudio, corroborated by FirmCritics); one-variable-at-a-time rule proposed (feed the original photo every time, never a generated image; identity wording identical word for word; judge against the original, never the previous generation; never more than two reference photos).
+- Three-quarter face (87): 30-45° band confirmed; nose-tip checker sharpened — nose tip must BREAK the far-cheek line or stay clearly within it, merely touching the line fails; far eye must remain visible; Duchenne smile confirmed (eye-corner crinkles + lifted cheeks).
+- Full-body camera (88): 2.5-3 m at waist height (~100 cm) two-source verified; NEW lens note — ~50 mm at that distance, 85 mm needs ~5 m (85 mm at 3 m covers only 1.27 × 0.85 m, waist-up).
+- Detail shot (89): ankle height, lens a few cm off the floor, level with the middle of the shoe, about 1 m away; shooting down from standing height makes the toe look big and the heel short.
+- Playground background (90): spring-rider identity two-source verified (Wikipedia + WillyGoat); the exact original background remains single-source by nature (user's photo).
+- Taste-tracking rule (91, proposal): log every user taste correction the same day with date, verbatim words, old preference replaced, templates changed, scope; a new favourite style overrides only future prompts, never retroactively; it never overrides the 120 mm floor, the heel-only reference rule, or the two-toe peep / black-heel rules unless the user explicitly changes them; a user preference is labelled as the user's, never restated as a universal fact.
+- Appraisal image (92): user feedback verbatim — "at least looking at it now, personally feels very comfortable" — recorded as image appraisal, NOT wearability evidence (120 mm is by every clinical measure uncomfortable to wear). Three failures labelled: back-foot peep one tip = A (third occurrence, same fix wording); front heel back edge red = C (Lady Z confusion, third occurrence); front peep 2-3 tips = D primary + B secondary. Prompt-discipline rule proposed: appraisal/final images always use the full master prompt with the numeric core, never the short form.
+- Floor audit (93): no target-shoe template lacks the floor. Residual gaps: kind-template guards are centralised, not inline per template; learning-queue.md has zero floor phrasing; anatomy kind sections rely on one floor line. Merge tasks: inline guard per below-floor kind template; floor line in the queue header.
+- Patent lighting (94): "bigger, softer source, not less light" confirmed verbatim by a second source; add "large source at ~45° to one side; turn off other lights".
+- Video fps (95): frame counts confirmed exactly (30 fps 6-9, 120 fps 24-36, 240 fps 48-72+ per 200-300 ms); 200-300 ms is a RUNNING figure — walking contact is longer (~600 ms stance, estimate), so 120-240 fps gives at least the table's frame counts for walking; touchdown frame = ball contact, heel tip just kissing, not a heel-strike.
+- Worn variant (96): shoe-side wear two-source verified (heel tip worn at an angle with hard core showing; patent crease/crack across the toe-box flex line; red lacquer rubbed to tan at ball and heel tip); skin pressure marks single-source flagged — move to a separate optional skin note; sweat-stain foot-shape is a synthesis, flagged.
+- Daily cron procedure (97, proposal): ~09:38 daily, take ONE lowest-numbered open queue item; research under the 2-source rule; log with date/item/source/what changed/root-cause label; update the queue row; NEVER generate an image, hunt a gap with no queue entry, re-hunt a CLOSED item without a new source type, promote into templates/anatomy (weekly merge only), change the 120 mm floor or the heel-only reference rule, or run a live-browser check; if the queue is empty, log "queue empty, no hunt" and stop.
+- Gate pass criteria (99, one paragraph, proposal): an image passes only when every static check passes (heel needle-thin, straight with slight rearward rake, black patent on all four sides, small black tip, no red anywhere on the stem; pointed toe with tip level with the sole; peep exactly two toe tips in each shoe, five toes per foot, toes flat and separate, no toe past the front edge; red sole as one thin continuous 2-3 mm stripe along the bottom edge only; no platform on the target shoe; both shoes mirror images from one last) and, for any walking pose, all eight walking checks pass; a single failed check blocks showing, the failure is logged with a root-cause label A-E, exactly one prompt element is changed, and the image is re-generated and re-checked from the full master prompt, never the short form.
+- Next 100 shortcomings: the next 20 gaps are listed in silent5-batch-05.md item 100 (peep mm, red mm, vamp mm, Youpi platform, kind tests 0/18, live-browser checks, 4-6 wears, sole-stamp 3×, back-foot 30-45°, rake degrees, patent wording, stride 25%, ball-first footage, terminal-stance band at 120 mm, hovering/kissing wording, one-variable face rule, appraisal retest, worn skin marks, ball-load visual test, Greek-foot peep variant).
+- Foot/gait theory A1-A6, all two-source verified: metatarsals (ball = five heads; load on 2nd-4th heads in 120 mm, 1st lifts slightly, fat pad pushed forward and stops cushioning — mechanism of metatarsalgia, second-MTP instability, sesamoiditis, Morton's neuroma); load ladder anchors (flat ~40%, 75 mm ~75%, 3-inch 75-80%; 120 mm ~85-90% stays an extrapolation; share-vs-increase warning); Achilles/calf split (muscle shortens — fascicles 49.6 vs 56.0 mm, gastrocnemius −5% overall, −22% central at 13 cm — tendon stiffens rather than shortens, 136 vs 111 N/mm; ankle cannot dorsiflex in a 120 mm shoe); eight-phase gait table (round numbers 0 / 0-10 / 10-30 / 30-50 / 50-60 / 60-75 / 75-87 / 87-100, stance 60% / swing 40%, double support ~20% normal, ~33% at 9 cm); sizing rules (measure both feet standing, late in the day, fit the larger foot, ~5-10 mm toe room, pointed +½-1 size but sizing up for a narrow box backfires — slide mechanism links to peep and heel-cup checks); gait chain as one coherence test (steep arch → ball load → ball-first landing → short stride → slow speed + long double support → slight forward lean; any one link contradicting the others fails the walk).
+- Photo/video theory B1-B6, all two-source verified: focal length governs via distance (hero ~50 mm at 2.5-3 m; detail 85-135 mm at ~1 m); aperture per shot (hero f/4-f/5.6, detail f/8-f/11); shutter floor (1/250 s walking, 1/500 s safe for mid-stride; reciprocal rule is the shake floor only); slow motion 120 fps minimum / 240 fps detail tier, a walking still must read as one frame from a 240 fps sequence; ground contact 200-300 ms is a running figure, walking stance ~600 ms (estimate); six-parameter proof of the hero/detail split (distance, height, focal length, aperture, subject, failure mode all opposite) — never ask for a low close-up of the feet and a full face in one image; any prompt that does is rejected at the gate before generation.
+
+### Still missing / unverified after the silent 5 rounds
+- Peep-opening width, red-stripe thickness, vamp depth in mm: still unmeasured — ratios only, single-photo estimates; measure off front/top product photos before writing any number.
+- Spool heel width in mm: CLOSED, fourth round — keep 60% waist proportion (visual range ~55-65%) + photo-ratio method.
+- 5 mm shaft figure: single-source (Wikipedia/SATRA lineage); construction (ABS + 3-4 mm steel pin, <10 mm at ground) two-source verified.
+- Motawi 62% / 60%+2 mm: single-source (Motawi only); sync-110 overstated it as two-source verified.
+- 120 mm forefoot load ~85-90%: extrapolation, not directly measured — label stays.
+- Back-foot turn exact 30-45°: project test value, not published; bounds two-source verified.
+- Heel rake 4-6°: one B2B source states it; prompts stay qualitative.
+- "Made in Italy" spacing tell: CONTESTED — do not use for So Kate; never decide on spacing alone.
+- Price gap: ~120× at ¥6.66/$1 on 2026-12-02 (was ~130× at ¥7.2); record rate and date with the figure.
+- Stride "~25% shorter": CONTESTED by Tanigawa 2025 (~9.4%) — do not use; keep "~13 cm shorter".
+- Youpi platform status: unconfirmed — do not claim a platform for Youpi. Youpi / Lady Z launch years not found.
+- Kind templates: 0/18 tested against generation — needs user authorisation; kitten heel has no floor-compliant form.
+- Generation tests still open: Lady Z / Lidia composite, round-47 combined framing setup, three final-image failure fixes, appraisal-image retest (Q28).
+- Live-browser follow-ups: Zhihu, Douyin, Weibo, full Instagram/X threads, JD full reviews, HHPlace threads, Jenny's Forum site, Youpi official listing — search cannot settle these; live browser or in-app check needed.
+
+## GitHub backup scope (user instruction, 2026-12-02)
+
+The GitHub backup packs EVERYTHING, not only the final prompt. Include: all user instructions (verbatim where they change a rule, with date), all shortcomings and how each was updated, all polishing experience, all failures and corrections, all iteration logs, all prompts and their changes, and why each change was made. The point is that another AI reading the repo should get the full polishing process, not only the final answer, so it can reach the same standard in one step and avoid the same mistakes. This scope is recorded here and in references/learning-queue.md; the backup after the 5 rounds includes the full process, not only the final files. Concretely that means the repo must contain: MEMORY.md preferences and corrections, SKILL.md, references/heel-anatomy.md, references/prompt-templates.md, references/learning-log.md (this file, the full record), references/learning-queue.md, references/kind-test-matrix.md, references/100-learning-sites.md, all round-batch-*.md and site-batch-*.md and sync-110-batch-*.md and silent5-batch-*.md files, references/iteration-plan.md, and the generated images with their check results — not a cleaned-up final-prompt-only snapshot.
