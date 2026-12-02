@@ -57,7 +57,7 @@
 
 ## File Map · 文件地图
 
-共 52 个文件：原来 41 个技能文件 + 7 个 AI 可读文件 + README.md、LICENSE、CONTRIBUTING.md、.gitignore。
+共 80 个文件：原来 69 个技能文件 + 7 个 AI 可读文件 + README.md、LICENSE、CONTRIBUTING.md、.gitignore。
 
 | 文件 | 用途 |
 | --- | --- |
@@ -128,8 +128,8 @@
 ## Version · 版本
 
 - **当前版本：** 2026-12-02 快照
-- **范围：** 50 轮学习 + 100 站调研 + 110 条同步 + 5 轮静默更新 + 品鉴图反馈
-- **文件数：** 52（含本 README、LICENSE、CONTRIBUTING.md、.gitignore）
+- **范围：** 50 轮学习 + 100 站调研 + 110 条同步 + 5 轮静默更新 + 品鉴图反馈 + 全世界 203 站 + 第二轮脸/皮肤细节 + 第三轮衡量方法
+- **文件数：** 80（含本 README、LICENSE、CONTRIBUTING.md、.gitignore）
 - **怎么判断是不是最新：** 看 [`VERSION.md`](VERSION.md) 的日期和版本行，和仓库最新提交对照；有更新的 `VERSION.md` 就以那个为准。
 
 **本版仍未验证的：** 18 种鞋型模板 0/18 拿图验证过；失败 A、B、C 的改法还是理论；部分价格仍有冲突（见 `NUMBERS.md`，冲突保留、不隐藏）。
