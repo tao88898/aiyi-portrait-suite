@@ -1,6 +1,6 @@
 # INDEX.md — all files in this package, 2026-12-02
 
-Total: 48 files (41 original skill files + 7 AI-readability files added 2026-12-02). No file was modified, split or rewritten to make this index.
+Total: 52 files (41 original skill files + 7 AI-readability files added 2026-12-02 + README.md, LICENSE, CONTRIBUTING.md, .gitignore). No file was modified, split or rewritten to make this index.
 
 | File | Purpose | Last updated |
 |---|---|---|

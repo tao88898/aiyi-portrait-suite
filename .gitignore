@@ -1,0 +1,23 @@
+# Standard ignores — nothing special here, just keep the repo clean.
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*~
+
+# Logs and temp files
+*.log
+*.tmp
+*.bak
+
+# Dependencies and build output
+node_modules/
+__pycache__/
+*.pyc
+dist/
+build/
