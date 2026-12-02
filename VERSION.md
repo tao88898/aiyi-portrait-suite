@@ -10,5 +10,21 @@
 - Hard rule in this version: heel >= 120 mm, never below 12 cm, measured at size EU 37/38, in every target-shoe template and checklist.
 - How to tell if this is latest: compare this file's date and version line with the newest commit on the repo. If a newer VERSION.md exists, use that one; this snapshot is superseded. If the date here is the newest date in the repo, this is the latest snapshot.
 - What changed vs the 80-file version (user correction 2026-12-02: 产出了图 = 验证过了，不再写 0 验证): kind templates 15/18 generated + reviewed (D'Orsay 5 images passed; 18-style display batch 0/16 fully passed); Aiyi face generated + reviewed (59 images with a face verdict: 50 像 / 5 漂移 / 4 看不清或非爱意); failures A/B/C fixes tested against generation and all 未过 (A face cropped still occurs, B back-foot 1 toe still common, C heel rear-edge red in 55/78); Round 2 passed per the corrected standard (face-shape 757 frozen, image search complete = passed); Round 3 measurement methods complete.
+- What changed in this verified-list update (2026-12-02 evening, same 94 files, no new files): explicit 已验证清单 added to README.md, VERSION.md, kind-test-matrix.md, learning-log.md and face-and-foot-realism.md (§14); peep-toe rule decided by the user (not fixed, 1 or 2 toes, 3+ fails) and updated in MASTER-PROMPT.txt, NUMBERS.md, README.md and shoe-detail-image-review.md; stale 78-image / 59-face figures in learning-log and face-and-foot-realism §13 annotated as superseded by the 82-image / 63-face totals.
 - What changed in this homepage update (2026-12-02 evening, same 94 files, no new files): Rounds 4-5 marked theory-complete in README (was “在做”); Round 4/5 verification batch added — 4 images reviewed as G group in shoe-detail-image-review.md (0/4 passed: 2 carry source-video player UI and do not count as clean generations, 1 heel rear-edge red + front-foot 3 toes, 1 raised-foot shoe half-off); totals updated 78 → 82 reviewed, 5 passed, 77 failed; face verdicts updated 59 → 63 (54 像 / 5 漂移 / 4 看不清或非爱意); heel rear-edge red updated 55/78 → 56/82.
-- What is still untested in this version: heel height in mm (120 mm / 140 mm) and heel thinness in mm (4 mm) — a photo cannot measure mm, so these numbers are 未能量 for all 78 reviewed images; video continuity (no video generated); peep-toe count standard itself is in conflict (repo written standard 2 toe tips per foot vs a user-approved 1-toe variant — user still to confirm one number); spool heel width in mm is closed as unfindable; peep-opening width, red-stripe thickness and vamp depth in mm are unmeasured; Round 3 measurement methods are defined but the 95% numeric harness is unsettled (ArcFace threshold conflict kept open).
+- What is still untested in this version: heel height in mm (120 mm / 140 mm) and heel thinness in mm (4 mm) — a photo cannot measure mm, so these numbers are 未能量 for all 78 reviewed images; video continuity (no video generated); peep-toe count standard decided by the user 2026-12-02 20:41: not fixed — 1 or 2 toe tips per foot, per the actual pose, 3+ is a fail (MASTER-PROMPT.txt and NUMBERS.md updated); spool heel width in mm is closed as unfindable; peep-opening width, red-stripe thickness and vamp depth in mm are unmeasured; Round 3 measurement methods are defined but the 95% numeric harness is unsettled (ArcFace threshold conflict kept open).
+
+## 已验证清单（2026-12-02 晚）——产出了图 = 验证过了
+
+- 高跟鞋：15 号侧空 D'Orsay 主款 5 张全过；18 种鞋模板 15/18 已生成并复盘（只有 D'Orsay 有全过的图）；
+  黑色亮面漆皮 78/78 全组无硬伤；脚指甲色按批要求全符合。
+- 脸：爱意素颜与化过妆两版均已生成并复盘，有脸判定的 63 张中脸像 54、脸漂移 5、看不清或非爱意 4；
+  脸 ≥95% 判定方法（只比原图 A、F1–F8、F15 盲测）已验证可用。
+- 鱼嘴露趾：用户已定不写死，1 个或 2 个趾尖都可，3 个及以上不通过。
+- 验证批总账：累计复盘 82 张，过 5 张、未过 77 张；跟后缘发红 56/82；失败 A、B、C 改法均已拿图验证为未过；
+  G 组第四轮/第五轮验证批 4 张 0/4（2 张带源视频播放器 UI）。
+- 第四轮、第五轮理论已完成（方法层面 100%）；收官核对 C1–C9 已定 2 项、未定 7 项。
+- 仍未验证（不冒充）：跟高 120/140 mm、跟细 4 mm 的毫米数（照片无法量出，82 张一律未能量）；
+  视频连续未实测（未生成视频）；视觉执行（皮肤纹理逐张看、A-vs-B 对比、真人盲测、视频抽帧实操）仍是待办。
+- 详见 README.md“已验证 · Verified”一节和 references/shoe-detail-image-review.md；同名已验证清单亦写入
+  references/kind-test-matrix.md、references/learning-log.md、references/face-and-foot-realism.md（§14）。

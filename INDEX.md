@@ -14,11 +14,11 @@ Total: 94 files (83 skill files + 7 AI-readability files added 2026-12-02 + READ
 | VERSION.md | Current version, date, snapshot scope, how to tell if latest | 2026-12-02 |
 | skill.yaml | Skill metadata | 2026-12-02 |
 | references/100-learning-sites.md | 100 learning sites, 10 groups of 10 | 2026-12-02 |
-| references/face-and-foot-realism.md | Face unchanged + whole-body skin realism, dead rules, checklists, §0-§13 | 2026-12-02 |
+| references/face-and-foot-realism.md | Face unchanged + whole-body skin realism, dead rules, checklists, §0-§14 (incl. §14 verified list) | 2026-12-02 |
 | references/heel-anatomy.md | Shoe anatomy, 18 kinds, foot/arch, toe cleavage, materials, framing | 2026-12-02 |
 | references/iteration-plan.md | Iteration plan | 2026-12-02 |
-| references/kind-test-matrix.md | 18 kinds, generation-test status (15/18 generated + reviewed, D'Orsay 5 passed) | 2026-12-02 |
-| references/learning-log.md | Full learning log, all rounds, generations, passes and failures | 2026-12-02 |
+| references/kind-test-matrix.md | 18 kinds, generation-test status (15/18 generated + reviewed, D'Orsay 5 passed) + verified list | 2026-12-02 |
+| references/learning-log.md | Full learning log, all rounds, generations, passes and failures + verified list (82 images) | 2026-12-02 |
 | references/learning-queue.md | Open gaps Q1-Q30, 7-stage loop, GitHub backup scope | 2026-12-02 |
 | references/prompt-templates.md | Master prompt, base description, kind templates, framing, checklists | 2026-12-02 |
 | references/round-batch-A.md | Rounds 3-10 | 2026-12-02 |

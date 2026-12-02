@@ -26,7 +26,7 @@ Do not invent a number that is listed here as unmeasured. Single-source items ar
 
 | Item | Value | Source / status |
 |---|---|---|
-| Peep opening, toes shown | Tips of 2 toes on each foot, 5 toes per foot | Master prompt, 2026-12-02 |
+| Peep opening, toes shown | Tips of 1 or 2 toes on each foot, per the actual pose (user decision 2026-12-02: not fixed; 3+ is a fail), 5 toes per foot | Master prompt, 2026-12-02 |
 | Peep opening, shape | Small oval / half-circle / teardrop; rear edge ahead of nail beds, upper edge above toenails | Master prompt + round 2, 2026-12-02 |
 | Peep opening width in mm | Unmeasured, do not invent | Learning queue Q2, 2026-12-02 |
 | Peep failure, dynamic | Foot slides forward after about 10 minutes of walking; 2-tip peep becomes 1-tip peep; sizing up worsens slide | Fashionforward + Macy's reviews + PurseForum, 2026-12-02 |
