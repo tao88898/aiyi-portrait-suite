@@ -8,15 +8,16 @@
 
 ## What This Is
 
-This is not a single high-heel skill. It is a combo of three independent skills. Each one works on its own, and together they form complete portrait generation:
+This is not a single high-heel skill. It is four things: one combo plus three independent skills. Each one works on its own, and together they form complete portrait generation.
 
-| # | Skill | What it does on its own | Entry point |
-| --- | --- | --- | --- |
-| 1 | **Face Lock** | Identity stays put; fixes facial drift. Given one reference face, the face in generated images or video stays >= 95% identical | `references/face-and-foot-realism.md` §0, `references/face-self-evaluation.md` |
-| 2 | **Stiletto Generation** | Generates realistic stiletto heel models: black patent leather, pointed toe, peep toe, needle-thin straight heel, red sole | `references/heel-anatomy.md`, `references/prompt-templates.md` |
-| 3 | **Skin Realism** | Full-body skin that looks like a real person: texture, light, skin tone, finish | `references/face-and-foot-realism.md`, `references/round3-skin-texture-protocol.md` |
+| # | Name | What it is | What it does on its own | Entry point |
+| --- | --- | --- | --- | --- |
+| 1 | **Full Portrait** (the combo) | Face + shoes + skin, three in one | The same face, the same shoes, the same skin, head to toe in a single image; the three skills evolve independently and never override each other when combined: face >= 95% and the shoe block are two parallel hard rules, and failing either one means reject | `SKILL.md` |
+| 2 | **FaceLock** (face and features) | Identity lock, features do not drift | Given one reference face, the face in generated images or video stays >= 95% identical; works for images and for video | `references/face-and-foot-realism.md` §0, `references/face-self-evaluation.md` |
+| 3 | **TrueSkin** (full-body skin) | Full-body skin like a real person | Texture, light, skin tone, finish; skin folds and redness on the dorsum, ankle, and arch under load are all sourced | `references/face-and-foot-realism.md` §2, `references/round3-skin-texture-protocol.md`, `references/round2-detail-skin-body.md`, `references/round3-detail-skin-body.md` |
+| 4 | **TrueStiletto** (shoes) | Realistic stiletto heel models | Black patent leather, pointed toe, peep toe, needle-thin straight heel, red sole; 18 shoe-type templates, heel >= 120 mm | `references/heel-anatomy.md`, `references/prompt-templates.md` |
 
-**The combo**: Face Lock + Stiletto Generation + Skin Realism, three in one, is a complete portrait pipeline: the same face, the same shoes, the same skin, head to toe in a single image. The three skills evolve independently and never override each other when combined: face >= 95% and the shoe block are two parallel hard rules, and failing either one means reject.
+The skin skill is real, not an empty label: Branch 2 of the face-and-foot realism file is foot and skin realism, with 1,702 lines of round-2 full-body skin detail, 2,242 lines in round 3, 2,780 lines of unnamed skin detail, and a standalone skin-texture review protocol. So there are four sets in total: one combo, three single skills.
 
 ---
 
@@ -58,7 +59,7 @@ Read in this order, do not skip:
 
 ---
 
-## Face Lock
+## FaceLock
 
 - **Face >= 95%**: given photo A, the face in output B, image or video, must not drift; it must stay at least 95% identical to the original face. Compare only against original A side by side, never against a previous B; any F1–F8 failure means reject; a face under ~10% of frame height means cannot verify, which is a reject; F15 blind test decides. The 95% comes from F1–F8 item checks plus the F15 blind test, not an ArcFace number — the ArcFace threshold is unsettled (0.28–0.85 conflict), never invent a 0.95 cosine threshold.
 - **Self-evaluation**: 20 facial features / 100 points, delivery only at >= 95 points; any key item (face shape, eye distance, mole) scored 0–1 caps the total at 89, an automatic fail.
@@ -69,7 +70,13 @@ Read in this order, do not skip:
 
 ---
 
-## Stiletto Generation
+## TrueSkin
+
+- Full-body skin like a real person: texture, pores, sheen, skin tone, finish; dorsum bones, veins, and tendons, and skin folds, redness, blisters, and calluses at the ankle, arch, and metatarsal heads under load, all grounded in anatomy.
+- Skin-texture review protocol: see [`references/round3-skin-texture-protocol.md`](references/round3-skin-texture-protocol.md); full-body skin detail is 1,702 lines in round 2 and 2,242 lines in round 3, plus 2,780 lines of unnamed skin detail.
+- Skin never overrides the two hard rules: face >= 95% and the fixed shoe block; failing either one means reject.
+
+## TrueStiletto
 
 - No. 15 side-open D'Orsay, the main model: **5 images, all passed**.
 - 18 shoe-type templates: **15/18 generated and reviewed** (kitten heel has no compliant 120 mm form, chunky heels excluded by the user, spindle heel not generated; of the 18-style display batch, 16 generated, 0/16 fully passed). Only D'Orsay has fully passing images.
