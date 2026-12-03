@@ -1663,8 +1663,38 @@ Theory only, no image generation. Full closing checklist in
 - G 组 0/4 原因：2 张带源视频播放器 UI（不能算干净生成图）、1 张跟后缘发红＋前脚露 3 趾、
   1 张抬起脚鞋半脱。生成管线 UI 混入问题未修。
 
-### 第四轮、第五轮——理论已完成，收官未完成
-- 第四轮、第五轮理论已完成（方法层面 100%）：表情/姿势变脸、光变脸与皮肤、视频连续、
-  全身统一、鞋搭配稳定性、失败库整理、提示词块定稿、真人校准、极端情况。
-- 收官核对 9 项（C1–C9）：**已定 2 项、未定 7 项**。视觉执行（皮肤纹理逐张看、A-vs-B 照片对比、
-  真人盲测、视频抽帧实操）仍是待办，不是已验证。
+## §15 脸漂移修复 — 2026-12-03 孕妇白蕾丝裙（14 张全 REJECT，用户两次说“不像”）
+
+- 任务：原图孕妇白蕾丝长裙，按原图做爱意版。A 候选全部测过：c031c626 车里正脸、7d 家里正脸、9a 灰毛衣正脸、原图 5 张 1F76 / E3D2 / 859E / DDE3 / EEF。
+- 结果（逐张按 §0.1 对 A 并排比）：v1 全身 4 张、v2 全身 4 张（EEF+c031 双参考）、v3 半身特写 2 张（§B.1 脸块原文，脸 ≥30% 画高）、换 A 测试 4 张（7d / 9a / 1F76 / E3D2）——**14 张全 REJECT，0 张通过**。用户 2026-12-03 01:23、01:29、01:31 三次说“没有一个像的 / 不像 / 一个都不像”。
+- 系统性失败（不是某一张的偶然）：
+  1. F14 全身脸太小：全身照脸 <~10% 画高，无法验证 = REJECT，不是可接受。
+  2. F8 痣错位：痣跑到额头中间、或变两颗；A 的痣只在右眉上方一颗。
+  3. F1 脸型、F2 眼距眼形、F4 鼻、F5 唇：全部换成同一个通用漂亮脸，与 A 无关。
+  4. 换 A 无效：c031 / 7d / 9a / 1F76 / E3D2 五个 A 出来的脸几乎一样，说明不是 A 选错了，是生成管线没有真正锁身份。
+- 根因（按 SKILL.md A–E）：**D 模型先验 / C 跨模型混淆**，不是 B 措辞弱。同一脸块措辞重复两次无效，按 §B.0 必须停下，不得再重复刷。
+- 修复规则（新增，死规则补充）：
+  1. **先锁脸、再做全身**：任何新造型先做一张半身大头（脸 ≥30% 画高），F1–F8 全过、用户认像，才做全身；大头不过，绝不做全身。
+  2. **单 A、单变量**：一次只用一张 A、只换一个变量；双参考（EEF+c031）已验证无效，不得再用。
+  3. **换 A 测试必须做完**：一个造型换 A 测不完，不得说“换 A 就行”；本批 859E / DDE3 / EEF 特写仍待测，测完再下结论。
+  4. **失败两次停刷**：同一失败、同一修复措辞出现两次，停下记根因 A 或 C，改取景/角度/管线，不得重复措辞。
+  5. 本节数字只记已验证的：14 张全 REJECT 是已验证；“换个 A 就能像”未验证，不得写进模板。
+- 待办：测完剩余 3 个 A（859E / DDE3 / EEF 特写）；若仍全不过，下一变量是换生成管线/适配器，不是再改提示词措辞。
+
+## §16 · 自我判断条件值（2026-12-03 用户要求加）
+No image is called a pass on feeling. Score it yourself first, with these fixed condition values, and write the score next to the image:
+
+- **F14 size**: close-up face ≥30% of frame height = 1, 10–30% = 0 (cannot verify), full-body face <10% = 0 (cannot verify = reject, not a pass).
+- **F1–F8, one point each, 0 or 1, no half points**: F1 face shape, F2 eye spacing/shape, F3 nose, F4 lips/mouth, F5 chin/jawline, F6 ears (where visible; not visible = N/A, excluded from the total), F7 mole/marks, F8 hairline/asymmetry/age/makeup. A trait that is "close" or "mostly right" = 0.
+- **F7 mole, hard condition**: mole present AND above the right eyebrow AND single. Missing, duplicated, on the forehead centre, or on the left side = 0.
+- **Pass threshold**: total = 8/8 (or 7/7 when F6 is N/A). 7/8 or below = REJECT. There is no "pass with one fail".
+- **95% is a label for this 8/8, not a measured similarity**: do not write an ArcFace / cosine number, do not invent a percentage per image. Write only "F1–F8: x/8, pass/fail".
+- **User is the final judge**: your 8/8 only means "submit to the user". If the user says "not like her", the score is overridden to REJECT, and the reason goes into the failure log (FB-18 style).
+- **Record format per image**: `image name | A used | F14 % | F1–F8: 8/8 or list of failed items | self-judgment: PASS/REJECT | user: confirmed / not like her`.
+
+## Delivery gate (2026-12-03, user-set)
+
+- Only deliver an image after it meets the self-judgment condition values: F1–F8 8/8 (or 7/7 when F6 is N/A), F14 size met, F7 mole correct. Anything below that is NOT delivered — do not show it as a candidate, do not attach it, do not present it as "see if you like it".
+- If an image is wrong, do not deliver it. Report only: what failed (which F items), and what variable changes next (pipeline / framing / A), then retry or stop — no image attached.
+- A self-judged PASS is a submission for the user to judge, not a completed delivery. Delivery is complete only when the user confirms it looks like Aiyi.
+- If a whole batch has 0 passing images, deliver 0 images and say so plainly.

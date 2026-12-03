@@ -34,6 +34,22 @@ Labels A-E here are failure labels for this file only. They are not the root-cau
 - Fix: change one element at a time. Widen the peep opening slightly to show the tips of two toes clearly, while keeping the sharp pointed toe; do not change the head or the side-profile framing at the same time.
 - Status: fixed in intensive iteration 1 for the front foot (two toe tips visible); back foot remained failure B.
 
+## FB-19 — Using another person's photo as the canvas overrides the identity reference
+
+- Date: 2026-12-03, white-jacket sitting photo.
+- What happened: passing the original photo as the canvas made the output face the original person, not Aiyi.
+- Cause: cross-model confusion — the canvas photo overpowers the identity reference.
+- Fix: for any "make an Aiyi version of this photo", use single-A (c031) + text scene description only; never pass the original photo as canvas, never pass a generated B as canvas.
+- Status: fixed in skill, 2026-12-03.
+
+## FB-20 — Self-evaluation too lenient
+
+- Date: 2026-12-03, 1F76 full-body white-jacket delivery withdrawn by the user.
+- What happened: self-evaluation 7/7 PASS was delivered; the user said the face was not like Aiyi, below 95%.
+- Cause: evaluation method wrong, not prompt weakness; self-scores ran systematically ~15-18 points high.
+- Fix: 20-item / 100-point face self-evaluation, pass >= 95 only, key items cap at 89; face must first pass >= 95 in a half-body close-up (>= 30% of frame height) before a full-body inherits it; user "not like" always overturns self-evaluation.
+- Status: fixed in skill, 2026-12-03.
+
 ## E — Forefoot platform becomes thin and loses its shape
 
 - Date: 2026-12-02, autonomous loop iteration 3.

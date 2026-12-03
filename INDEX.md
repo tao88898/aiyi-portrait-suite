@@ -1,26 +1,28 @@
 # INDEX.md — all files in this package, 2026-12-02
 
-Total: 94 files (83 skill files + 7 AI-readability files added 2026-12-02 + README.md, LICENSE, CONTRIBUTING.md, .gitignore). This table lists the 90 files other than README.md, LICENSE, CONTRIBUTING.md and .gitignore. No file was modified, split or rewritten to make this index.
+Total: 94 files (85 skill files + 7 AI-readability files added 2026-12-02 + README.md, LICENSE, CONTRIBUTING.md, .gitignore, minus 2 adult-site files discarded 2026-12-03). This table lists the 90 files other than README.md, LICENSE, CONTRIBUTING.md and .gitignore. No file was modified, split or rewritten to make this index.
 
 | File | Purpose | Last updated |
 |---|---|---|
 | AI-ENTRY.md | AI reading order, 10 lines | 2026-12-02 |
 | FAILURES.md | Failure library, labelled A-E, cause and fix | 2026-12-02 |
 | INDEX.md | This table | 2026-12-02 |
-| MASTER-PROMPT.txt | Final master prompt alone, copy-paste ready | 2026-12-02 |
-| NUMBERS.md | Structured table of numbers, rules, prices, single-source flags | 2026-12-02 |
-| SKILL.md | Skill rules, hard heel floor, learn / build / check / iterate | 2026-12-02 |
+| MASTER-PROMPT.txt | Final master prompt alone, copy-paste ready | 2026-12-03 |
+| NUMBERS.md | Structured table of numbers, rules, prices, single-source flags | 2026-12-03 |
+| SKILL.md | Skill rules, hard heel floor, learn / build / check / iterate | 2026-12-03 |
 | SYNC.md | How to sync each future round and each daily learning run | 2026-12-02 |
-| VERSION.md | Current version, date, snapshot scope, how to tell if latest | 2026-12-02 |
+| VERSION.md | Current version, date, snapshot scope, how to tell if latest | 2026-12-03 |
 | skill.yaml | Skill metadata | 2026-12-02 |
 | references/100-learning-sites.md | 100 learning sites, 10 groups of 10 | 2026-12-02 |
-| references/face-and-foot-realism.md | Face unchanged + whole-body skin realism, dead rules, checklists, §0-§14 (incl. §14 verified list) | 2026-12-02 |
-| references/heel-anatomy.md | Shoe anatomy, 18 kinds, foot/arch, toe cleavage, materials, framing | 2026-12-02 |
+| references/face-and-foot-realism.md | Face unchanged + whole-body skin realism, dead rules, checklists, §0-§16 (incl. §14 verified list, §15-§16 face-drift repair + self-judgment) | 2026-12-03 |
+| references/face-self-evaluation.md | 20-feature / 100-point face self-evaluation, pass >= 95, statistics table | 2026-12-03 |
+| references/heel-anatomy.md | Shoe anatomy, 18 kinds, foot/arch, toe cleavage, materials, framing | 2026-12-03 |
 | references/iteration-plan.md | Iteration plan | 2026-12-02 |
 | references/kind-test-matrix.md | 18 kinds, generation-test status (15/18 generated + reviewed, D'Orsay 5 passed) + verified list | 2026-12-02 |
-| references/learning-log.md | Full learning log, all rounds, generations, passes and failures + verified list (82 images) | 2026-12-02 |
-| references/learning-queue.md | Open gaps Q1-Q30, 7-stage loop, GitHub backup scope | 2026-12-02 |
-| references/prompt-templates.md | Master prompt, base description, kind templates, framing, checklists | 2026-12-02 |
+| references/learning-log.md | Full learning log, all rounds, generations, passes and failures + verified list (82 images) | 2026-12-03 |
+| references/learning-queue.md | Open gaps Q1-Q69, 7-stage loop, GitHub backup scope | 2026-12-03 |
+| references/pose-gallery-poses.md | 10 high-heel poses from ai-pose-gallery-zh (1,439 poses), selected 2026-12-03 | 2026-12-03 |
+| references/prompt-templates.md | Master prompt, base description, kind templates, framing, checklists | 2026-12-03 |
 | references/round-batch-A.md | Rounds 3-10 | 2026-12-02 |
 | references/round-batch-B.md | Rounds 11-18 | 2026-12-02 |
 | references/round-batch-C.md | Rounds 19-26 | 2026-12-02 |
@@ -44,9 +46,7 @@ Total: 94 files (83 skill files + 7 AI-readability files added 2026-12-02 + READ
 | references/round2-redo-hand-leg-skin-image-support.md | Round 2 redo batch 6: hand / leg / skin labels, 5 image candidates each | 2026-12-02 |
 | references/round2-redo-mouth-image-support.md | Round 2 redo batch 3: folk mouth labels, 5 image candidates each | 2026-12-02 |
 | references/round2-redo-nose-image-support.md | Round 2 redo batch 2: folk nose-shape labels, 5 image candidates each | 2026-12-02 |
-| references/round3-adult-sites-skin-audit.md | Round 3 adult-sites skin audit | 2026-12-02 |
 | references/round3-completion.md | Round 3 completion verdict: methods complete, user to be notified | 2026-12-02 |
-| references/round3-detail-adult-sites.md | Round 3 adult sites as MAIN source: 5 open, 13 login-walled, 40 AS items | 2026-12-02 |
 | references/round3-detail-brows-ears.md | Round 3 detail: brows + ears, to 1001 | 2026-12-02 |
 | references/round3-detail-chin-face.md | Round 3 detail: chin / face shape, 1000 | 2026-12-02 |
 | references/round3-detail-ears.md | Round 3 detail: ears alone, E-000-E-999 | 2026-12-02 |
@@ -65,7 +65,7 @@ Total: 94 files (83 skill files + 7 AI-readability files added 2026-12-02 + READ
 | references/round4-unity-shoe.md | Round 4 items 4-5: whole-body unity, shoe-matching stability | 2026-12-02 |
 | references/round5-calibration-extreme.md | Round 5 items 3-4: real-person calibration (Aiyi), extreme cases | 2026-12-02 |
 | references/round5-closing-check.md | Round 5 item 5: closing checklist | 2026-12-02 |
-| references/round5-failure-prompt.md | Round 5 items 1-2: failure library system, prompt-block final draft | 2026-12-02 |
+| references/round5-failure-prompt.md | Round 5 items 1-2: failure library system, prompt-block final draft (FB-18–FB-20 added 2026-12-03) | 2026-12-03 |
 | references/shoe-detail-image-review.md | Shoe-detail review: 94 generated images vs 15 D'Orsay standard, 5 passed, 89 failed (incl. G group Round 4/5 verification batch, 0/4; H group bare-good 09-20, 0/12; bare-good 20-image series complete, user approved 2026-12-02) | 2026-12-02 |
 | references/silent5-batch-01.md | Silent update round 1 | 2026-12-02 |
 | references/silent5-batch-02.md | Silent update round 2 | 2026-12-02 |

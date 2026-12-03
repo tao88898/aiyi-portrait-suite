@@ -6,13 +6,13 @@ Do not invent a number that is listed here as unmeasured. Single-source items ar
 
 | Rule | Value | Source / status |
 |---|---|---|
-| Heel height, target shoe | >= 120 mm, never below 12 cm | User hard rule, 2026-12-02 |
+| Heel height, target shoe | >= 120 mm, never below 12 cm; current standard 140 mm | User hard rule, 2026-12-02; current standard 140 mm, 2026-12-02 |
 | Heel height, measurement size | EU 37/38 | Manolo Archives + Mytheresa EU 38 + Neiman, 2026-12-02 |
 | So Kate heel by size | 115 mm at EU 35-37, 120 mm at EU 38+ | Avantelle, 2026-12-02 [single-source] |
 | Platform, target shoe | 0 mm | Master prompt, 2026-12-02 |
 | Platform, Very Prive 120 | 15-20 mm by version: original 15-17 mm, New 19-20 mm | Multiple listings, 2026-12-02; no single exact figure |
 | Effective pitch | Heel height minus platform height | Two-source verified, 2026-12-02 |
-| Heel shaft diameter | About 5 mm | Wikipedia / SATRA lineage, 2026-12-02 [single-source lineage] |
+| Heel shaft diameter | About 4 mm current standard (about 5 mm in older sources) | User, 2026-12-02; Wikipedia / SATRA lineage, 2026-12-02 [single-source lineage] |
 | Heel tip | Separate small black rubber cap, about 5 mm wide, on a metal dowel | Miu Miu official 5I794E + master prompt, 2026-12-02 |
 | Heel tip width at ground | Under 1 cm | Ground diameter under 1 cm, Wikipedia stiletto heel, 2026-12-02 |
 | Pointed toe extension | 15-20 mm beyond the toes | Master prompt, 2026-12-02 |
@@ -27,6 +27,12 @@ Do not invent a number that is listed here as unmeasured. Single-source items ar
 | Item | Value | Source / status |
 |---|---|---|
 | Peep opening, toes shown | Tips of 1 or 2 toes on each foot, per the actual pose (user decision 2026-12-02: not fixed; 3+ is a fail), 5 toes per foot | Master prompt, 2026-12-02 |
+| Toenail polish | White, fixed (user decision 2026-12-03, no longer changes) | User, 2026-12-03; earlier wine red / peony red superseded |
+| Face self-evaluation | 20 items / 100 points, pass >= 95 only; key items (face shape, eye distance, mole) 0-1 caps total at 89 | references/face-self-evaluation.md, 2026-12-03 |
+| Failure library count | 20 (FB-01–FB-20; FB-19 canvas rule, FB-20 self-evaluation too lenient) | references/round5-failure-prompt.md, 2026-12-03 |
+| Model | c031 single model only (1F76 backup); face >= 95% no drift | User, 2026-12-03 |
+| Poses | ONLY from anhao/ai-pose-gallery-zh (1,439 poses); actions must match the knowledge base exactly; mismatch = REJECT and redo | User hard rule, 2026-12-03; references/pose-gallery-poses.md |
+| Lace heels | Black lace peep-toe D'Orsay, lace semi-sheer on the vamp, skin faintly visible through the lace | User fetish, 2026-12-03 |
 | Peep opening, shape | Small oval / half-circle / teardrop; rear edge ahead of nail beds, upper edge above toenails | Master prompt + round 2, 2026-12-02 |
 | Peep opening width in mm | Unmeasured, do not invent | Learning queue Q2, 2026-12-02 |
 | Peep failure, dynamic | Foot slides forward after about 10 minutes of walking; 2-tip peep becomes 1-tip peep; sizing up worsens slide | Fashionforward + Macy's reviews + PurseForum, 2026-12-02 |
@@ -58,7 +64,7 @@ Do not invent a number that is listed here as unmeasured. Single-source items ar
 |---|---|---|
 | Forefoot load at 120 mm | About 90% ball / 10% heel | Master prompt, 2026-12-02; labelled extrapolation, not directly measured |
 | Forefoot load at 75 mm | Up to 75% of body weight | Foot/arch anatomy, 2026-12-02 |
-| Stride, 120 mm vs low heel | About 13 cm shorter (13.46 cm) | Tanigawa 2025, 2026-12-02; "~25% shorter" is CONTESTED, do not use |
+| Stride, 120 mm vs low heel | CONTESTED — do not use as a fact: Tanigawa 2025 gives 13.46 cm shorter; Totorean et al. 2026 (N=75, 12 cm) gives 1.55 m vs 1.46 m barefoot (+6.2%), speed 1.54 vs 1.41 m/s, cadence unchanged | Totorean et al. 2026, Life 16(6):977, 2026-12-03; "~25% shorter" STRUCK — source never found, contradicted by both studies |
 | Ground contact, walking | 200-300 ms (running figure); walking stance about 600 ms, estimate | Foot-strike video method, 2026-12-02 |
 | Video frame rate | 120-240 fps; 30 fps gives only 6-9 frames per ground contact | Round 2 video framing, 2026-12-02 |
 | Hero shot | 2.5-3 m away, waist height about 100 cm, about 50 mm lens, f/4-f/5.6 | Silent 5 rounds, 2026-12-02 |

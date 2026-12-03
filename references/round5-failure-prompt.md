@@ -105,7 +105,7 @@
   4. 同上：裁切失误对照 — [www.walsworthyearbooks.com](https://www.walsworthyearbooks.com/wp-content/uploads/2024/04/3-768x307-1-480x192.png)
   5. 同上：裁切失误对照 — [tvovermind.com](https://tvovermind.com/wp-content/uploads/2025/11/691568eb0926c-IMG_20180420_223308-5adacf06b240d__700.jpg)
 
-### FB-03 · 后脚鱼嘴只露 1 个趾尖
+### FB-03 · 后脚鱼嘴露 0 个或 3+ 个趾尖（已修正 2026-12-03：只露 1 个趾尖不再是失败，用户 2026-12-02 定 1–2 个都可；两脚趾尖数不一致见 FB-05）
 
 - **失败现象**：前脚鱼嘴露 2 趾尖，后脚鱼嘴只露 1 趾尖（被挤成一个尖）。在最终图与鉴赏图里反复出现，加宽开口的措辞改了两次仍不生效。
 - **原因**：根因：A（几何遮挡：侧面站姿下后脚开口朝向背离镜头，再宽的开口措辞也照不到）+ 动态滑移（走约 10 分钟后脚前滑，2 趾尖变 1 趾尖）。不是 B（措辞不够强）。
@@ -302,7 +302,6 @@
   5. 同上：悬空对照 — [cbu01.alicdn.com](https://cbu01.alicdn.com/img/ibank/O1CN01cW1NII1rvtxWVGs1v_!!2212755485694-0-cib.jpg)
 
 ### FB-17 · 皮肤塑料化：全脸/全身磨皮、无毛孔、无光泽分区
-
 - **失败现象**：脸与脚、手、腿的皮肤被磨成无毛孔塑料：无细纹、无毛孔、无静脉、无绒毛，光泽均匀一片（或全哑光一片）。
 - **原因**：根因：D（模型默认美颜磨皮先验）+ 修复/放大过度（ReActor、GFPGAN、CodeFormer 磨掉微纹理）。脸与脚同时塑料化时，是同一通用先验拉的，不是两个独立失败。
 - **判定**：判定：F10 Fail（脸部皮肤，§8 下记为 REJECT，§0.1 冲突未决见 §0.3）；T8 Fail（足部皮肤）；L1 Fail（全身皮肤）。任一部位塑料化即该部位 Fail。
@@ -314,6 +313,15 @@
   3. 同上：塑料皮肤对照 — [1.prplcdn.com](https://1.prplcdn.com/i/p/482/48238-a1573504176806.jpg?1573504211)
   4. 同上：塑料皮肤对照 — [archive.smashing.media](https://archive.smashing.media/assets/344dbf88-fdf9-42bb-adb4-46f01eedd629/6c3da08c-6edf-45c9-843a-6e4bbfa37a06/beauty58b.jpg)
   5. 同上：塑料皮肤对照 — [www.shefinds.com](https://www.shefinds.com/cdn-cgi/image/quality=80,format=auto,onerror=redirect,metadata=none/https://www.shefinds.com/files/2023/05/Kim-Kardashian.jpg)
+
+### FB-18 · 脸锁不住：换 A 也出同一个通用脸（2026-12-03 孕妇白蕾丝裙，14 张全 REJECT）
+
+- **失败现象**：孕妇白蕾丝长裙爱意版，v1 全身 4 张、v2 全身 4 张、v3 半身特写 2 张、换 A 测试 4 张（7d / 9a / 1F76 / E3D2），共 14 张，脸全是同一个通用漂亮脸，不是爱意。用户三次说“没有一个像的 / 不像 / 一个都不像”。
+- **原因**：根因 D 模型先验 + C 跨模型混淆，不是 B 措辞弱。换 A 无效（c031 / 7d / 9a / 1F76 / E3D2 五个 A 出来的脸几乎一样），双参考（EEF+c031）也无效，脸块原文重复两次也无效。
+- **判定**：F1 脸型、F2 眼、F4 鼻、F5 唇漂移；F8 痣错位（额头中间、或变两颗）；F14 全身脸 <~10% 画高，无法验证 = REJECT。任一失败即整图 REJECT。
+- **修复方法**：只改一个变量，且按顺序改：1) 先锁脸、再做全身 — 新造型先做半身大头（脸 ≥30% 画高），F1–F8 全过、用户认像，才做全身；大头不过绝不做全身。2) 单 A、单变量，双参考禁用。3) 换 A 测试必须做完（本批剩余 859E / DDE3 / EEF 特写待测）。4) 同一失败、同一修复措辞出现两次，停下，改取景/角度/管线，不得重复措辞。5) 若换 A 全测完仍不过，下一变量是换生成管线/适配器，不是再改提示词。
+- **复发检查**：每次新造型先交一张大头给用户认脸；全身图先验 F14，不够大不交。
+- **图片支撑**：无 URL，本条由 2026-12-03 实际生成的 14 张图逐张复盘支撑，见 face-and-foot-realism.md §15 与 learning-log.md 2026-12-03 条目。
 
 ---
 
@@ -364,7 +372,7 @@ FIXED SHOE — do not drop, shorten, or soften this block in any shot. This bloc
 Black patent leather peep-toe stiletto pump, 15号侧空 D'Orsay standard: sides cut away to reveal the arch,
 pointed toe, enclosed back with a discreet internal elasticated band, no strap, no buckle, no bow, no zip, no logo.
 HARD RULE: heel 120 mm, never below 12 cm, measured at size EU 37/38 (So Kate is 115 mm at EU 35–37, 120 mm at EU 38+).
-Numeric core: 120 mm heel; no platform (0 mm); heel shaft about 5 mm in diameter, thinner than a pencil,
+Numeric core: 140 mm heel current standard (floor 120 mm); no platform (0 mm); heel shaft about 4 mm in diameter, thinner than a pencil,
 solid steel core inside; heel tip a separate small black rubber cap about 5 mm wide, matte black, on a metal dowel;
 pointed toe extending 15–20 mm beyond the toes; narrow last about 78 mm.
 Heel: extremely thin, straight and unbent with a slight rearward rake, black patent on all four sides
@@ -379,7 +387,7 @@ Vamp: deep sculpted low-cut vamp, one smooth deep curved arc, showing toe cleava
 vamp kisses the instep, flush, no gap, no skin ridge, heel lift at most a quarter inch;
 no seams, zips, bows, buckles or logos except topline stitching.
 Peep toe: small fish-mouth opening, small oval / half-circle / teardrop, rear edge ahead of the nail beds,
-upper edge above the toenails, showing only the tips of two toes on each foot, 5 toes per foot anatomically,
+upper edge above the toenails, showing only the tips of one or two toes on each foot (1 or 2 acceptable, 3+ do not pass — user 2026-12-02), 5 toes per foot anatomically,
 toes flat and separate with light pink or classic red nail polish, pinky tucked in, no toe past the front edge,
 no curled or clawed toes, no cotton, tape or pads visible. Both openings identical in size, shape and position;
 both shoes mirror images from one last.
@@ -398,7 +406,7 @@ walking: heel tip hovering just above the ground or barely kissing it, ball land
 stabiliser, short stride, body slightly forward. Never write both heel tips touching the ground into a walking prompt.
 ```
 
-- **死规则**：S1–S12 任一失败即 REJECT；跟 <120 mm、跟轴明显粗于约 5 mm、跟柱沾红、前掌出现防水台、鱼嘴趾尖数 ≠2，
+- **死规则**：S1–S12 任一失败即 REJECT；跟 <120 mm、跟轴明显粗于约 5 mm、跟柱沾红、前掌出现防水台、鱼嘴趾尖数 ≥3，
   出现任一即整图 REJECT，不论脸与皮肤多好。鞋块不得为省字数被删、被缩写、被“美貌词”挤掉。
 - **核对顺序**：S1 跟高/跟粗 → S2 跟直/四面黑/跟杯正下方 → S3 跟尖 → S4 鞋头 → S5 鱼嘴计数（先前脚后脚）→
   S6 两鞋一致 → S7 红底细线 → S8 防水台按款 → S9 鞋面/趾缝 → S10 内里 → S11 漆皮高光 → S12 地面接触（按姿势）。
@@ -485,7 +493,21 @@ no floating shoe, no heel planted flat in a walking pose; no So Kate peep toe; n
 
 ## 数字汇报
 
-- 失败条数：17 条（FB-01–FB-17）。
+
+### FB-19 · 原图当画布导致换脸失败：传了另一个人的照片当第二张图（2026-12-03 白外套，1 张 REJECT）
+- **现象**：单 A c031 + 原图（短发另一人）当画布，出来的脸是原图那个人，不是爱意；头发一边短一边长，F1–F8 全漂。
+- **根因**：C 跨模型混淆，不是 B 措辞弱。画布里的人脸压过了 A。
+- **修复（已验证有效）**：不传画布，只传单 A，场景用文字描述重拍。同一方法 c031 半身重拍，用户 01:39 说“这个像了”；1F76 同方法自评 8/8。
+- **规则**：以后任何“按这张做爱意版”，一律单 A + 文字场景，不传原图当画布。违反即按本条记失败。
+
+
+### FB-20 · 自评过松：8/8 二进制把不到 95% 的脸判成 PASS 并交付（2026-12-03 01:44–01:46）
+- **现象**：1F76 白外套全身，自评 F1–F8 7/7 PASS 并交付；用户重新评价：脸不像，仍低于 95%，不交付。
+- **根因**：E 评估方法错，不是 B 措辞弱。8/8 二进制没有粒度，“差不多”被记成 1 分；全身脸小（>10% 但远小于半身），细节看不清却照样打满分；自评系统性偏高约 15–18 分（自评约 100 分 → 按 20 项重评 82 分）。
+- **修复（已做）**：8/8 二进制作废，改成 20 项五官 / 100 分制（references/face-self-evaluation.md），通过线 ≥95 分；全身图不单独判通过——脸必须先在半身大头（≥30%）里 ≥95 分，全身只继承半身的脸分，不重新打高分；自评分数写进统计表，接受用户推翻。
+- **模型学习**：以后自评先问一句“这张脸要是缩小到全身，我还敢不敢给 95 分？”不敢就按半身分打折，不直接给通过。
+
+- 失败条数：20 条（FB-01–FB-20）。
 - 提示词块数：3 块定稿（§B.1 脸块、§B.2 鞋块、§B.3 皮肤块）+ 2 块附属（§B.4 场景与动作块、§B.6 否定块）+ 1 套核对（§B.5 行走 8 项）；
   其中死底线 2 条：脸 ≥95%（§0）与鞋块固定（§0.2）。
 - 每细节 5 张图填满数：17 / 17 条填满，每条 5 张，共 85 张 URL；
