@@ -29,7 +29,7 @@ Do not invent a number that is listed here as unmeasured. Single-source items ar
 | Peep opening, toes shown | Tips of 1 or 2 toes on each foot, per the actual pose (user decision 2026-12-02: not fixed; 3+ is a fail), 5 toes per foot | Master prompt, 2026-12-02 |
 | Toenail polish | White, fixed (user decision 2026-12-03, no longer changes) | User, 2026-12-03; earlier wine red / peony red superseded |
 | Face self-evaluation | 20 items / 100 points, pass >= 95 only; key items (face shape, eye distance, mole) 0-1 caps total at 89 | references/face-self-evaluation.md, 2026-12-03 |
-| Failure library count | 20 (FB-01–FB-20; FB-19 canvas rule, FB-20 self-evaluation too lenient) | references/round5-failure-prompt.md, 2026-12-03 |
+| Failure library count | 21 (FB-01–FB-21; FB-19 canvas rule, FB-20 self-evaluation too lenient, FB-21 face too small in full-body frame) | references/round5-failure-prompt.md, 2026-12-03 |
 | Model | c031 single model only (1F76 backup); face >= 95% no drift | User, 2026-12-03 |
 | Poses | ONLY from anhao/ai-pose-gallery-zh (1,439 poses); actions must match the knowledge base exactly; mismatch = REJECT and redo | User hard rule, 2026-12-03; references/pose-gallery-poses.md |
 | Lace heels | Black lace peep-toe D'Orsay, lace semi-sheer on the vamp, skin faintly visible through the lace | User fetish, 2026-12-03 |

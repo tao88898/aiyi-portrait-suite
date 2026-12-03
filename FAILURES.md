@@ -50,6 +50,14 @@ Labels A-E here are failure labels for this file only. They are not the root-cau
 - Fix: 20-item / 100-point face self-evaluation, pass >= 95 only, key items cap at 89; face must first pass >= 95 in a half-body close-up (>= 30% of frame height) before a full-body inherits it; user "not like" always overturns self-evaluation.
 - Status: fixed in skill, 2026-12-03.
 
+## FB-21 — ID photos all look alike, full-body does not: face too small in frame loses identity
+
+- Date: 2026-12-03, user pointed it out after 12 ID photos vs full-body application.
+- What happened: 12 face models each made a front ID photo (face large in frame) and all looked like her; the same models in full-body application (face a small part of the frame) drifted into a generic face.
+- Cause: identity reference only holds when the face is large enough; at small face size the model fills in its own generic face. ID-photo likeness is weak evidence for ranking A; ranking must come from full-body application.
+- Fix: full-body shots use 3/4-body framing with the face >= 15% of frame height and feet/heels still in frame; head-to-toe shots with the face under ~10% of frame height are not attempted, not judged, not delivered. Verified 2026-12-03: 6号 E3D2, P004, 3/4 framing, user said "像".
+- Status: fixed in skill, 2026-12-03.
+
 ## E — Forefoot platform becomes thin and loses its shape
 
 - Date: 2026-12-02, autonomous loop iteration 3.
