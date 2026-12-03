@@ -1,6 +1,6 @@
 # INDEX.md — all files in this package, 2026-12-02
 
-Total: 94 files (85 skill files + 7 AI-readability files added 2026-12-02 + README.md, LICENSE, CONTRIBUTING.md, .gitignore, minus 2 adult-site files discarded 2026-12-03). This table lists the 90 files other than README.md, LICENSE, CONTRIBUTING.md and .gitignore. No file was modified, split or rewritten to make this index.
+Total: 95 files (85 skill files + 7 AI-readability files added 2026-12-02 + README.md, README_EN.md, LICENSE, CONTRIBUTING.md, .gitignore, minus 2 adult-site files discarded 2026-12-03). This table lists the 91 files other than README.md, README_EN.md, LICENSE, CONTRIBUTING.md and .gitignore. No file was modified, split or rewritten to make this index.
 
 | File | Purpose | Last updated |
 |---|---|---|
@@ -9,6 +9,7 @@ Total: 94 files (85 skill files + 7 AI-readability files added 2026-12-02 + READ
 | INDEX.md | This table | 2026-12-02 |
 | MASTER-PROMPT.txt | Final master prompt alone, copy-paste ready | 2026-12-03 |
 | NUMBERS.md | Structured table of numbers, rules, prices, single-source flags | 2026-12-03 |
+| README_EN.md | English homepage: same content as README.md, standalone English version | 2026-12-03 |
 | SKILL.md | Skill rules, hard heel floor, learn / build / check / iterate | 2026-12-03 |
 | SYNC.md | How to sync each future round and each daily learning run | 2026-12-02 |
 | VERSION.md | Current version, date, snapshot scope, how to tell if latest | 2026-12-03 |
