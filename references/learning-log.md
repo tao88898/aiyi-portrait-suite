@@ -987,3 +987,16 @@ single-foot support, low-angle poses; Aiyi face, bare-faced and made-up versions
 - 修复已写入技能：FB-21（失败库 20→21 条）；SKILL.md Face-first workflow 加 3/4 身取景、脸 ≥15% 画高、脸 <10% 的全身不拍不判不交付。
 - 验证：6 号 E3D2（排名第 1）P004 前倾手扶膝 3/4 身测试图已生成，文件 media-generation-fb21-fix-test-e3d2-0-ae522821-*.webp，待用户看脸像不像。
 - FB-21 验证通过（2026-12-03 12:10，用户亲口说“像”）：6 号 E3D2、P004 前倾手扶膝、3/4 身取景（脸 ≥15% 画高），全身脸保住了。3/4 身取景定为全身标准取景。
+
+## 2026-12-04 09:38 — 每日自主学习：120mm 步频不变获第二来源（Q69 步频项晋升）
+- 选题：队列 Q69（Totorean 2026 单来源项待第二来源）中的步频子项——“步频在 120mm 不变”；只改这一个变量，不碰推进指数/骨盆/对称性三项（仍单来源）
+- 来源 1（主，已有）：Totorean et al. 2026, "Footwear Heel Height and Gait Biomechanics in Healthy Young Women", Life 16(6):977, N=75：步频 117.4 vs 118.6 步/分（赤脚），无显著差异
+- 来源 2（新，第二来源类型：综述综合）：Cronin NJ 2014, "The effects of high heeled shoes on female gait: A review", J Electromyogr Kinesiol 24(2):258–63, doi:10.1016/j.jelekin.2014.01.004：原文 "Higher heel heights contribute to slower self-selected walking speeds and shorter strides, whereas cadence is generally unchanged (Adrian and Karpovich, 1966, Barkema et al., 2012, Cronin et al., 2012, Esenyel et al., 2003, Lee et al., 2001, Opila-Correia, 1990a)"——6 项研究同一结论
+- 同向佐证：Tanigawa et al. 2025, PLoS ONE 20(7):e0327250（N=17，鞋内运动传感器，高跟≥3cm vs 运动鞋）："No significant differences were observed in temporal parameters"；Annoni et al. 2014, Sport Sci Health（N=13，跟≥70mm）："significantly lower horizontal speed but with the same cadence than low-heeled walking"
+- 冲突记录（不隐藏）：Egwuonwu et al. 2012, J Paramed Sci 3(3)（N=80，卷尺+秒表测 10m）：步频随跟高上升——赤脚 99.20±12.11 → 3.3cm 101.15 → 7.8cm 105.06 → 11cm 109.20±5.19 步/分（F=29.251, p<0.001）；Mahidol 大学学位论文（3 英寸跟，熟练/不熟练各 15 人）：步频下降、双支撑时间上升——与 Totorean 双支撑不变（11.7% vs 11.6%）也冲突。两者方法均弱于前两项（10m 卷尺秒表 / 学位论文、3 英寸非 120mm），记为 flagged 冲突，不推翻主流结论
+- 附带：Egwuonwu 步长 115.28→99.83 cm（11cm）是 Q18 步长争议的第三个数据点，站在“变短”一边；步长方向仍为 CONTESTED（2 短 vs 1 长，方法不同），不改结论
+- 未查到数字的来源：Di Sipio et al. 2018, Gait Posture 63:195–201（N=21，12cm，8 镜头动捕）摘要只写“时空参数有显著差异”，未给步频方向与数字，全文付费墙，接受稿前文也无数据表——不作为步频证据
+- 本轮结论（只改一个变量：步频事实的证据等级）：Q69 步频子项由 SINGLE-SOURCE 晋升为 TWO-SOURCE VERIFIED，可写入模板作为可用事实；推进指数 +23.3%、骨盆侧倾不对称、步态对称性下降三项仍为单来源，继续等待第二来源
+- 改动：prompt-templates.md 步态段与 heel-anatomy.md 步态段的步频句升级为双来源并标注冲突；NUMBERS.md 新增步频行（双来源），步长行补充 Egwuonwu 数据点；learning-queue.md Q69 步频项改为 PROMOTED、Q18 加第三数据点脚注
+- 根因标签：非生成失败，是知识纠正——单来源事实补第二来源；同一缺口不再重复 hunting（步频项已关闭，推进指数等三项仍开放）
+- 未做：未生成图片（学习轮只学理论）；120mm 足底压力、触地顺序（Q19）仍无直接证据
