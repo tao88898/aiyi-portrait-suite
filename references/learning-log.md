@@ -1000,3 +1000,17 @@ single-foot support, low-angle poses; Aiyi face, bare-faced and made-up versions
 - 改动：prompt-templates.md 步态段与 heel-anatomy.md 步态段的步频句升级为双来源并标注冲突；NUMBERS.md 新增步频行（双来源），步长行补充 Egwuonwu 数据点；learning-queue.md Q69 步频项改为 PROMOTED、Q18 加第三数据点脚注
 - 根因标签：非生成失败，是知识纠正——单来源事实补第二来源；同一缺口不再重复 hunting（步频项已关闭，推进指数等三项仍开放）
 - 未做：未生成图片（学习轮只学理论）；120mm 足底压力、触地顺序（Q19）仍无直接证据
+
+## 2026-12-05 09:38 — 每日自主学习：120mm 推进需求方向获第二来源，踝蹬伸力机制被纠正（Q69 推进指数子项）
+- 选题：队列 Q69（Totorean 2026 单来源项待第二来源）中的推进指数子项——“推进需求随跟高上升”；只改这一个变量，不碰骨盆侧倾不对称/步态对称性下降两项（仍单来源）
+- 来源 1（主，已有）：Totorean et al. 2026, "Footwear Heel Height and Gait Biomechanics in Healthy Young Women", Life 16(6):977, N=75：推进指数 8.20→10.11（+23.3%，p<0.001），随跟高单调上升；结论句 "Propulsion demand increases height dependently with heel elevation"；局限：G-WALK 推进指数是加速度代理指标，非测力台实测
+- 来源 2（新，第二来源类型：综述综合 + 原始测力研究）：Cronin NJ 2014, "The effects of high heeled shoes on female gait: A review", J Electromyogr Kinesiol 24(2):258–63：原文 "The larger braking forces in HH cause a greater deceleration of the centre of mass, which has to be counteracted by an increase in the peak propulsive force to accelerate the centre of mass again at push-off (Stefanyshyn et al., 2000)"——峰值推进地面反作用力随跟高上升，与 Totorean 的推进需求上升同一方向
+- 机制纠正（新，不同测量手段的直接证据，改变写法）：Buddhadev HH et al. 2023, "Walking in high-heel shoes induces redistribution of joint power and work", Int Biomech 10(1):10–17, doi:10.1080/23335432.2023.2228362, PMID 37356107, PMC10291901：N=14 年轻女性，10.8 cm 市售高跟鞋 vs 赤脚，固定速度 1.3 m/s，VICON 十镜头动捕 + AMTI 测力台，逆动力学：踝 A2 期（蹬伸末期）峰值功率与正功均下降（p<0.001），跖屈肌力矩峰值与蹬伸期力矩亦下降（引 Kerrigan 2001、Esenyel 2003、Simonsen 2012）；代偿来自近端——髋伸肌 H1 期、膝伸肌 K2 期、髋屈肌 H3 期峰值功率与正功均上升（p≤0.001），即远端→近端再分配（distal-to-proximal redistribution）。小腿三头肌在跖屈位缩短、低效是机制解释（Farrag & Elsayed 2016）
+- 本轮结论（只改一个变量：推进事实的证据等级 + 机制写法）：
+  - “推进需求随跟高上升”的方向晋升为 TWO-SOURCE VERIFIED：Totorean 推进指数 + Cronin 综述/Stefanyshyn 峰值推进力，两类测量手段同一方向
+  - “+23.3%”这个数字本身仍是 SINGLE-SOURCE：只有 Totorean 测过 G-WALK 推进指数，没有第二家测过同一指标；数字不晋升、不进提示词当双来源事实
+  - 机制写法纠正：绝不能写“120mm 时踝蹬伸更强”——踝 A2 功率与功是下降的，推进靠髋/膝代偿；走路姿势段只写“蹬伸由髋膝主导、踝部不发力”，不写踝发力
+  - 附带：Buddhadev 固定速度下步长 1.34 vs 1.34 m（p=0.999）无差异——这是 Q18 步长争议的第四个数据点，但固定速度下步长受速度/步频约束，不能用来定方向，步长方向仍为 CONTESTED
+- 改动：prompt-templates.md 走路姿势段的推进指数句标注为 Totorean-only 数字、方向双来源，并加踝蹬伸下降/髋膝代偿句；heel-anatomy.md 步态段与小结同步加推进方向双来源 + 机制纠正；NUMBERS.md 新增推进方向行（双来源）、+23.3% 行（单来源）、踝蹬伸下降行，步长行补第四数据点脚注；learning-queue.md Q69 推进子项更新、Q18 补第四数据点
+- 根因标签：非生成失败，是知识纠正——单来源事实补第二来源 + 机制纠正（推进需求上升≠踝蹬伸变强）；同一缺口不再重复 hunting（推进方向项已关闭，骨盆/对称性两项仍开放）
+- 未做：未生成图片（学习轮只学理论）；120mm 足底压力、触地顺序（Q19）仍无直接证据
